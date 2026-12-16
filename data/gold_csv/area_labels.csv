@@ -1,12 +1,12 @@
 area_type,area_code,area_name,sort_order
 GLOBAL,GLOBAL,World,0
-WORLDBANKINCOMEGROUP,WB_LI,Low income,1
-WORLDBANKINCOMEGROUP,WB_LMI,Lower middle income,2
-WORLDBANKINCOMEGROUP,WB_UMI,Upper middle income,3
-WORLDBANKINCOMEGROUP,WB_HI,High income,4
 REGION,AFR,Africa,11
 REGION,AMR,Americas,12
 REGION,EMR,Eastern Mediterranean,13
 REGION,EUR,Europe,14
 REGION,SEAR,South-East Asia,15
 REGION,WPR,Western Pacific,16
+WORLDBANKINCOMEGROUP,WB_HI,High income,4
+WORLDBANKINCOMEGROUP,WB_LI,Low income,1
+WORLDBANKINCOMEGROUP,WB_LMI,Lower middle income,2
+WORLDBANKINCOMEGROUP,WB_UMI,Upper middle income,3

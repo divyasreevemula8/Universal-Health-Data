@@ -1,7 +1,7 @@
 # Power BI report: build guide
 
 The same gold tables that drive the web page, modelled as a star schema in Power BI Desktop (free on Windows).
-Build time: about 2 hours. Save the file as `powerbi/AccessGap.pbix`, and export screenshots and a PDF for your portfolio.
+Build time: about 2 hours. Save the file as `powerbi/UniversalHealth.pbix`, and export screenshots and a PDF for your portfolio.
 
 ## 1. Get the data
 1. Run the pipeline first (see `../README.md`). It writes CSVs to `data/gold_csv/`.

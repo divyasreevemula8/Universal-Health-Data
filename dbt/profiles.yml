@@ -1,4 +1,4 @@
-access_gap:
+universal_health:
   target: dev
   outputs:
     dev:

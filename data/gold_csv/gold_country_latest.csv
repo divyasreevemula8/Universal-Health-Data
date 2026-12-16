@@ -1,1277 +1,1277 @@
 iso3,country_name,income_group,who_region,measure_code,year,value
-PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,65.0
-MDA,Republic of Moldova,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,71.0
-ESP,Spain,High income,Europe,UHC_INDEX_REPORTED,2023,84.0
-CIV,Cote d'Ivoire,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,46.0
-NGA,Nigeria,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,47.0
-ITA,Italy,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
-MAR,Morocco,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,65.0
-PNG,Papua New Guinea,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,32.0
-SYC,Seychelles,High income,Africa,UHC_INDEX_REPORTED,2023,80.0
-HUN,Hungary,High income,Europe,UHC_INDEX_REPORTED,2023,80.0
-COG,Congo,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,45.0
-SVN,Slovenia,High income,Europe,UHC_INDEX_REPORTED,2023,84.0
-VNM,Viet Nam,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,71.0
-FRA,France,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
-URY,Uruguay,High income,Americas,UHC_INDEX_REPORTED,2023,85.0
-TUR,Türkiye,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,77.0
-BDI,Burundi,Low income,Africa,UHC_INDEX_REPORTED,2023,48.0
-TJK,Tajikistan,Lower middle income,Europe,FH_PCT_IMPOV,2019,25.631290436
-USA,United States of America,High income,Americas,FH_PCT_TOTAL,2023,6.806564331
-IND,India,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,22.270359039
-SVK,Slovakia,High income,Europe,FH_PCT_IMPOV,2022,8.10564518
-CHE,Switzerland,High income,Europe,FH_PCT_TOTAL,2017,10.310638428
-MEX,Mexico,Upper middle income,Americas,FH_PCT_TOTAL,2022,15.907841682
-EST,Estonia,High income,Europe,FH_PCT_LARGE,2011,3.111474037
-YEM,Yemen,Low income,Eastern Mediterranean,FH_PCT_LARGE,2014,5.279457092
 AFG,Afghanistan,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2020,34.564506531
-POL,Poland,High income,Europe,FH_PCT_TOTAL,2019,14.080144882
-LTU,Lithuania,High income,Europe,FH_PCT_IMPOV,2021,4.120538235
-CZE,Czechia,High income,Europe,FH_PCT_IMPOV,2023,7.243688107
-LVA,Latvia,High income,Europe,FH_PCT_TOTAL,2019,18.590147018
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,FH_PCT_IMPOV,2021,6.225396633
-ECU,Ecuador,Upper middle income,Americas,FH_PCT_TOTAL,2013,22.57258606
-LUX,Luxembourg,High income,Europe,FH_PCT_TOTAL,2023,14.128668785
-COL,Colombia,Upper middle income,Americas,FH_PCT_LARGE,2021,6.28010416
-MWI,Malawi,Low income,Africa,FH_PCT_LARGE,2019,1.045786977
-BTN,Bhutan,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,8.978899002
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,FH_PCT_IMPOV,2022,11.272654533
-SLE,Sierra Leone,Low income,Africa,FH_PCT_IMPOV,2018,40.907154083
-HRV,Croatia,High income,Europe,FH_PCT_LARGE,2010,1.570612311
-GEO,Georgia,Upper middle income,Europe,FH_PCT_LARGE,2024,9.86166954
-KOR,Republic of Korea,High income,Western Pacific,FH_PCT_IMPOV,2021,4.45
-PAN,Panama,High income,Americas,FH_PCT_IMPOV,2017,14.875125885
-SRB,Serbia,Upper middle income,Europe,FH_PCT_LARGE,2022,2.534481049
-THA,Thailand,Upper middle income,South-East Asia,FH_PCT_IMPOV,2017,10.67
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2017,6.517854691
-TZA,United Republic of Tanzania,Lower middle income,Africa,FH_PCT_TOTAL,2020,37.51625061
-CRI,Costa Rica,High income,Americas,FH_PCT_TOTAL,2018,13.421842575
-TKL,Tokelau,Not classified,Western Pacific,FH_PCT_IMPOV,2015,1.276962876
-MDV,Maldives,Upper middle income,South-East Asia,FH_PCT_IMPOV,2019,10.701359749
-JOR,Jordan,Upper middle income,Eastern Mediterranean,FH_PCT_IMPOV,2010,13.433925629
-BFA,Burkina Faso,Low income,Africa,FH_PCT_IMPOV,2021,33.586727142
-TLS,Timor-Leste,Lower middle income,South-East Asia,FH_PCT_LARGE,2014,1.182390809
-DNK,Denmark,High income,Europe,FH_PCT_IMPOV,2010,5.976412773
-BEN,Benin,Lower middle income,Africa,FH_PCT_IMPOV,2021,28.927621841
-MNE,Montenegro,Upper middle income,Europe,FH_PCT_IMPOV,2015,8.008572578
-MDG,Madagascar,Low income,Africa,FH_PCT_LARGE,2021,0.320456982
-KEN,Kenya,Lower middle income,Africa,FH_PCT_LARGE,2015,1.802151561
-RUS,Russian Federation,High income,Europe,FH_PCT_IMPOV,2014,12.24187088
-NER,Niger,Low income,Africa,FH_PCT_LARGE,2021,2.884560108
-DOM,Dominican Republic,Upper middle income,Americas,FH_PCT_TOTAL,2018,15.549073219
-GIN,Guinea,Lower middle income,Africa,FH_PCT_LARGE,2018,3.952255726
-LCA,Saint Lucia,Upper middle income,Americas,FH_PCT_TOTAL,2016,14.313309669
-TCD,Chad,Low income,Africa,FH_PCT_LARGE,2018,4.599402905
-WLF,Wallis and Futuna Islands,Not classified,Western Pacific,FH_PCT_LARGE,2005,0.0
-BEL,Belgium,High income,Europe,FH_PCT_IMPOV,2009,7.851107597
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,FH_PCT_LARGE,2007,3.982971907
-WSM,Samoa,Upper middle income,Western Pacific,FH_PCT_LARGE,2018,0.0
-CYP,Cyprus,High income,Europe,FH_PCT_IMPOV,2023,8.683292389
-DEU,Germany,High income,Europe,FH_PCT_TOTAL,2010,4.803850651
-BLZ,Belize,Upper middle income,Americas,FH_PCT_LARGE,2018,1.963693976
-MMR,Myanmar,Lower middle income,South-East Asia,FH_PCT_TOTAL,2017,26.664354324
-MHL,Marshall Islands,Upper middle income,Western Pacific,FH_PCT_IMPOV,2019,12.571157455
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,FH_PCT_TOTAL,2017,33.17975235
-DZA,Algeria,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,38.93807639
-GIN,Guinea,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,52.83861913
-KEN,Kenya,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,25.18894359
-MDG,Madagascar,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,30.79933335
-MWI,Malawi,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,12.4241908
-NER,Niger,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,39.25784321
-TCD,Chad,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,43.89866804
-BLZ,Belize,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,21.56465369
-COL,Colombia,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,14.73790537
-KWT,Kuwait,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,10.60334588
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,55.1607386
-YEM,Yemen,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,57.38869524
-EST,Estonia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.10253004
-GEO,Georgia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,46.08273783
-HRV,Croatia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,8.59863993
-SRB,Serbia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,31.03425097
-TLS,Timor-Leste,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,15.44996905
-WSM,Samoa,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,7.56324676
-DEU,Germany,High income,Europe,HWF_0001,2023,45.93
-LVA,Latvia,High income,Europe,HWF_0001,2023,33.52
-POL,Poland,High income,Europe,HWF_0001,2023,36.49
-ECU,Ecuador,Upper middle income,Americas,HWF_0001,2020,23.13
-LUX,Luxembourg,High income,Europe,HWF_0001,2017,29.84
-CRI,Costa Rica,High income,Americas,HWF_0001,2022,26.87
-NZL,New Zealand,High income,Western Pacific,HWF_0001,2024,37.72
-USA,United States of America,High income,Americas,HWF_0001,2022,26.54
-SAU,Saudi Arabia,High income,Eastern Mediterranean,HWF_0001,2023,34.06
-CHE,Switzerland,High income,Europe,HWF_0001,2023,45.59
-DOM,Dominican Republic,Upper middle income,Americas,HWF_0001,2024,21.22
-MCO,Monaco,High income,Europe,HWF_0001,2020,86.09
-PLW,Palau,High income,Western Pacific,HWF_0001,2023,18.08
-MEX,Mexico,Upper middle income,Americas,HWF_0001,2023,27.52
-BHS,Bahamas,High income,Americas,HWF_0001,2017,18.95
-MMR,Myanmar,Lower middle income,South-East Asia,HWF_0001,2019,7.57
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,HWF_0001,2022,2.11
-AFG,Afghanistan,Low income,Eastern Mediterranean,HWF_0001,2023,3.17
-BTN,Bhutan,Lower middle income,South-East Asia,HWF_0001,2022,5.53
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,HWF_0001,2023,10.64
-LCA,Saint Lucia,Upper middle income,Americas,HWF_0001,2020,42.34
-TZA,United Republic of Tanzania,Lower middle income,Africa,HWF_0001,2024,1.75
-ITA,Italy,High income,Europe,HWF_0006,2023,70.95
-VNM,Viet Nam,Upper middle income,Western Pacific,HWF_0006,2017,14.38
-ESP,Spain,High income,Europe,HWF_0006,2023,62.21
-FRA,France,High income,Europe,HWF_0006,2021,94.22
-BDI,Burundi,Low income,Africa,HWF_0006,2023,7.94
-HUN,Hungary,High income,Europe,HWF_0006,2023,57.22
-MDA,Republic of Moldova,Upper middle income,Europe,HWF_0006,2023,63.17
-SYC,Seychelles,High income,Africa,HWF_0006,2024,61.96
-TUR,Türkiye,Upper middle income,Europe,HWF_0006,2023,35.3
-NGA,Nigeria,Lower middle income,Africa,HWF_0006,2024,11.52
-URY,Uruguay,High income,Americas,HWF_0006,2023,76.25
-CIV,Cote d'Ivoire,Lower middle income,Africa,HWF_0006,2024,9.93
-SVN,Slovenia,High income,Europe,HWF_0006,2023,106.82
-COG,Congo,Lower middle income,Africa,HWF_0006,2024,13.35
-PNG,Papua New Guinea,Lower middle income,Western Pacific,HWF_0006,2024,8.12
-MAR,Morocco,Lower middle income,Eastern Mediterranean,HWF_0006,2024,7.2
-SSD,South Sudan,Low income,Africa,UHC_INDEX_REPORTED,2023,41.0
-PRT,Portugal,High income,Europe,UHC_INDEX_REPORTED,2023,83.0
-SLV,El Salvador,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,79.0
-TTO,Trinidad and Tobago,High income,Americas,UHC_INDEX_REPORTED,2023,75.0
-SUR,Suriname,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,74.0
-KAZ,Kazakhstan,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,83.0
-SDN,Sudan,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,48.0
-ETH,Ethiopia,Low income,Africa,UHC_INDEX_REPORTED,2023,33.0
-LKA,Sri Lanka,Upper middle income,South-East Asia,UHC_INDEX_REPORTED,2023,72.0
-KHM,Cambodia,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,62.0
-PRK,Democratic People's Republic of Korea,Low income,South-East Asia,UHC_INDEX_REPORTED,2023,77.0
-PER,Peru,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,68.0
-BGR,Bulgaria,High income,Europe,UHC_INDEX_REPORTED,2023,73.0
-MLT,Malta,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
-BRB,Barbados,High income,Americas,UHC_INDEX_REPORTED,2023,82.0
-MOZ,Mozambique,Low income,Africa,UHC_INDEX_REPORTED,2023,50.0
-HND,Honduras,Lower middle income,Americas,UHC_INDEX_REPORTED,2023,64.0
-MNG,Mongolia,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,70.0
-ARE,United Arab Emirates,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,84.0
-AND,Andorra,High income,Europe,UHC_INDEX_REPORTED,2023,75.0
-VUT,Vanuatu,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,52.0
-CAF,Central African Republic,Low income,Africa,UHC_INDEX_REPORTED,2023,39.0
-SWE,Sweden,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
-TON,Tonga,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,71.0
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,UHC_INDEX_REPORTED,2023,67.0
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,65.0
-GRD,Grenada,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,78.0
-EGY,Egypt,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,71.0
-MKD,North Macedonia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,69.0
-IDN,Indonesia,Upper middle income,Western Pacific,FH_PCT_LARGE,2023,1.327589273
-BWA,Botswana,Upper middle income,Africa,FH_PCT_TOTAL,2015,11.816451073
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,FH_PCT_IMPOV,2022,6.178526878
-NIC,Nicaragua,Lower middle income,Americas,FH_PCT_TOTAL,2014,34.680740356
-GNB,Guinea-Bissau,Low income,Africa,FH_PCT_IMPOV,2021,34.117870331
-JAM,Jamaica,Upper middle income,Americas,FH_PCT_TOTAL,2021,21.478090286
-BLR,Belarus,Upper middle income,Europe,FH_PCT_LARGE,2020,4.372318745
-ISR,Israel,High income,Europe,FH_PCT_LARGE,2021,4.83163023
-UGA,Uganda,Low income,Africa,FH_PCT_LARGE,2019,4.780967712
-MLI,Mali,Low income,Africa,FH_PCT_LARGE,2022,3.135401011
-UZB,Uzbekistan,Lower middle income,Europe,FH_PCT_TOTAL,2003,22.68299675
-ROU,Romania,High income,Europe,FH_PCT_TOTAL,2016,15.613881111
-MYS,Malaysia,Upper middle income,Western Pacific,FH_PCT_IMPOV,2022,15.82390213
-JPN,Japan,High income,Western Pacific,FH_PCT_TOTAL,2024,10.9
-GMB,Gambia,Low income,Africa,FH_PCT_LARGE,2015,0.49692589
-GRC,Greece,High income,Europe,FH_PCT_TOTAL,2023,18.848752975
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2018,28.467470169
-KGZ,Kyrgyzstan,Lower middle income,Europe,FH_PCT_IMPOV,2022,7.338024616
-AUT,Austria,High income,Europe,FH_PCT_TOTAL,1999,8.627495766
-XKX,Kosovo (in accordance with UN Security Council resolution 1244 (1999)),Upper middle income,,FH_PCT_TOTAL,2016,13.922926903
-GTM,Guatemala,Upper middle income,Americas,FH_PCT_TOTAL,2023,20.588331223
-PRY,Paraguay,Upper middle income,Americas,FH_PCT_IMPOV,2023,20.149999619
-ARM,Armenia,Upper middle income,Europe,FH_PCT_TOTAL,2020,23.515476227
-TGO,Togo,Lower middle income,Africa,FH_PCT_IMPOV,2021,26.162363052
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,1999,18.685129166
-LBR,Liberia,Low income,Africa,FH_PCT_LARGE,2016,6.128558159
-UKR,Ukraine,Upper middle income,Europe,FH_PCT_TOTAL,2019,14.644236565
-NRU,Naoero,High income,Western Pacific,FH_PCT_LARGE,2012,0.0
-GHA,Ghana,Lower middle income,Africa,FH_PCT_TOTAL,2016,21.136102676
-PHL,Philippines,Upper middle income,Western Pacific,FH_PCT_LARGE,2023,2.42
-SWZ,Eswatini,Lower middle income,Africa,FH_PCT_LARGE,2016,1.731134772
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2021,12.841900826
-RWA,Rwanda,Low income,Africa,FH_PCT_IMPOV,2016,32.569908142
-CHN,China,Upper middle income,Western Pacific,FH_PCT_TOTAL,2018,33.554317474
-NLD,Netherlands (Kingdom of the),High income,Europe,FH_PCT_TOTAL,2015,3.166132212
-BGD,Bangladesh,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,27.57
-CMR,Cameroon,Lower middle income,Africa,FH_PCT_IMPOV,2022,32.49728775
-KIR,Kiribati,Lower middle income,Western Pacific,FH_PCT_TOTAL,2019,2.088829517
-ALB,Albania,Upper middle income,Europe,FH_PCT_TOTAL,2017,14.815934181
-BRA,Brazil,Upper middle income,Americas,FH_PCT_IMPOV,2017,20.045906067
-FIN,Finland,High income,Europe,FH_PCT_IMPOV,2016,7.151902676
-GAB,Gabon,Upper middle income,Africa,FH_PCT_TOTAL,2017,20.563898087
-ZAF,South Africa,Upper middle income,Africa,FH_PCT_TOTAL,2014,21.135520935
-COD,Democratic Republic of the Congo,Low income,Africa,FH_PCT_IMPOV,2012,58.598861694
-ARG,Argentina,Upper middle income,Americas,FH_PCT_LARGE,2017,2.393161774
-CHL,Chile,High income,Americas,FH_PCT_LARGE,2021,6.016324997
-IRL,Ireland,High income,Europe,FH_PCT_LARGE,2009,1.694203734
-CPV,Cabo Verde,Upper middle income,Africa,FH_PCT_IMPOV,2015,21.240882874
-ZMB,Zambia,Lower middle income,Africa,FH_PCT_TOTAL,2015,14.057010651
-AZE,Azerbaijan,Upper middle income,Europe,FH_PCT_IMPOV,2005,4.328249454
-NOR,Norway,High income,Europe,FH_PCT_LARGE,1998,2.140038013
-MUS,Mauritius,Upper middle income,Africa,FH_PCT_TOTAL,2023,12.617389679
-SEN,Senegal,Lower middle income,Africa,FH_PCT_LARGE,2021,4.170814991
-NIU,Niue,Not classified,Western Pacific,FH_PCT_IMPOV,2015,0.0
-NPL,Nepal,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,18.503808975
-SLB,Solomon Islands,Lower middle income,Western Pacific,FH_PCT_TOTAL,2012,7.032452106
-COK,Cook Islands,Not classified,Western Pacific,FH_PCT_TOTAL,2015,5.379971027
-AGO,Angola,Lower middle income,Africa,FH_PCT_IMPOV,2018,31.723735809
-STP,Sao Tome and Principe,Lower middle income,Africa,FH_PCT_TOTAL,2017,18.083175659
-COM,Comoros,Lower middle income,Africa,FH_PCT_LARGE,2014,3.73697567
-OMN,Oman,High income,Eastern Mediterranean,FH_PCT_IMPOV,1999,7.786687374
-HTI,Haiti,Lower middle income,Americas,FH_PCT_IMPOV,2013,21.14204216
-NAM,Namibia,Lower middle income,Africa,FH_PCT_IMPOV,2015,26.689889908
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,FH_PCT_TOTAL,2018,13.158172607
-TUV,Tuvalu,Upper middle income,Western Pacific,FH_PCT_LARGE,2015,0.0
-ZWE,Zimbabwe,Lower middle income,Africa,FH_PCT_IMPOV,2017,9.694439888
-ISL,Iceland,High income,Europe,FH_PCT_TOTAL,1995,10.376328468
-KNA,Saint Kitts and Nevis,High income,Americas,FH_PCT_TOTAL,2007,10.627580643
-LSO,Lesotho,Lower middle income,Africa,FH_PCT_LARGE,2017,0.59483695
-COM,Comoros,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,59.08040962
-GMB,Gambia,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,32.53947017
-LBR,Liberia,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,60.61704378
-LSO,Lesotho,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,12.87339571
-MLI,Mali,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,47.62359012
-MRT,Mauritania,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,39.63339341
-SEN,Senegal,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,42.50212746
-SWZ,Eswatini,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,10.29503743
-UGA,Uganda,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,31.76503905
-ARG,Argentina,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,22.22606849
-CHL,Chile,High income,Americas,GHED_OOPSCHE_SHA2011,2024,37.91671676
-GUY,Guyana,High income,Americas,GHED_OOPSCHE_SHA2011,2024,26.75882398
-VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,27.37407663
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,38.75412969
-BLR,Belarus,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,30.66787826
-IRL,Ireland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,10.59610327
-ISR,Israel,High income,Europe,GHED_OOPSCHE_SHA2011,2024,19.52309683
-NOR,Norway,High income,Europe,GHED_OOPSCHE_SHA2011,2024,13.76186265
-FJI,Fiji,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,16.63837036
-IDN,Indonesia,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,30.58628483
-NRU,Naoero,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.6166125
-PHL,Philippines,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,44.18635377
-TUV,Tuvalu,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.06627569
-UZB,Uzbekistan,Lower middle income,Europe,HWF_0001,2023,23.23
-TKM,Turkmenistan,Upper middle income,Europe,HWF_0001,2024,18.98
-GRC,Greece,High income,Europe,HWF_0001,2023,67.12
-ROU,Romania,High income,Europe,HWF_0001,2023,37.12
-GAB,Gabon,Upper middle income,Africa,HWF_0001,2022,5.21
-UKR,Ukraine,Upper middle income,Europe,HWF_0001,2023,35.31
-MUS,Mauritius,Upper middle income,Africa,HWF_0001,2023,30.15
-CHN,China,Upper middle income,Western Pacific,HWF_0001,2023,28.19
-ARM,Armenia,Upper middle income,Europe,HWF_0001,2022,33.6
-AUT,Austria,High income,Europe,HWF_0001,2024,56.7
-JAM,Jamaica,Upper middle income,Americas,HWF_0001,2024,10.23
-SGP,Singapore,High income,Western Pacific,HWF_0001,2023,26.7
-STP,Sao Tome and Principe,Lower middle income,Africa,HWF_0001,2022,4.64
-ZMB,Zambia,Lower middle income,Africa,HWF_0001,2024,1.63
-ISL,Iceland,High income,Europe,HWF_0001,2024,45.78
-BWA,Botswana,Upper middle income,Africa,HWF_0001,2024,4.28
-BRN,Brunei Darussalam,High income,Western Pacific,HWF_0001,2024,21.79
-JPN,Japan,High income,Western Pacific,HWF_0001,2022,26.49
-SLB,Solomon Islands,Lower middle income,Western Pacific,HWF_0001,2024,2.87
-NLD,Netherlands (Kingdom of the),High income,Europe,HWF_0001,2023,38.68
-ZAF,South Africa,Upper middle income,Africa,HWF_0001,2024,7.66
-ALB,Albania,Upper middle income,Europe,HWF_0001,2020,18.79
-QAT,Qatar,High income,Eastern Mediterranean,HWF_0001,2024,31.36
-KNA,Saint Kitts and Nevis,High income,Americas,HWF_0001,2018,30.85
-GTM,Guatemala,Upper middle income,Americas,HWF_0001,2024,16.27
-GHA,Ghana,Lower middle income,Africa,HWF_0001,2024,2.89
-NIC,Nicaragua,Lower middle income,Americas,HWF_0001,2022,9.08
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,HWF_0001,2024,3.77
-DMA,Dominica,Upper middle income,Americas,HWF_0001,2018,11.58
-KIR,Kiribati,Lower middle income,Western Pacific,HWF_0001,2023,4.68
-COK,Cook Islands,Not classified,Western Pacific,HWF_0001,2024,19.71
-MKD,North Macedonia,Upper middle income,Europe,HWF_0006,2022,55.15
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,HWF_0006,2021,16.24
-KAZ,Kazakhstan,Upper middle income,Europe,HWF_0006,2024,66.05
-SLV,El Salvador,Upper middle income,Americas,HWF_0006,2022,21.79
-TTO,Trinidad and Tobago,High income,Americas,HWF_0006,2023,41.08
-MNG,Mongolia,Upper middle income,Western Pacific,HWF_0006,2024,46.96
-KHM,Cambodia,Lower middle income,Western Pacific,HWF_0006,2019,10.08
-LKA,Sri Lanka,Upper middle income,South-East Asia,HWF_0006,2023,22.58
-BRB,Barbados,High income,Americas,HWF_0006,2023,41.37
-SDN,Sudan,Low income,Eastern Mediterranean,HWF_0006,2018,10.83
-VUT,Vanuatu,Lower middle income,Western Pacific,HWF_0006,2019,14.59
-SWE,Sweden,High income,Europe,HWF_0006,2022,117.41
-ETH,Ethiopia,Low income,Africa,HWF_0006,2024,10.85
-GRD,Grenada,Upper middle income,Americas,HWF_0006,2023,45.77
-ARE,United Arab Emirates,High income,Eastern Mediterranean,HWF_0006,2023,61.56
-BGR,Bulgaria,High income,Europe,HWF_0006,2023,46.83
-TON,Tonga,Upper middle income,Western Pacific,HWF_0006,2021,41.99
-PRT,Portugal,High income,Europe,HWF_0006,2023,80.09
-SUR,Suriname,Upper middle income,Americas,HWF_0006,2024,18.4
-MLT,Malta,High income,Europe,HWF_0006,2023,82.57
-HND,Honduras,Lower middle income,Americas,HWF_0006,2023,7.35
-AND,Andorra,High income,Europe,HWF_0006,2024,49.45
-CAF,Central African Republic,Low income,Africa,HWF_0006,2024,4.37
-SSD,South Sudan,Low income,Africa,HWF_0006,2024,7.06
-MOZ,Mozambique,Low income,Africa,HWF_0006,2024,7.62
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,HWF_0006,2019,22.21
-PER,Peru,Upper middle income,Americas,HWF_0006,2023,27.38
-PRK,Democratic People's Republic of Korea,Low income,South-East Asia,HWF_0006,2024,44.46
-EGY,Egypt,Lower middle income,Eastern Mediterranean,HWF_0006,2021,19.5
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,64.0
-RWA,Rwanda,Low income,Africa,UHC_INDEX_REPORTED,2023,59.0
-NIU,Niue,Not classified,Western Pacific,UHC_INDEX_REPORTED,2023,67.0
-AGO,Angola,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,44.0
-AUS,Australia,High income,Western Pacific,UHC_INDEX_REPORTED,2023,89.0
-BHR,Bahrain,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,78.0
-SOM,Somalia,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,30.0
-CPV,Cabo Verde,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,71.0
-BGD,Bangladesh,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,54.0
-FIN,Finland,High income,Europe,UHC_INDEX_REPORTED,2023,86.0
-VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,UHC_INDEX_REPORTED,2023,75.0
-GNB,Guinea-Bissau,Low income,Africa,UHC_INDEX_REPORTED,2023,43.0
-CMR,Cameroon,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,48.0
-AZE,Azerbaijan,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,67.0
-HTI,Haiti,Lower middle income,Americas,UHC_INDEX_REPORTED,2023,44.0
-KGZ,Kyrgyzstan,Lower middle income,Europe,UHC_INDEX_REPORTED,2023,74.0
-CAN,Canada,High income,Americas,UHC_INDEX_REPORTED,2023,92.0
-CUB,Cuba,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,86.0
-NAM,Namibia,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,66.0
-BRA,Brazil,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,84.0
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,56.0
-ZWE,Zimbabwe,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,59.0
-COD,Democratic Republic of the Congo,Low income,Africa,UHC_INDEX_REPORTED,2023,41.0
-PRY,Paraguay,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,79.0
-TGO,Togo,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,42.0
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,67.0
-MYS,Malaysia,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,80.0
-NPL,Nepal,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,58.0
-ERI,Eritrea,Low income,Africa,UHC_INDEX_REPORTED,2023,40.0
-OMN,Oman,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,73.0
-CHE,Switzerland,High income,Europe,FH_PCT_LARGE,2017,3.028436184
-ETH,Ethiopia,Low income,Africa,FH_PCT_IMPOV,2021,23.171709061
-BGR,Bulgaria,High income,Europe,FH_PCT_IMPOV,2023,8.7087183
-LUX,Luxembourg,High income,Europe,FH_PCT_LARGE,2023,1.550043941
-TLS,Timor-Leste,Lower middle income,South-East Asia,FH_PCT_TOTAL,2014,11.632618904
-MOZ,Mozambique,Low income,Africa,FH_PCT_IMPOV,2019,29.359560013
-MMR,Myanmar,Lower middle income,South-East Asia,FH_PCT_LARGE,2017,6.035015106
-SRB,Serbia,Upper middle income,Europe,FH_PCT_TOTAL,2022,11.02372551
-GEO,Georgia,Upper middle income,Europe,FH_PCT_TOTAL,2024,27.871589661
-PER,Peru,Upper middle income,Americas,FH_PCT_IMPOV,2022,23.442060471
-TZA,United Republic of Tanzania,Lower middle income,Africa,FH_PCT_LARGE,2020,3.623258591
-USA,United States of America,High income,Americas,FH_PCT_LARGE,2023,1.487573028
-KHM,Cambodia,Lower middle income,Western Pacific,FH_PCT_IMPOV,2023,14.061130524
-MNG,Mongolia,Upper middle income,Western Pacific,FH_PCT_IMPOV,2023,21.851606369
-KAZ,Kazakhstan,Upper middle income,Europe,FH_PCT_IMPOV,2018,7.053471565
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2017,0.778577805
-POL,Poland,High income,Europe,FH_PCT_LARGE,2019,5.468976498
-TON,Tonga,Upper middle income,Western Pacific,FH_PCT_IMPOV,2021,6.651749134
-DEU,Germany,High income,Europe,FH_PCT_LARGE,2010,1.189874887
-MKD,North Macedonia,Upper middle income,Europe,FH_PCT_IMPOV,2024,7.116455555
-LKA,Sri Lanka,Upper middle income,South-East Asia,FH_PCT_IMPOV,2019,9.48
-HRV,Croatia,High income,Europe,FH_PCT_TOTAL,2010,8.44107914
-MWI,Malawi,Low income,Africa,FH_PCT_TOTAL,2019,43.02009201
-EST,Estonia,High income,Europe,FH_PCT_TOTAL,2011,8.917243958
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2007,16.02081871
-CAF,Central African Republic,Low income,Africa,FH_PCT_IMPOV,2021,50.642345428
-HND,Honduras,Lower middle income,Americas,FH_PCT_IMPOV,2004,25.353078842
-VUT,Vanuatu,Lower middle income,Western Pacific,FH_PCT_IMPOV,2019,12.919111252
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,FH_PCT_LARGE,2017,8.547308922
-SLV,El Salvador,Upper middle income,Americas,FH_PCT_IMPOV,2019,8.824199677
-TCD,Chad,Low income,Africa,FH_PCT_TOTAL,2018,33.636772156
-LVA,Latvia,High income,Europe,FH_PCT_LARGE,2019,8.360835075
-PRT,Portugal,High income,Europe,FH_PCT_IMPOV,2022,11.501170158
-COL,Colombia,Upper middle income,Americas,FH_PCT_TOTAL,2021,12.535315514
-MEX,Mexico,Upper middle income,Americas,FH_PCT_LARGE,2022,2.266979694
-YEM,Yemen,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2014,30.146635056
-EGY,Egypt,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2019,21.057403564
-TTO,Trinidad and Tobago,High income,Americas,FH_PCT_IMPOV,2014,3.430205107
-NER,Niger,Low income,Africa,FH_PCT_TOTAL,2021,38.603733063
-SDN,Sudan,Low income,Eastern Mediterranean,FH_PCT_IMPOV,2014,31.7876091
-ECU,Ecuador,Upper middle income,Americas,FH_PCT_LARGE,2013,4.168523312
-GIN,Guinea,Lower middle income,Africa,FH_PCT_TOTAL,2018,37.031478882
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,FH_PCT_IMPOV,2021,11.03151989
-BLZ,Belize,Upper middle income,Americas,FH_PCT_TOTAL,2018,17.080852509
-GRD,Grenada,Upper middle income,Americas,FH_PCT_IMPOV,2008,2.331308365
-CRI,Costa Rica,High income,Americas,FH_PCT_LARGE,2018,2.403032064
-BTN,Bhutan,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,0.387927622
-SWE,Sweden,High income,Europe,FH_PCT_IMPOV,1996,5.014490128
-MDG,Madagascar,Low income,Africa,FH_PCT_TOTAL,2021,8.400723457
-MLT,Malta,High income,Europe,FH_PCT_IMPOV,2015,10.718547821
-KEN,Kenya,Lower middle income,Africa,FH_PCT_TOTAL,2015,26.383457184
-AND,Andorra,High income,Europe,FH_PCT_IMPOV,2023,3.579903841
-SSD,South Sudan,Low income,Africa,FH_PCT_IMPOV,2016,32.717380524
-WLF,Wallis and Futuna Islands,Not classified,Western Pacific,FH_PCT_TOTAL,2005,0.11606095
-DOM,Dominican Republic,Upper middle income,Americas,FH_PCT_LARGE,2018,3.276519537
-WSM,Samoa,Upper middle income,Western Pacific,FH_PCT_TOTAL,2018,11.737660408
-SUR,Suriname,Upper middle income,Americas,FH_PCT_IMPOV,2022,9.883790016
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,FH_PCT_IMPOV,2013,4.607096672
-BRB,Barbados,High income,Americas,FH_PCT_IMPOV,2016,9.622534752
-LCA,Saint Lucia,Upper middle income,Americas,FH_PCT_LARGE,2016,2.801992655
-TZA,United Republic of Tanzania,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,24.41346016
-BHS,Bahamas,High income,Americas,GHED_OOPSCHE_SHA2011,2024,26.54398316
-CRI,Costa Rica,High income,Americas,GHED_OOPSCHE_SHA2011,2024,24.93331804
-DOM,Dominican Republic,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,23.58740573
-ECU,Ecuador,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,31.32947925
-LCA,Saint Lucia,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,38.10353783
-MEX,Mexico,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,37.76491622
-USA,United States of America,High income,Americas,GHED_OOPSCHE_SHA2011,2024,11.04290187
 AFG,Afghanistan,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,75.07417186
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,29.99753281
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,53.06036027
-SAU,Saudi Arabia,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,10.50021798
-CHE,Switzerland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.50917386
-DEU,Germany,High income,Europe,GHED_OOPSCHE_SHA2011,2024,11.10350034
-LUX,Luxembourg,High income,Europe,GHED_OOPSCHE_SHA2011,2024,8.75794429
-LVA,Latvia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,31.94635157
-MCO,Monaco,High income,Europe,GHED_OOPSCHE_SHA2011,2024,9.22217534
-POL,Poland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,16.56683213
-BTN,Bhutan,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,9.1171969
-MMR,Myanmar,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,67.30407459
-NZL,New Zealand,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,12.68764004
-PLW,Palau,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,3.38985966
-TCD,Chad,Low income,Africa,HWF_0001,2024,0.8
-SRB,Serbia,Upper middle income,Europe,HWF_0001,2023,32.15
-WSM,Samoa,Upper middle income,Western Pacific,HWF_0001,2021,5.61
-MWI,Malawi,Low income,Africa,HWF_0001,2024,0.84
-GEO,Georgia,Upper middle income,Europe,HWF_0001,2023,56.42
-HRV,Croatia,High income,Europe,HWF_0001,2023,39.73
-TLS,Timor-Leste,Lower middle income,South-East Asia,HWF_0001,2023,7.68
-KWT,Kuwait,High income,Eastern Mediterranean,HWF_0001,2022,29.69
-COL,Colombia,Upper middle income,Americas,HWF_0001,2023,25.37
-DZA,Algeria,Upper middle income,Africa,HWF_0001,2022,16.6
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,HWF_0001,2022,16.27
-EST,Estonia,High income,Europe,HWF_0001,2023,34.9
-KEN,Kenya,Lower middle income,Africa,HWF_0001,2024,2.6
-BLZ,Belize,Upper middle income,Americas,HWF_0001,2021,13.36
-GIN,Guinea,Lower middle income,Africa,HWF_0001,2024,1.15
-MDG,Madagascar,Low income,Africa,HWF_0001,2024,1.03
-NER,Niger,Low income,Africa,HWF_0001,2023,0.38
-YEM,Yemen,Low income,Eastern Mediterranean,HWF_0001,2022,1.65
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,HWF_0006,2024,5.23
-MYS,Malaysia,Upper middle income,Western Pacific,HWF_0006,2024,40.3
-AZE,Azerbaijan,Upper middle income,Europe,HWF_0006,2022,55.78
-CAN,Canada,High income,Americas,HWF_0006,2024,116.18
-BRA,Brazil,Upper middle income,Americas,HWF_0006,2024,58.32
-TGO,Togo,Lower middle income,Africa,HWF_0006,2024,4.08
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,HWF_0006,2022,67.27
-KGZ,Kyrgyzstan,Lower middle income,Europe,HWF_0006,2024,40.26
-HTI,Haiti,Lower middle income,Americas,HWF_0006,2022,7.32
-CMR,Cameroon,Lower middle income,Africa,HWF_0006,2022,6.59
-BHR,Bahrain,High income,Eastern Mediterranean,HWF_0006,2020,26.48
-FIN,Finland,High income,Europe,HWF_0006,2023,130.2
-AGO,Angola,Lower middle income,Africa,HWF_0006,2024,13.9
-GNB,Guinea-Bissau,Low income,Africa,HWF_0006,2024,9.26
-VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,HWF_0006,2018,20.03
-OMN,Oman,High income,Eastern Mediterranean,HWF_0006,2024,45.88
-CPV,Cabo Verde,Upper middle income,Africa,HWF_0006,2023,17.98
-PRY,Paraguay,Upper middle income,Americas,HWF_0006,2022,94.09
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,HWF_0006,2018,19.18
-CUB,Cuba,Upper middle income,Americas,HWF_0006,2022,71.94
-BGD,Bangladesh,Lower middle income,South-East Asia,HWF_0006,2023,6.64
-ZWE,Zimbabwe,Lower middle income,Africa,HWF_0006,2024,14.65
-RWA,Rwanda,Low income,Africa,HWF_0006,2024,12.78
-ERI,Eritrea,Low income,Africa,HWF_0006,2023,15.16
-SOM,Somalia,Low income,Eastern Mediterranean,HWF_0006,2024,3.16
-AUS,Australia,High income,Western Pacific,HWF_0006,2024,144.31
-NAM,Namibia,Lower middle income,Africa,HWF_0006,2024,37.99
-NIU,Niue,Not classified,Western Pacific,HWF_0006,2024,83.33
-NPL,Nepal,Lower middle income,South-East Asia,HWF_0006,2024,41.62
-COD,Democratic Republic of the Congo,Low income,Africa,HWF_0006,2022,11.68
-BTN,Bhutan,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,69.0
-CHE,Switzerland,High income,Europe,UHC_INDEX_REPORTED,2023,87.0
-ECU,Ecuador,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,78.0
-MMR,Myanmar,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,52.0
-PLW,Palau,High income,Western Pacific,UHC_INDEX_REPORTED,2023,75.0
-CRI,Costa Rica,High income,Americas,UHC_INDEX_REPORTED,2023,84.0
-DOM,Dominican Republic,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,73.0
-DEU,Germany,High income,Europe,UHC_INDEX_REPORTED,2023,87.0
-TZA,United Republic of Tanzania,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,49.0
-MCO,Monaco,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
-LVA,Latvia,High income,Europe,UHC_INDEX_REPORTED,2023,77.0
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,64.0
-NZL,New Zealand,High income,Western Pacific,UHC_INDEX_REPORTED,2023,89.0
-LUX,Luxembourg,High income,Europe,UHC_INDEX_REPORTED,2023,83.0
-MEX,Mexico,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,79.0
-POL,Poland,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
-BHS,Bahamas,High income,Americas,UHC_INDEX_REPORTED,2023,80.0
-USA,United States of America,High income,Americas,UHC_INDEX_REPORTED,2023,88.0
-LCA,Saint Lucia,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,75.0
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,47.0
-AFG,Afghanistan,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,42.0
-SAU,Saudi Arabia,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,83.0
-KGZ,Kyrgyzstan,Lower middle income,Europe,FH_PCT_LARGE,2022,2.299390078
-TUR,Türkiye,Upper middle income,Europe,FH_PCT_TOTAL,2016,12.738559723
-MDA,Republic of Moldova,Upper middle income,Europe,FH_PCT_TOTAL,2023,9.812327385
-BLR,Belarus,Upper middle income,Europe,FH_PCT_IMPOV,2020,7.809066772
-SVN,Slovenia,High income,Europe,FH_PCT_TOTAL,2022,6.046569824
-NGA,Nigeria,Lower middle income,Africa,FH_PCT_TOTAL,2022,47.351352692
-MLI,Mali,Low income,Africa,FH_PCT_IMPOV,2022,36.937538147
-BGD,Bangladesh,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,14.13
-PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2023,22.27
-PRY,Paraguay,Upper middle income,Americas,FH_PCT_LARGE,2023,0.939999998
-ISR,Israel,High income,Europe,FH_PCT_IMPOV,2021,11.742088318
-VNM,Viet Nam,Upper middle income,Western Pacific,FH_PCT_TOTAL,2020,23.614976883
-PHL,Philippines,Upper middle income,Western Pacific,FH_PCT_IMPOV,2023,28.57
-GMB,Gambia,Low income,Africa,FH_PCT_IMPOV,2015,25.122684479
-AZE,Azerbaijan,Upper middle income,Europe,FH_PCT_LARGE,2005,4.729569912
-ESP,Spain,High income,Europe,FH_PCT_TOTAL,2023,12.705662727
-ITA,Italy,High income,Europe,FH_PCT_TOTAL,2010,9.687048912
-CIV,Cote d'Ivoire,Lower middle income,Africa,FH_PCT_TOTAL,2021,28.851137161
-IDN,Indonesia,Upper middle income,Western Pacific,FH_PCT_IMPOV,2023,25.238651276
-NIU,Niue,Not classified,Western Pacific,FH_PCT_LARGE,2015,0.0
-BDI,Burundi,Low income,Africa,FH_PCT_TOTAL,2013,56.63508606
-AGO,Angola,Lower middle income,Africa,FH_PCT_LARGE,2018,7.804738998
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,FH_PCT_LARGE,2022,2.40221405
-CMR,Cameroon,Lower middle income,Africa,FH_PCT_LARGE,2022,6.343626976
-GNB,Guinea-Bissau,Low income,Africa,FH_PCT_LARGE,2021,4.060781002
-BRA,Brazil,Upper middle income,Americas,FH_PCT_LARGE,2017,3.990654707
-SWZ,Eswatini,Lower middle income,Africa,FH_PCT_IMPOV,2016,23.734258652
-TGO,Togo,Lower middle income,Africa,FH_PCT_LARGE,2021,5.104135513
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2018,5.407919407
-COG,Congo,Lower middle income,Africa,FH_PCT_TOTAL,2011,36.12978363
-CPV,Cabo Verde,Upper middle income,Africa,FH_PCT_LARGE,2015,2.030747652
-MAR,Morocco,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2013,27.129640579
-FIN,Finland,High income,Europe,FH_PCT_LARGE,2016,2.99762845
-RWA,Rwanda,Low income,Africa,FH_PCT_LARGE,2016,0.796733201
-IRL,Ireland,High income,Europe,FH_PCT_IMPOV,2009,6.14692688
-LBR,Liberia,Low income,Africa,FH_PCT_IMPOV,2016,37.160419464
-HUN,Hungary,High income,Europe,FH_PCT_TOTAL,2007,17.092844009
-COD,Democratic Republic of the Congo,Low income,Africa,FH_PCT_LARGE,2012,1.434859633
-SEN,Senegal,Lower middle income,Africa,FH_PCT_IMPOV,2021,26.695594788
-NPL,Nepal,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,6.43151474
-UGA,Uganda,Low income,Africa,FH_PCT_IMPOV,2019,31.365398407
-NRU,Naoero,High income,Western Pacific,FH_PCT_IMPOV,2012,0.98669529
-COM,Comoros,Lower middle income,Africa,FH_PCT_IMPOV,2014,28.701602936
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2021,18.338201523
-CHL,Chile,High income,Americas,FH_PCT_IMPOV,2021,11.364894867
-ARG,Argentina,Upper middle income,Americas,FH_PCT_IMPOV,2017,33.467685699
-URY,Uruguay,High income,Americas,FH_PCT_TOTAL,2016,13.413945198
-NOR,Norway,High income,Europe,FH_PCT_IMPOV,1998,6.868077755
-ZWE,Zimbabwe,Lower middle income,Africa,FH_PCT_LARGE,2017,3.677082777
-LSO,Lesotho,Lower middle income,Africa,FH_PCT_IMPOV,2017,28.556661606
-HTI,Haiti,Lower middle income,Americas,FH_PCT_LARGE,2013,3.355620146
-MYS,Malaysia,Upper middle income,Western Pacific,FH_PCT_LARGE,2022,1.997444987
-SYC,Seychelles,High income,Africa,FH_PCT_TOTAL,2013,11.387922287
-NAM,Namibia,Lower middle income,Africa,FH_PCT_LARGE,2015,0.269856781
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,1999,14.578530312
-TUV,Tuvalu,Upper middle income,Western Pacific,FH_PCT_IMPOV,2015,0.463114202
-OMN,Oman,High income,Eastern Mediterranean,FH_PCT_LARGE,1999,0.675034285
-AGO,Angola,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,36.45771526
-CMR,Cameroon,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,68.49853064
-COD,Democratic Republic of the Congo,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,47.92105861
-CPV,Cabo Verde,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,26.8330368
-ERI,Eritrea,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,49.45900817
-GNB,Guinea-Bissau,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,56.28849931
-NAM,Namibia,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,7.96844965
-RWA,Rwanda,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,2.8906037
-TGO,Togo,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,50.34782751
-ZWE,Zimbabwe,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,20.66960203
-BRA,Brazil,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,27.18338774
-CAN,Canada,High income,Americas,GHED_OOPSCHE_SHA2011,2024,15.02958551
-CUB,Cuba,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,19.93389177
-HTI,Haiti,Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,55.43347017
-PRY,Paraguay,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,36.46640135
-VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,28.95906608
-BHR,Bahrain,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,27.95505047
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,36.46285162
-OMN,Oman,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,8.41389406
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,55.17615683
-SOM,Somalia,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,41.82257988
-AZE,Azerbaijan,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,51.81052921
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,31.25478412
-FIN,Finland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.54079772
-KGZ,Kyrgyzstan,Lower middle income,Europe,GHED_OOPSCHE_SHA2011,2024,43.39705563
-BGD,Bangladesh,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,80.49439868
-NPL,Nepal,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,60.6912606
-AUS,Australia,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,15.47329188
-MYS,Malaysia,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,39.2767006
-NIU,Niue,Not classified,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.80142785
-PNG,Papua New Guinea,Lower middle income,Western Pacific,HWF_0001,2024,0.46
-FRA,France,High income,Europe,HWF_0001,2023,40.09
-ITA,Italy,High income,Europe,HWF_0001,2023,53.06
-VNM,Viet Nam,Upper middle income,Western Pacific,HWF_0001,2021,11.07
-CIV,Cote d'Ivoire,Lower middle income,Africa,HWF_0001,2024,2.55
-BDI,Burundi,Low income,Africa,HWF_0001,2024,0.83
-MDA,Republic of Moldova,Upper middle income,Europe,HWF_0001,2023,39.25
-SVN,Slovenia,High income,Europe,HWF_0001,2023,35.07
-MAR,Morocco,Lower middle income,Eastern Mediterranean,HWF_0001,2023,7.93
-ESP,Spain,High income,Europe,HWF_0001,2023,44.29
-SYC,Seychelles,High income,Africa,HWF_0001,2024,16.33
-NGA,Nigeria,Lower middle income,Africa,HWF_0001,2024,4.14
-TUR,Türkiye,Upper middle income,Europe,HWF_0001,2023,23.4
-HUN,Hungary,High income,Europe,HWF_0001,2023,35.87
-COG,Congo,Lower middle income,Africa,HWF_0001,2024,4.98
-URY,Uruguay,High income,Americas,HWF_0001,2023,45.51
-MMR,Myanmar,Lower middle income,South-East Asia,HWF_0006,2022,2.05
-LUX,Luxembourg,High income,Europe,HWF_0006,2023,137.21
-POL,Poland,High income,Europe,HWF_0006,2023,63.11
-NZL,New Zealand,High income,Western Pacific,HWF_0006,2024,131.24
-TZA,United Republic of Tanzania,Lower middle income,Africa,HWF_0006,2024,2.6
-USA,United States of America,High income,Americas,HWF_0006,2024,123.92
-LVA,Latvia,High income,Europe,HWF_0006,2023,43.62
-CHE,Switzerland,High income,Europe,HWF_0006,2023,191.96
-SAU,Saudi Arabia,High income,Eastern Mediterranean,HWF_0006,2023,65.57
-MEX,Mexico,Upper middle income,Americas,HWF_0006,2023,30.48
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,HWF_0006,2022,1.94
-PLW,Palau,High income,Western Pacific,HWF_0006,2023,66.1
-DEU,Germany,High income,Europe,HWF_0006,2023,123.95
-BTN,Bhutan,Lower middle income,South-East Asia,HWF_0006,2022,20.52
-CRI,Costa Rica,High income,Americas,HWF_0006,2022,30.71
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,HWF_0006,2023,25.71
-DOM,Dominican Republic,Upper middle income,Americas,HWF_0006,2024,17.58
-BHS,Bahamas,High income,Americas,HWF_0006,2023,42.24
-ECU,Ecuador,Upper middle income,Americas,HWF_0006,2020,26.3
+AFG,Afghanistan,Low income,Eastern Mediterranean,HWF_0001,2023,3.17
 AFG,Afghanistan,Low income,Eastern Mediterranean,HWF_0006,2023,5.49
-MCO,Monaco,High income,Europe,HWF_0006,2014,208.31
-LCA,Saint Lucia,Upper middle income,Americas,HWF_0006,2023,53.43
-BFA,Burkina Faso,Low income,Africa,UHC_INDEX_REPORTED,2023,47.0
-SMR,San Marino,High income,Europe,UHC_INDEX_REPORTED,2023,74.0
-BEL,Belgium,High income,Europe,UHC_INDEX_REPORTED,2023,86.0
-ATG,Antigua and Barbuda,High income,Americas,UHC_INDEX_REPORTED,2023,81.0
-MDV,Maldives,Upper middle income,South-East Asia,UHC_INDEX_REPORTED,2023,71.0
-DNK,Denmark,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
-THA,Thailand,Upper middle income,South-East Asia,UHC_INDEX_REPORTED,2023,82.0
-GNQ,Equatorial Guinea,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,49.0
-CZE,Czechia,High income,Europe,UHC_INDEX_REPORTED,2023,83.0
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,UHC_INDEX_REPORTED,2023,88.0
-IND,India,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,69.0
-PAN,Panama,High income,Americas,UHC_INDEX_REPORTED,2023,82.0
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,81.0
-TJK,Tajikistan,Lower middle income,Europe,UHC_INDEX_REPORTED,2023,72.0
-RUS,Russian Federation,High income,Europe,UHC_INDEX_REPORTED,2023,81.0
-CYP,Cyprus,High income,Europe,UHC_INDEX_REPORTED,2023,76.0
-LTU,Lithuania,High income,Europe,UHC_INDEX_REPORTED,2023,78.0
-SLE,Sierra Leone,Low income,Africa,UHC_INDEX_REPORTED,2023,48.0
-KOR,Republic of Korea,High income,Western Pacific,UHC_INDEX_REPORTED,2023,88.0
-LBY,Libya,Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,71.0
-JOR,Jordan,Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,74.0
-SVK,Slovakia,High income,Europe,UHC_INDEX_REPORTED,2023,78.0
-MHL,Marshall Islands,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,66.0
-MNE,Montenegro,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,70.0
-BEN,Benin,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,38.0
-IDN,Indonesia,Upper middle income,Western Pacific,FH_PCT_TOTAL,2023,26.566240311
-ESP,Spain,High income,Europe,FH_PCT_IMPOV,2023,9.188176155
-MDA,Republic of Moldova,Upper middle income,Europe,FH_PCT_IMPOV,2023,5.302069187
-HUN,Hungary,High income,Europe,FH_PCT_IMPOV,2007,12.258065224
-GTM,Guatemala,Upper middle income,Americas,FH_PCT_LARGE,2023,2.112900019
-SVN,Slovenia,High income,Europe,FH_PCT_IMPOV,2022,4.340196133
-GRC,Greece,High income,Europe,FH_PCT_LARGE,2023,5.518773079
-GMB,Gambia,Low income,Africa,FH_PCT_TOTAL,2015,25.61961174
-JAM,Jamaica,Upper middle income,Americas,FH_PCT_LARGE,2021,2.141372681
-ARM,Armenia,Upper middle income,Europe,FH_PCT_LARGE,2020,12.474658966
-CIV,Cote d'Ivoire,Lower middle income,Africa,FH_PCT_IMPOV,2021,24.157224655
-GAB,Gabon,Upper middle income,Africa,FH_PCT_LARGE,2017,1.987432361
-ROU,Romania,High income,Europe,FH_PCT_LARGE,2016,5.859559536
-ALB,Albania,Upper middle income,Europe,FH_PCT_LARGE,2017,3.887239218
-TUR,Türkiye,Upper middle income,Europe,FH_PCT_IMPOV,2016,11.334295273
-KNA,Saint Kitts and Nevis,High income,Americas,FH_PCT_LARGE,2007,0.466697842
-ISR,Israel,High income,Europe,FH_PCT_TOTAL,2021,16.573719025
-XKX,Kosovo (in accordance with UN Security Council resolution 1244 (1999)),Upper middle income,,FH_PCT_LARGE,2016,3.990004539
-LBR,Liberia,Low income,Africa,FH_PCT_TOTAL,2016,43.288974762
-UKR,Ukraine,Upper middle income,Europe,FH_PCT_LARGE,2019,4.481385708
-PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2023,18.75
-CHN,China,Upper middle income,Western Pacific,FH_PCT_LARGE,2018,9.004148483
-MUS,Mauritius,Upper middle income,Africa,FH_PCT_LARGE,2023,4.745692253
-NOR,Norway,High income,Europe,FH_PCT_TOTAL,1998,9.008115768
-BWA,Botswana,Upper middle income,Africa,FH_PCT_LARGE,2015,1.006904125
-VNM,Viet Nam,Upper middle income,Western Pacific,FH_PCT_IMPOV,2020,19.468635559
-UGA,Uganda,Low income,Africa,FH_PCT_TOTAL,2019,36.146366119
-MLI,Mali,Low income,Africa,FH_PCT_TOTAL,2022,40.072937012
-CHL,Chile,High income,Americas,FH_PCT_TOTAL,2021,17.381219864
-BLR,Belarus,Upper middle income,Europe,FH_PCT_TOTAL,2020,12.181385994
-NGA,Nigeria,Lower middle income,Africa,FH_PCT_IMPOV,2022,42.200473785
-NIC,Nicaragua,Lower middle income,Americas,FH_PCT_LARGE,2014,10.495258331
-SLB,Solomon Islands,Lower middle income,Western Pacific,FH_PCT_LARGE,2012,0.201345831
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,FH_PCT_LARGE,2018,3.283245564
-NLD,Netherlands (Kingdom of the),High income,Europe,FH_PCT_LARGE,2015,0.889389098
-PHL,Philippines,Upper middle income,Western Pacific,FH_PCT_TOTAL,2023,30.99
-SWZ,Eswatini,Lower middle income,Africa,FH_PCT_TOTAL,2016,25.465393066
-ZMB,Zambia,Lower middle income,Africa,FH_PCT_LARGE,2015,0.085312679
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2021,31.180103302
-SEN,Senegal,Lower middle income,Africa,FH_PCT_TOTAL,2021,30.866411209
-SYC,Seychelles,High income,Africa,FH_PCT_IMPOV,2013,10.078990936
-IRL,Ireland,High income,Europe,FH_PCT_TOTAL,2009,7.841130257
-GHA,Ghana,Lower middle income,Africa,FH_PCT_LARGE,2016,0.676968813
-UZB,Uzbekistan,Lower middle income,Europe,FH_PCT_LARGE,2003,1.363227606
-BDI,Burundi,Low income,Africa,FH_PCT_IMPOV,2013,55.291137695
-STP,Sao Tome and Principe,Lower middle income,Africa,FH_PCT_LARGE,2017,1.408293009
-KIR,Kiribati,Lower middle income,Western Pacific,FH_PCT_LARGE,2019,0.0
-COG,Congo,Lower middle income,Africa,FH_PCT_IMPOV,2011,33.719314575
-ITA,Italy,High income,Europe,FH_PCT_IMPOV,2010,6.618844509
-URY,Uruguay,High income,Americas,FH_PCT_IMPOV,2016,11.762560844
-MAR,Morocco,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2013,20.53537178
-ZAF,South Africa,Upper middle income,Africa,FH_PCT_LARGE,2014,0.570725679
-ISL,Iceland,High income,Europe,FH_PCT_LARGE,1995,3.374245167
-AUT,Austria,High income,Europe,FH_PCT_LARGE,1999,2.284886599
-COK,Cook Islands,Not classified,Western Pacific,FH_PCT_LARGE,2015,0.076455183
-TUV,Tuvalu,Upper middle income,Western Pacific,FH_PCT_TOTAL,2015,0.463114202
-COM,Comoros,Lower middle income,Africa,FH_PCT_TOTAL,2014,32.438579559
-NRU,Naoero,High income,Western Pacific,FH_PCT_TOTAL,2012,0.98669529
-LSO,Lesotho,Lower middle income,Africa,FH_PCT_TOTAL,2017,29.151498795
-ARG,Argentina,Upper middle income,Americas,FH_PCT_TOTAL,2017,35.860847473
-BWA,Botswana,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,4.28855241
-GAB,Gabon,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,15.94324148
-GHA,Ghana,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,21.59596344
-MUS,Mauritius,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,46.6451739
-STP,Sao Tome and Principe,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,21.24457161
-ZAF,South Africa,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,6.6636294
-ZMB,Zambia,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,6.35861005
-DMA,Dominica,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,35.12120541
-GTM,Guatemala,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,56.76668169
-JAM,Jamaica,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,19.29112768
-KNA,Saint Kitts and Nevis,High income,Americas,GHED_OOPSCHE_SHA2011,2024,42.90176554
-NIC,Nicaragua,Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,38.68328405
-QAT,Qatar,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,8.13219711
-ALB,Albania,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,48.69971053
-ARM,Armenia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,78.93868027
-AUT,Austria,High income,Europe,GHED_OOPSCHE_SHA2011,2024,16.72275877
-GRC,Greece,High income,Europe,GHED_OOPSCHE_SHA2011,2024,34.24254613
-ISL,Iceland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.6881781
-NLD,Netherlands (Kingdom of the),High income,Europe,GHED_OOPSCHE_SHA2011,2024,11.85282616
-ROU,Romania,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.97868867
-TKM,Turkmenistan,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,75.84076512
-UKR,Ukraine,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2021,45.29367323
-UZB,Uzbekistan,Lower middle income,Europe,GHED_OOPSCHE_SHA2011,2024,62.84887235
-BRN,Brunei Darussalam,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,3.8291392
-CHN,China,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,33.87603536
-COK,Cook Islands,Not classified,Western Pacific,GHED_OOPSCHE_SHA2011,2024,4.46146254
-JPN,Japan,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,11.96648043
-KIR,Kiribati,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.54563853
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,45.80094079
-SGP,Singapore,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,22.82310858
-SLB,Solomon Islands,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,3.73669335
-NOR,Norway,High income,Europe,HWF_0001,2023,49.75
-CHL,Chile,High income,Americas,HWF_0001,2024,34.9
-ARG,Argentina,Upper middle income,Americas,HWF_0001,2023,50.88
-IDN,Indonesia,Upper middle income,Western Pacific,HWF_0001,2024,5.59
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,HWF_0001,2023,12.38
-MLI,Mali,Low income,Africa,HWF_0001,2024,3.17
-ISR,Israel,High income,Europe,HWF_0001,2024,39.22
-VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,HWF_0001,2024,18.99
-BLR,Belarus,Upper middle income,Europe,HWF_0001,2024,47.96
-LBR,Liberia,Low income,Africa,HWF_0001,2022,1.78
-GMB,Gambia,Low income,Africa,HWF_0001,2023,0.9
-COM,Comoros,Lower middle income,Africa,HWF_0001,2022,4.24
-SWZ,Eswatini,Lower middle income,Africa,HWF_0001,2023,5.57
-IRL,Ireland,High income,Europe,HWF_0001,2024,39.89
-LSO,Lesotho,Lower middle income,Africa,HWF_0001,2024,1.84
-MRT,Mauritania,Lower middle income,Africa,HWF_0001,2022,2.61
-UGA,Uganda,Low income,Africa,HWF_0001,2024,2.06
-TUV,Tuvalu,Upper middle income,Western Pacific,HWF_0001,2024,17.71
-NRU,Naoero,High income,Western Pacific,HWF_0001,2015,12.73
-PHL,Philippines,Upper middle income,Western Pacific,HWF_0001,2024,8.69
-FJI,Fiji,Upper middle income,Western Pacific,HWF_0001,2023,7.54
-GUY,Guyana,High income,Americas,HWF_0001,2023,12.49
-SEN,Senegal,Lower middle income,Africa,HWF_0001,2024,1.24
-IND,India,Lower middle income,South-East Asia,HWF_0006,2024,27.15
-THA,Thailand,Upper middle income,South-East Asia,HWF_0006,2023,35.72
-MNE,Montenegro,Upper middle income,Europe,HWF_0006,2024,59.67
-CYP,Cyprus,High income,Europe,HWF_0006,2023,39.84
-TJK,Tajikistan,Lower middle income,Europe,HWF_0006,2023,64.53
-KOR,Republic of Korea,High income,Western Pacific,HWF_0006,2024,98.03
-DNK,Denmark,High income,Europe,HWF_0006,2023,109.3
-LTU,Lithuania,High income,Europe,HWF_0006,2023,77.9
-CZE,Czechia,High income,Europe,HWF_0006,2023,94.24
-BEL,Belgium,High income,Europe,HWF_0006,2022,122.92
-RUS,Russian Federation,High income,Europe,HWF_0006,2022,70.39
-SMR,San Marino,High income,Europe,HWF_0006,2024,97.02
-SVK,Slovakia,High income,Europe,HWF_0006,2023,59.72
-MHL,Marshall Islands,Upper middle income,Western Pacific,HWF_0006,2021,48.07
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,HWF_0006,2023,28.76
-JOR,Jordan,Upper middle income,Eastern Mediterranean,HWF_0006,2024,33.42
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,HWF_0006,2023,95.59
-LBY,Libya,Upper middle income,Eastern Mediterranean,HWF_0006,2017,63.77
-ATG,Antigua and Barbuda,High income,Americas,HWF_0006,2024,50.75
-SLE,Sierra Leone,Low income,Africa,HWF_0006,2022,11.63
-BFA,Burkina Faso,Low income,Africa,HWF_0006,2024,8.24
-MDV,Maldives,Upper middle income,South-East Asia,HWF_0006,2021,59.63
-PAN,Panama,High income,Americas,HWF_0006,2022,33.45
-BEN,Benin,Lower middle income,Africa,HWF_0006,2024,6.12
-GNQ,Equatorial Guinea,Upper middle income,Africa,HWF_0006,2022,13.75
-ALB,Albania,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,71.0
-NIC,Nicaragua,Lower middle income,Americas,UHC_INDEX_REPORTED,2023,70.0
-GHA,Ghana,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,56.0
-KIR,Kiribati,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,51.0
-ZAF,South Africa,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,74.0
-ISL,Iceland,High income,Europe,UHC_INDEX_REPORTED,2023,90.0
-JAM,Jamaica,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,74.0
-BWA,Botswana,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,60.0
-GAB,Gabon,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,48.0
-MUS,Mauritius,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,75.0
-GRC,Greece,High income,Europe,UHC_INDEX_REPORTED,2023,77.0
-BRN,Brunei Darussalam,High income,Western Pacific,UHC_INDEX_REPORTED,2023,84.0
-CHN,China,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,85.0
-UZB,Uzbekistan,Lower middle income,Europe,UHC_INDEX_REPORTED,2023,79.0
-SLB,Solomon Islands,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,47.0
-NLD,Netherlands (Kingdom of the),High income,Europe,UHC_INDEX_REPORTED,2023,85.0
-STP,Sao Tome and Principe,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,60.0
-DMA,Dominica,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,75.0
-UKR,Ukraine,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,80.0
-QAT,Qatar,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,84.0
-KNA,Saint Kitts and Nevis,High income,Americas,UHC_INDEX_REPORTED,2023,80.0
-TKM,Turkmenistan,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,81.0
-ARM,Armenia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,69.0
-SGP,Singapore,High income,Western Pacific,UHC_INDEX_REPORTED,2023,88.0
-ROU,Romania,High income,Europe,UHC_INDEX_REPORTED,2023,77.0
-GTM,Guatemala,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,58.0
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,64.0
-AUT,Austria,High income,Europe,UHC_INDEX_REPORTED,2023,84.0
-JPN,Japan,High income,Western Pacific,UHC_INDEX_REPORTED,2023,86.0
-COK,Cook Islands,Not classified,Western Pacific,UHC_INDEX_REPORTED,2023,75.0
-ZMB,Zambia,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,62.0
-MNE,Montenegro,Upper middle income,Europe,FH_PCT_LARGE,2015,4.084605217
-ETH,Ethiopia,Low income,Africa,FH_PCT_TOTAL,2021,24.178762436
-KAZ,Kazakhstan,Upper middle income,Europe,FH_PCT_TOTAL,2018,9.769879341
-SRB,Serbia,Upper middle income,Europe,FH_PCT_IMPOV,2022,8.489244461
-CZE,Czechia,High income,Europe,FH_PCT_LARGE,2023,2.758079052
-BRB,Barbados,High income,Americas,FH_PCT_TOTAL,2016,15.869911194
-MKD,North Macedonia,Upper middle income,Europe,FH_PCT_TOTAL,2024,9.992092133
-PER,Peru,Upper middle income,Americas,FH_PCT_TOTAL,2022,28.506635666
-SLE,Sierra Leone,Low income,Africa,FH_PCT_LARGE,2018,6.986790657
-MDV,Maldives,Upper middle income,South-East Asia,FH_PCT_LARGE,2019,3.487257004
-GIN,Guinea,Lower middle income,Africa,FH_PCT_IMPOV,2018,33.079223633
-RUS,Russian Federation,High income,Europe,FH_PCT_LARGE,2014,3.188481092
-GEO,Georgia,Upper middle income,Europe,FH_PCT_IMPOV,2024,18.00992012
-WLF,Wallis and Futuna Islands,Not classified,Western Pacific,FH_PCT_IMPOV,2005,0.11606095
-AND,Andorra,High income,Europe,FH_PCT_TOTAL,2023,5.578801155
-COL,Colombia,Upper middle income,Americas,FH_PCT_IMPOV,2021,6.255211353
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,FH_PCT_LARGE,2021,1.244358182
-EGY,Egypt,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2019,36.908561707
-EST,Estonia,High income,Europe,FH_PCT_IMPOV,2011,5.80576992
-THA,Thailand,Upper middle income,South-East Asia,FH_PCT_LARGE,2017,1.25
-TTO,Trinidad and Tobago,High income,Americas,FH_PCT_TOTAL,2014,4.510726929
-MWI,Malawi,Low income,Africa,FH_PCT_IMPOV,2019,41.974308014
-TJK,Tajikistan,Lower middle income,Europe,FH_PCT_LARGE,2019,5.207015038
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,FH_PCT_LARGE,2022,4.374465942
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,FH_PCT_TOTAL,2021,13.406608582
-PRT,Portugal,High income,Europe,FH_PCT_TOTAL,2022,14.578696251
-KEN,Kenya,Lower middle income,Africa,FH_PCT_IMPOV,2015,24.58130455
-IND,India,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,8.670255661
-PAN,Panama,High income,Americas,FH_PCT_LARGE,2017,3.138389111
-HRV,Croatia,High income,Europe,FH_PCT_IMPOV,2010,6.870467186
-SDN,Sudan,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2014,39.919502258
-JOR,Jordan,Upper middle income,Eastern Mediterranean,FH_PCT_LARGE,2010,1.263213634
-SVK,Slovakia,High income,Europe,FH_PCT_LARGE,2022,1.883434772
-DNK,Denmark,High income,Europe,FH_PCT_LARGE,2010,1.398113608
-SSD,South Sudan,Low income,Africa,FH_PCT_TOTAL,2016,34.29133606
-TCD,Chad,Low income,Africa,FH_PCT_IMPOV,2018,29.037370682
-BLZ,Belize,Upper middle income,Americas,FH_PCT_IMPOV,2018,15.117157936
-MNG,Mongolia,Upper middle income,Western Pacific,FH_PCT_TOTAL,2023,28.96751976
-BEL,Belgium,High income,Europe,FH_PCT_LARGE,2009,4.429645061
-BGR,Bulgaria,High income,Europe,FH_PCT_TOTAL,2023,18.745868683
-MOZ,Mozambique,Low income,Africa,FH_PCT_TOTAL,2019,29.942516327
-KHM,Cambodia,Lower middle income,Western Pacific,FH_PCT_TOTAL,2023,22.051467896
-LKA,Sri Lanka,Upper middle income,South-East Asia,FH_PCT_TOTAL,2019,11.34
-SLV,El Salvador,Upper middle income,Americas,FH_PCT_TOTAL,2019,10.463941574
-LTU,Lithuania,High income,Europe,FH_PCT_LARGE,2021,6.495377064
-CYP,Cyprus,High income,Europe,FH_PCT_LARGE,2023,3.048032761
-BEN,Benin,Lower middle income,Africa,FH_PCT_LARGE,2021,6.717680931
-CAF,Central African Republic,Low income,Africa,FH_PCT_TOTAL,2021,52.965702057
-MDG,Madagascar,Low income,Africa,FH_PCT_IMPOV,2021,8.080265999
-TON,Tonga,Upper middle income,Western Pacific,FH_PCT_TOTAL,2021,6.743035316
-SWE,Sweden,High income,Europe,FH_PCT_TOTAL,1996,8.594104767
-GRD,Grenada,Upper middle income,Americas,FH_PCT_TOTAL,2008,3.406862736
-MLT,Malta,High income,Europe,FH_PCT_TOTAL,2015,17.074798584
-BFA,Burkina Faso,Low income,Africa,FH_PCT_LARGE,2021,5.038036346
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,FH_PCT_IMPOV,2007,12.037847519
-SUR,Suriname,Upper middle income,Americas,FH_PCT_TOTAL,2022,10.672537804
-KOR,Republic of Korea,High income,Western Pacific,FH_PCT_LARGE,2021,5.2
-VUT,Vanuatu,Lower middle income,Western Pacific,FH_PCT_TOTAL,2019,13.293008804
-HND,Honduras,Lower middle income,Americas,FH_PCT_TOTAL,2004,26.01906395
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,FH_PCT_TOTAL,2013,4.809302807
-TLS,Timor-Leste,Lower middle income,South-East Asia,FH_PCT_IMPOV,2014,10.450228691
-TKL,Tokelau,Not classified,Western Pacific,FH_PCT_LARGE,2015,0.0
-NER,Niger,Low income,Africa,FH_PCT_IMPOV,2021,35.719173431
-YEM,Yemen,Low income,Eastern Mediterranean,FH_PCT_IMPOV,2014,24.867179871
-WSM,Samoa,Upper middle income,Western Pacific,FH_PCT_IMPOV,2018,11.737660408
-MHL,Marshall Islands,Upper middle income,Western Pacific,FH_PCT_LARGE,2019,0.467167646
-BEN,Benin,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,43.74640776
-BFA,Burkina Faso,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,44.09758554
-GNQ,Equatorial Guinea,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,68.4350872
-SLE,Sierra Leone,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,36.54224019
-ATG,Antigua and Barbuda,High income,Americas,GHED_OOPSCHE_SHA2011,2024,18.77807582
-PAN,Panama,High income,Americas,GHED_OOPSCHE_SHA2011,2024,41.46638836
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,33.87759976
-JOR,Jordan,Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,37.63392783
-LBY,Libya,Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,28.67615777
-BEL,Belgium,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.78064528
-CYP,Cyprus,High income,Europe,GHED_OOPSCHE_SHA2011,2024,16.94559195
-CZE,Czechia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,13.56208671
-DNK,Denmark,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.60984635
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.22050633
-LIE,Liechtenstein,High income,Europe,GHED_OOPSCHE_SHA2011,2024,19.68406728
-LTU,Lithuania,High income,Europe,GHED_OOPSCHE_SHA2011,2024,29.66851186
-MNE,Montenegro,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,28.34608008
-RUS,Russian Federation,High income,Europe,GHED_OOPSCHE_SHA2011,2024,29.08952032
-SMR,San Marino,High income,Europe,GHED_OOPSCHE_SHA2011,2024,13.73691185
-SVK,Slovakia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,20.22492001
-TJK,Tajikistan,Lower middle income,Europe,GHED_OOPSCHE_SHA2011,2024,62.74104761
-IND,India,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,50.13791743
-MDV,Maldives,Upper middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,16.5931045
-THA,Thailand,Upper middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,8.51811105
-KOR,Republic of Korea,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,31.03114135
-MHL,Marshall Islands,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.9225089
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,HWF_0001,2020,9.74
-MLT,Malta,High income,Europe,HWF_0001,2023,47.19
-BGR,Bulgaria,High income,Europe,HWF_0001,2023,43.92
-MKD,North Macedonia,Upper middle income,Europe,HWF_0001,2022,29.44
-AND,Andorra,High income,Europe,HWF_0001,2024,51.16
-MNG,Mongolia,Upper middle income,Western Pacific,HWF_0001,2024,45.96
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,HWF_0001,2021,12.84
-LKA,Sri Lanka,Upper middle income,South-East Asia,HWF_0001,2023,11.36
-EGY,Egypt,Lower middle income,Eastern Mediterranean,HWF_0001,2021,11.8
-PRK,Democratic People's Republic of Korea,Low income,South-East Asia,HWF_0001,2024,30.99
-GRD,Grenada,Upper middle income,Americas,HWF_0001,2018,13.83
-SWE,Sweden,High income,Europe,HWF_0001,2022,44.74
-ARE,United Arab Emirates,High income,Eastern Mediterranean,HWF_0001,2023,29.92
-TON,Tonga,Upper middle income,Western Pacific,HWF_0001,2021,10.14
-MOZ,Mozambique,Low income,Africa,HWF_0001,2024,0.91
-PRT,Portugal,High income,Europe,HWF_0001,2023,60.22
-TTO,Trinidad and Tobago,High income,Americas,HWF_0001,2021,41.57
-KHM,Cambodia,Lower middle income,Western Pacific,HWF_0001,2019,2.11
-VUT,Vanuatu,Lower middle income,Western Pacific,HWF_0001,2019,1.64
-CAF,Central African Republic,Low income,Africa,HWF_0001,2024,1.0
-SLV,El Salvador,Upper middle income,Americas,HWF_0001,2023,16.16
-KAZ,Kazakhstan,Upper middle income,Europe,HWF_0001,2024,30.59
-SDN,Sudan,Low income,Eastern Mediterranean,HWF_0001,2017,2.5
-BRB,Barbados,High income,Americas,HWF_0001,2023,23.98
-SUR,Suriname,Upper middle income,Americas,HWF_0001,2024,13.07
-SSD,South Sudan,Low income,Africa,HWF_0001,2024,1.49
-PER,Peru,Upper middle income,Americas,HWF_0001,2023,16.88
-ETH,Ethiopia,Low income,Africa,HWF_0001,2024,1.56
-HND,Honduras,Lower middle income,Americas,HWF_0001,2023,19.02
-ZAF,South Africa,Upper middle income,Africa,HWF_0006,2024,41.54
-BRN,Brunei Darussalam,High income,Western Pacific,HWF_0006,2024,64.95
-CHN,China,Upper middle income,Western Pacific,HWF_0006,2023,39.63
-NLD,Netherlands (Kingdom of the),High income,Europe,HWF_0006,2023,112.31
-UZB,Uzbekistan,Lower middle income,Europe,HWF_0006,2023,107.02
-AUT,Austria,High income,Europe,HWF_0006,2023,109.37
-ARM,Armenia,Upper middle income,Europe,HWF_0006,2022,47.47
-SLB,Solomon Islands,Lower middle income,Western Pacific,HWF_0006,2024,21.3
-COK,Cook Islands,Not classified,Western Pacific,HWF_0006,2024,97.81
-NIC,Nicaragua,Lower middle income,Americas,HWF_0006,2022,16.97
-MUS,Mauritius,Upper middle income,Africa,HWF_0006,2023,35.01
-BWA,Botswana,Upper middle income,Africa,HWF_0006,2024,30.23
-ISL,Iceland,High income,Europe,HWF_0006,2024,160.83
-KNA,Saint Kitts and Nevis,High income,Americas,HWF_0006,2023,65.81
-TKM,Turkmenistan,Upper middle income,Europe,HWF_0006,2024,34.72
-GHA,Ghana,Lower middle income,Africa,HWF_0006,2024,41.72
-GRC,Greece,High income,Europe,HWF_0006,2023,41.28
-SGP,Singapore,High income,Western Pacific,HWF_0006,2023,70.9
-ROU,Romania,High income,Europe,HWF_0006,2023,83.34
-JPN,Japan,High income,Western Pacific,HWF_0006,2022,124.44
-DMA,Dominica,Upper middle income,Americas,HWF_0006,2018,67.6
-JAM,Jamaica,Upper middle income,Americas,HWF_0006,2024,20.95
-QAT,Qatar,High income,Eastern Mediterranean,HWF_0006,2024,86.07
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,HWF_0006,2024,13.64
-KIR,Kiribati,Lower middle income,Western Pacific,HWF_0006,2023,39.02
-ALB,Albania,Upper middle income,Europe,HWF_0006,2020,58.21
-GTM,Guatemala,Upper middle income,Americas,HWF_0006,2023,22.73
-UKR,Ukraine,Upper middle income,Europe,HWF_0006,2023,60.79
-ZMB,Zambia,Lower middle income,Africa,HWF_0006,2024,16.72
-GAB,Gabon,Upper middle income,Africa,HWF_0006,2022,23.7
-STP,Sao Tome and Principe,Lower middle income,Africa,HWF_0006,2022,21.65
-MLI,Mali,Low income,Africa,UHC_INDEX_REPORTED,2023,41.0
-NOR,Norway,High income,Europe,UHC_INDEX_REPORTED,2023,89.0
-NRU,Naoero,High income,Western Pacific,UHC_INDEX_REPORTED,2023,62.0
-SEN,Senegal,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,48.0
-FJI,Fiji,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,69.0
-PHL,Philippines,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,69.0
-TUV,Tuvalu,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,65.0
-GMB,Gambia,Low income,Africa,UHC_INDEX_REPORTED,2023,53.0
-COM,Comoros,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,52.0
-ARG,Argentina,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,80.0
-VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,80.0
-CHL,Chile,High income,Americas,UHC_INDEX_REPORTED,2023,84.0
-ISR,Israel,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,76.0
-BLR,Belarus,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,80.0
-UGA,Uganda,Low income,Africa,UHC_INDEX_REPORTED,2023,54.0
-LBR,Liberia,Low income,Africa,UHC_INDEX_REPORTED,2023,49.0
-GUY,Guyana,High income,Americas,UHC_INDEX_REPORTED,2023,73.0
-SWZ,Eswatini,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,72.0
-IRL,Ireland,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
-MRT,Mauritania,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,40.0
-LSO,Lesotho,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,55.0
-IDN,Indonesia,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,67.0
-PER,Peru,Upper middle income,Americas,FH_PCT_LARGE,2022,5.064573765
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,FH_PCT_TOTAL,2021,7.469755173
-LUX,Luxembourg,High income,Europe,FH_PCT_IMPOV,2023,12.578625679
-SVK,Slovakia,High income,Europe,FH_PCT_TOTAL,2022,9.989079475
-IRQ,Iraq,Upper middle income,Eastern Mediterranean,FH_PCT_IMPOV,2017,24.632444382
-CRI,Costa Rica,High income,Americas,FH_PCT_IMPOV,2018,11.018811226
-MKD,North Macedonia,Upper middle income,Europe,FH_PCT_LARGE,2024,2.875636578
-CHE,Switzerland,High income,Europe,FH_PCT_IMPOV,2017,7.282202244
-PRT,Portugal,High income,Europe,FH_PCT_LARGE,2022,3.077525854
-BTN,Bhutan,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,8.590970993
-POL,Poland,High income,Europe,FH_PCT_IMPOV,2019,8.611168861
-BEN,Benin,Lower middle income,Africa,FH_PCT_TOTAL,2021,35.645301819
-USA,United States of America,High income,Americas,FH_PCT_IMPOV,2023,5.318991184
-DOM,Dominican Republic,Upper middle income,Americas,FH_PCT_IMPOV,2018,12.272553444
-ECU,Ecuador,Upper middle income,Americas,FH_PCT_IMPOV,2013,18.404062271
-MLT,Malta,High income,Europe,FH_PCT_LARGE,2015,6.356250286
-MEX,Mexico,Upper middle income,Americas,FH_PCT_IMPOV,2022,13.640861511
-KAZ,Kazakhstan,Upper middle income,Europe,FH_PCT_LARGE,2018,2.716407537
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,FH_PCT_LARGE,2021,2.37508893
-PAN,Panama,High income,Americas,FH_PCT_TOTAL,2017,18.013515472
-EGY,Egypt,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2019,15.851159096
-MNE,Montenegro,Upper middle income,Europe,FH_PCT_TOTAL,2015,12.093176842
-LVA,Latvia,High income,Europe,FH_PCT_IMPOV,2019,10.229310989
-BGR,Bulgaria,High income,Europe,FH_PCT_LARGE,2023,10.037151337
-MMR,Myanmar,Lower middle income,South-East Asia,FH_PCT_IMPOV,2017,20.629339218
-RUS,Russian Federation,High income,Europe,FH_PCT_TOTAL,2014,15.430352211
-SDN,Sudan,Low income,Eastern Mediterranean,FH_PCT_LARGE,2014,8.131894112
-DNK,Denmark,High income,Europe,FH_PCT_TOTAL,2010,7.374526024
-TJK,Tajikistan,Lower middle income,Europe,FH_PCT_TOTAL,2019,30.83830452
-SLV,El Salvador,Upper middle income,Americas,FH_PCT_LARGE,2019,1.639742017
-LKA,Sri Lanka,Upper middle income,South-East Asia,FH_PCT_LARGE,2019,1.86
-MNG,Mongolia,Upper middle income,Western Pacific,FH_PCT_LARGE,2023,7.115912437
-BFA,Burkina Faso,Low income,Africa,FH_PCT_TOTAL,2021,38.624763489
-CZE,Czechia,High income,Europe,FH_PCT_TOTAL,2023,10.001767159
-DJI,Djibouti,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2017,5.739276886
-SLE,Sierra Leone,Low income,Africa,FH_PCT_TOTAL,2018,47.893943787
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,FH_PCT_TOTAL,2022,15.647120476
-IND,India,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,30.9406147
-KOR,Republic of Korea,High income,Western Pacific,FH_PCT_TOTAL,2021,9.65
-MDV,Maldives,Upper middle income,South-East Asia,FH_PCT_TOTAL,2019,14.188616753
-LTU,Lithuania,High income,Europe,FH_PCT_TOTAL,2021,10.615915298
-SWE,Sweden,High income,Europe,FH_PCT_LARGE,1996,3.579614639
-ETH,Ethiopia,Low income,Africa,FH_PCT_LARGE,2021,1.007053852
-KHM,Cambodia,Lower middle income,Western Pacific,FH_PCT_LARGE,2023,7.990337849
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,FH_PCT_LARGE,2013,0.202206209
-SSD,South Sudan,Low income,Africa,FH_PCT_LARGE,2016,1.57395494
-MOZ,Mozambique,Low income,Africa,FH_PCT_LARGE,2019,0.582956612
-AND,Andorra,High income,Europe,FH_PCT_LARGE,2023,1.998897314
-DEU,Germany,High income,Europe,FH_PCT_IMPOV,2010,3.613975763
-JOR,Jordan,Upper middle income,Eastern Mediterranean,FH_PCT_TOTAL,2010,14.697138786
-TZA,United Republic of Tanzania,Lower middle income,Africa,FH_PCT_IMPOV,2020,33.892993927
-CYP,Cyprus,High income,Europe,FH_PCT_TOTAL,2023,11.73132515
-HND,Honduras,Lower middle income,Americas,FH_PCT_LARGE,2004,0.665984154
-TTO,Trinidad and Tobago,High income,Americas,FH_PCT_LARGE,2014,1.08052206
-SUR,Suriname,Upper middle income,Americas,FH_PCT_LARGE,2022,0.788747907
-CAF,Central African Republic,Low income,Africa,FH_PCT_LARGE,2021,2.323359251
-VUT,Vanuatu,Lower middle income,Western Pacific,FH_PCT_LARGE,2019,0.373897642
-TKL,Tokelau,Not classified,Western Pacific,FH_PCT_TOTAL,2015,1.276962876
-THA,Thailand,Upper middle income,South-East Asia,FH_PCT_TOTAL,2017,11.92
-BRB,Barbados,High income,Americas,FH_PCT_LARGE,2016,6.247376442
-TON,Tonga,Upper middle income,Western Pacific,FH_PCT_LARGE,2021,0.091286004
-BEL,Belgium,High income,Europe,FH_PCT_TOTAL,2009,12.280752182
-MHL,Marshall Islands,Upper middle income,Western Pacific,FH_PCT_TOTAL,2019,13.03832531
-LCA,Saint Lucia,Upper middle income,Americas,FH_PCT_IMPOV,2016,11.511317253
-GRD,Grenada,Upper middle income,Americas,FH_PCT_LARGE,2008,1.075554371
-CAF,Central African Republic,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,41.01794704
-ETH,Ethiopia,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,46.02212914
-MOZ,Mozambique,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,11.46615329
-SSD,South Sudan,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,24.02254601
-BOL,Bolivia (Plurinational State of),Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,29.17139462
-BRB,Barbados,High income,Americas,GHED_OOPSCHE_SHA2011,2024,46.43327458
-GRD,Grenada,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,45.74557722
-HND,Honduras,Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,50.06799796
-PER,Peru,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,24.19856593
-SLV,El Salvador,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,34.2556989
-SUR,Suriname,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,19.11743658
-TTO,Trinidad and Tobago,High income,Americas,GHED_OOPSCHE_SHA2011,2024,45.73087459
-ARE,United Arab Emirates,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,8.0799385
-EGY,Egypt,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,58.37189854
-SDN,Sudan,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,59.45508449
-AND,Andorra,High income,Europe,GHED_OOPSCHE_SHA2011,2024,17.52683537
-BGR,Bulgaria,High income,Europe,GHED_OOPSCHE_SHA2011,2024,34.11066179
-KAZ,Kazakhstan,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,31.93559734
-MKD,North Macedonia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,33.92890644
-MLT,Malta,High income,Europe,GHED_OOPSCHE_SHA2011,2024,29.62195454
-PRT,Portugal,High income,Europe,GHED_OOPSCHE_SHA2011,2024,28.66812211
-SWE,Sweden,High income,Europe,GHED_OOPSCHE_SHA2011,2024,12.82864447
-LKA,Sri Lanka,Upper middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,50.00200671
-FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,2.35025484
-KHM,Cambodia,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,58.26696751
-MNG,Mongolia,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,37.81768171
-TON,Tonga,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,6.40222569
-VUT,Vanuatu,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,7.30265003
-RUS,Russian Federation,High income,Europe,HWF_0001,2022,51.11
-KOR,Republic of Korea,High income,Western Pacific,HWF_0001,2023,26.63
-IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,HWF_0001,2023,18.11
-GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,HWF_0001,2023,33.54
-IND,India,Lower middle income,South-East Asia,HWF_0001,2024,9.55
-TJK,Tajikistan,Lower middle income,Europe,HWF_0001,2023,18.7
-THA,Thailand,Upper middle income,South-East Asia,HWF_0001,2023,5.91
-JOR,Jordan,Upper middle income,Eastern Mediterranean,HWF_0001,2024,32.62
-BEL,Belgium,High income,Europe,HWF_0001,2023,33.91
-DNK,Denmark,High income,Europe,HWF_0001,2023,45.3
-SMR,San Marino,High income,Europe,HWF_0001,2024,44.05
-CYP,Cyprus,High income,Europe,HWF_0001,2023,38.06
-LTU,Lithuania,High income,Europe,HWF_0001,2023,46.45
-SVK,Slovakia,High income,Europe,HWF_0001,2023,37.61
-BEN,Benin,Lower middle income,Africa,HWF_0001,2024,2.14
-MNE,Montenegro,Upper middle income,Europe,HWF_0001,2024,27.85
-CZE,Czechia,High income,Europe,HWF_0001,2023,42.39
-BFA,Burkina Faso,Low income,Africa,HWF_0001,2024,1.07
-SLE,Sierra Leone,Low income,Africa,HWF_0001,2022,1.34
-MDV,Maldives,Upper middle income,South-East Asia,HWF_0001,2021,23.0
-PAN,Panama,High income,Americas,HWF_0001,2022,16.25
-ATG,Antigua and Barbuda,High income,Americas,HWF_0001,2024,43.18
-GNQ,Equatorial Guinea,Upper middle income,Africa,HWF_0001,2022,1.53
-LBY,Libya,Upper middle income,Eastern Mediterranean,HWF_0001,2017,20.42
-MHL,Marshall Islands,Upper middle income,Western Pacific,HWF_0001,2021,11.35
-BLR,Belarus,Upper middle income,Europe,HWF_0006,2024,107.55
-LBR,Liberia,Low income,Africa,HWF_0006,2024,8.35
-NOR,Norway,High income,Europe,HWF_0006,2023,160.4
-ARG,Argentina,Upper middle income,Americas,HWF_0006,2023,64.87
-ISR,Israel,High income,Europe,HWF_0006,2024,62.14
-CHL,Chile,High income,Americas,HWF_0006,2024,47.16
-SWZ,Eswatini,Lower middle income,Africa,HWF_0006,2023,42.6
-VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,HWF_0006,2023,80.16
-IDN,Indonesia,Upper middle income,Western Pacific,HWF_0006,2024,33.0
-PHL,Philippines,Upper middle income,Western Pacific,HWF_0006,2024,52.87
-IRL,Ireland,High income,Europe,HWF_0006,2024,154.04
-MLI,Mali,Low income,Africa,HWF_0006,2024,3.45
-MRT,Mauritania,Lower middle income,Africa,HWF_0006,2022,16.09
-TUN,Tunisia,Lower middle income,Eastern Mediterranean,HWF_0006,2023,19.16
-NRU,Naoero,High income,Western Pacific,HWF_0006,2018,73.04
-COM,Comoros,Lower middle income,Africa,HWF_0006,2022,16.44
-GMB,Gambia,Low income,Africa,HWF_0006,2023,6.58
-GUY,Guyana,High income,Americas,HWF_0006,2024,48.43
-SEN,Senegal,Lower middle income,Africa,HWF_0006,2024,4.32
-LSO,Lesotho,Lower middle income,Africa,HWF_0006,2024,33.99
-TUV,Tuvalu,Upper middle income,Western Pacific,HWF_0006,2024,41.67
-FJI,Fiji,Upper middle income,Western Pacific,HWF_0006,2023,21.3
-UGA,Uganda,Low income,Africa,HWF_0006,2024,23.27
-NER,Niger,Low income,Africa,UHC_INDEX_REPORTED,2023,39.0
-GIN,Guinea,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,43.0
-MDG,Madagascar,Low income,Africa,UHC_INDEX_REPORTED,2023,33.0
-DZA,Algeria,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,70.0
-SRB,Serbia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,73.0
-EST,Estonia,High income,Europe,UHC_INDEX_REPORTED,2023,79.0
-TCD,Chad,Low income,Africa,UHC_INDEX_REPORTED,2023,26.0
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,70.0
-MWI,Malawi,Low income,Africa,UHC_INDEX_REPORTED,2023,52.0
-TLS,Timor-Leste,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,48.0
-COL,Colombia,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,82.0
-YEM,Yemen,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,43.0
-GEO,Georgia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,71.0
-KWT,Kuwait,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,84.0
-WSM,Samoa,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,62.0
-KEN,Kenya,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,57.0
-BLZ,Belize,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,70.0
-HRV,Croatia,High income,Europe,UHC_INDEX_REPORTED,2023,76.0
-SVN,Slovenia,High income,Europe,FH_PCT_LARGE,2022,1.70637393
-PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2023,3.52
-COD,Democratic Republic of the Congo,Low income,Africa,FH_PCT_TOTAL,2012,60.033721924
-HUN,Hungary,High income,Europe,FH_PCT_LARGE,2007,4.834778309
-CIV,Cote d'Ivoire,Lower middle income,Africa,FH_PCT_LARGE,2021,4.693911552
-JAM,Jamaica,Upper middle income,Americas,FH_PCT_IMPOV,2021,19.336717606
-NPL,Nepal,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,24.935323715
-PRY,Paraguay,Upper middle income,Americas,FH_PCT_TOTAL,2023,21.079999924
-MUS,Mauritius,Upper middle income,Africa,FH_PCT_IMPOV,2023,7.871697426
-XKX,Kosovo (in accordance with UN Security Council resolution 1244 (1999)),Upper middle income,,FH_PCT_IMPOV,2016,9.93292141
-KIR,Kiribati,Lower middle income,Western Pacific,FH_PCT_IMPOV,2019,2.088829517
-ALB,Albania,Upper middle income,Europe,FH_PCT_IMPOV,2017,10.928694725
-ARM,Armenia,Upper middle income,Europe,FH_PCT_IMPOV,2020,11.040817261
-CMR,Cameroon,Lower middle income,Africa,FH_PCT_TOTAL,2022,38.840911865
-VNM,Viet Nam,Upper middle income,Western Pacific,FH_PCT_LARGE,2020,4.146341324
-MDA,Republic of Moldova,Upper middle income,Europe,FH_PCT_LARGE,2023,4.510258198
-TGO,Togo,Lower middle income,Africa,FH_PCT_TOTAL,2021,31.266498566
-GRC,Greece,High income,Europe,FH_PCT_IMPOV,2023,13.329979897
-GHA,Ghana,Lower middle income,Africa,FH_PCT_IMPOV,2016,20.459133148
-ZAF,South Africa,Upper middle income,Africa,FH_PCT_IMPOV,2014,20.56479454
-ESP,Spain,High income,Europe,FH_PCT_LARGE,2023,3.517486811
-AZE,Azerbaijan,Upper middle income,Europe,FH_PCT_TOTAL,2005,9.057819366
-KGZ,Kyrgyzstan,Lower middle income,Europe,FH_PCT_TOTAL,2022,9.637414932
-SLB,Solomon Islands,Lower middle income,Western Pacific,FH_PCT_IMPOV,2012,6.831106663
-TUR,Türkiye,Upper middle income,Europe,FH_PCT_LARGE,2016,1.404265165
-UKR,Ukraine,Upper middle income,Europe,FH_PCT_IMPOV,2019,10.162851334
-CHN,China,Upper middle income,Western Pacific,FH_PCT_IMPOV,2018,24.550168991
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,FH_PCT_TOTAL,2022,8.580740929
-NGA,Nigeria,Lower middle income,Africa,FH_PCT_LARGE,2022,5.150880337
-OMN,Oman,High income,Eastern Mediterranean,FH_PCT_TOTAL,1999,8.46172142
-ROU,Romania,High income,Europe,FH_PCT_IMPOV,2016,9.754321098
-STP,Sao Tome and Principe,Lower middle income,Africa,FH_PCT_IMPOV,2017,16.674882889
-BGD,Bangladesh,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,41.7
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2018,33.875389099
-FIN,Finland,High income,Europe,FH_PCT_TOTAL,2016,10.149531364
-URY,Uruguay,High income,Americas,FH_PCT_LARGE,2016,1.651383996
-BWA,Botswana,Upper middle income,Africa,FH_PCT_IMPOV,2015,10.809547424
-LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,FH_PCT_IMPOV,2018,9.874927521
-NIC,Nicaragua,Lower middle income,Americas,FH_PCT_IMPOV,2014,24.185483932
-RWA,Rwanda,Low income,Africa,FH_PCT_TOTAL,2016,33.366641998
-NIU,Niue,Not classified,Western Pacific,FH_PCT_TOTAL,2015,0.0
-NAM,Namibia,Lower middle income,Africa,FH_PCT_TOTAL,2015,26.959747314
-BRA,Brazil,Upper middle income,Americas,FH_PCT_TOTAL,2017,24.036560059
-ITA,Italy,High income,Europe,FH_PCT_LARGE,2010,3.068204403
-COK,Cook Islands,Not classified,Western Pacific,FH_PCT_IMPOV,2015,5.303515911
-GTM,Guatemala,Upper middle income,Americas,FH_PCT_IMPOV,2023,18.475431442
-ISL,Iceland,High income,Europe,FH_PCT_IMPOV,1995,7.002083778
-ZMB,Zambia,Lower middle income,Africa,FH_PCT_IMPOV,2015,13.971698761
-UZB,Uzbekistan,Lower middle income,Europe,FH_PCT_IMPOV,2003,21.319768906
-GNB,Guinea-Bissau,Low income,Africa,FH_PCT_TOTAL,2021,38.178649902
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,1999,33.263660431
-COG,Congo,Lower middle income,Africa,FH_PCT_LARGE,2011,2.410471201
-SYC,Seychelles,High income,Africa,FH_PCT_LARGE,2013,1.308930397
-SOM,Somalia,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2017,35.891517639
-CPV,Cabo Verde,Upper middle income,Africa,FH_PCT_TOTAL,2015,23.271631241
-AUT,Austria,High income,Europe,FH_PCT_IMPOV,1999,6.342608929
-NLD,Netherlands (Kingdom of the),High income,Europe,FH_PCT_IMPOV,2015,2.276743174
-BDI,Burundi,Low income,Africa,FH_PCT_LARGE,2013,1.343946576
-MYS,Malaysia,Upper middle income,Western Pacific,FH_PCT_TOTAL,2022,17.82134819
-ZWE,Zimbabwe,Lower middle income,Africa,FH_PCT_TOTAL,2017,13.371522903
+AFG,Afghanistan,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,42.0
+AGO,Angola,Lower middle income,Africa,FH_PCT_IMPOV,2018,31.723735809
+AGO,Angola,Lower middle income,Africa,FH_PCT_LARGE,2018,7.804738998
 AGO,Angola,Lower middle income,Africa,FH_PCT_TOTAL,2018,39.5284729
-MAR,Morocco,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2013,6.594268799
-GAB,Gabon,Upper middle income,Africa,FH_PCT_IMPOV,2017,18.576465607
-HTI,Haiti,Lower middle income,Americas,FH_PCT_TOTAL,2013,24.497661591
-KNA,Saint Kitts and Nevis,High income,Americas,FH_PCT_IMPOV,2007,10.16088295
-BDI,Burundi,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,32.46049522
-CIV,Cote d'Ivoire,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,30.8598124
-COG,Congo,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,34.04359428
-NGA,Nigeria,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,59.06616341
-SYC,Seychelles,High income,Africa,GHED_OOPSCHE_SHA2011,2024,30.26740067
-URY,Uruguay,High income,Americas,GHED_OOPSCHE_SHA2011,2024,16.24854183
-MAR,Morocco,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,35.29075891
-PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,44.8684989
-ESP,Spain,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.46746199
-FRA,France,High income,Europe,GHED_OOPSCHE_SHA2011,2024,10.17350255
-HUN,Hungary,High income,Europe,GHED_OOPSCHE_SHA2011,2024,22.79960899
-ITA,Italy,High income,Europe,GHED_OOPSCHE_SHA2011,2024,22.97774771
-MDA,Republic of Moldova,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,25.79835517
-SVN,Slovenia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,12.87833644
-TUR,Türkiye,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,19.96243016
-PNG,Papua New Guinea,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,10.44009106
-VNM,Viet Nam,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,34.00656003
-KGZ,Kyrgyzstan,Lower middle income,Europe,HWF_0001,2024,15.45
-BIH,Bosnia and Herzegovina,Upper middle income,Europe,HWF_0001,2019,25.84
-PAK,Pakistan,Lower middle income,Eastern Mediterranean,HWF_0001,2024,12.84
-BRA,Brazil,Upper middle income,Americas,HWF_0001,2024,24.99
-LBN,Lebanon,Lower middle income,Eastern Mediterranean,HWF_0001,2020,26.8
-BHR,Bahrain,High income,Eastern Mediterranean,HWF_0001,2020,7.41
-ERI,Eritrea,Low income,Africa,HWF_0001,2023,0.89
-AUS,Australia,High income,Western Pacific,HWF_0001,2023,42.28
-BGD,Bangladesh,Lower middle income,South-East Asia,HWF_0001,2023,7.22
-CPV,Cabo Verde,Upper middle income,Africa,HWF_0001,2023,7.3
-ZWE,Zimbabwe,Lower middle income,Africa,HWF_0001,2024,1.86
-CMR,Cameroon,Lower middle income,Africa,HWF_0001,2024,0.88
-PRY,Paraguay,Upper middle income,Americas,HWF_0001,2022,38.93
-FIN,Finland,High income,Europe,HWF_0001,2023,28.75
-OMN,Oman,High income,Eastern Mediterranean,HWF_0001,2024,21.37
-SOM,Somalia,Low income,Eastern Mediterranean,HWF_0001,2024,0.65
-TGO,Togo,Lower middle income,Africa,HWF_0001,2024,0.59
-CUB,Cuba,Upper middle income,Americas,HWF_0001,2022,85.05
-NAM,Namibia,Lower middle income,Africa,HWF_0001,2024,5.58
-AZE,Azerbaijan,Upper middle income,Europe,HWF_0001,2022,31.85
-NIU,Niue,Not classified,Western Pacific,HWF_0001,2024,22.22
-MYS,Malaysia,Upper middle income,Western Pacific,HWF_0001,2024,22.72
-COD,Democratic Republic of the Congo,Low income,Africa,HWF_0001,2022,2.08
-RWA,Rwanda,Low income,Africa,HWF_0001,2024,1.77
-CAN,Canada,High income,Americas,HWF_0001,2024,28.54
-GNB,Guinea-Bissau,Low income,Africa,HWF_0001,2024,2.49
-NPL,Nepal,Lower middle income,South-East Asia,HWF_0001,2024,10.88
+AGO,Angola,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,36.45771526
 AGO,Angola,Lower middle income,Africa,HWF_0001,2024,2.02
-HTI,Haiti,Lower middle income,Americas,HWF_0001,2022,2.92
-VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,HWF_0001,2017,16.64
-SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,HWF_0006,2022,14.35
-HRV,Croatia,High income,Europe,HWF_0006,2023,80.45
-SRB,Serbia,Upper middle income,Europe,HWF_0006,2023,70.15
-MDG,Madagascar,Low income,Africa,HWF_0006,2024,2.68
-MWI,Malawi,Low income,Africa,HWF_0006,2024,5.78
-TLS,Timor-Leste,Lower middle income,South-East Asia,HWF_0006,2023,15.17
-COL,Colombia,Upper middle income,Americas,HWF_0006,2024,15.73
-NER,Niger,Low income,Africa,HWF_0006,2023,4.21
-EST,Estonia,High income,Europe,HWF_0006,2023,70.41
+AGO,Angola,Lower middle income,Africa,HWF_0006,2024,13.9
+AGO,Angola,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,44.0
+ALB,Albania,Upper middle income,Europe,FH_PCT_IMPOV,2017,10.928694725
+ALB,Albania,Upper middle income,Europe,FH_PCT_LARGE,2017,3.887239218
+ALB,Albania,Upper middle income,Europe,FH_PCT_TOTAL,2017,14.815934181
+ALB,Albania,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,48.69971053
+ALB,Albania,Upper middle income,Europe,HWF_0001,2020,18.79
+ALB,Albania,Upper middle income,Europe,HWF_0006,2020,58.21
+ALB,Albania,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,71.0
+AND,Andorra,High income,Europe,FH_PCT_IMPOV,2023,3.579903841
+AND,Andorra,High income,Europe,FH_PCT_LARGE,2023,1.998897314
+AND,Andorra,High income,Europe,FH_PCT_TOTAL,2023,5.578801155
+AND,Andorra,High income,Europe,GHED_OOPSCHE_SHA2011,2024,17.52683537
+AND,Andorra,High income,Europe,HWF_0001,2024,51.16
+AND,Andorra,High income,Europe,HWF_0006,2024,49.45
+AND,Andorra,High income,Europe,UHC_INDEX_REPORTED,2023,75.0
+ARE,United Arab Emirates,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,8.0799385
+ARE,United Arab Emirates,High income,Eastern Mediterranean,HWF_0001,2023,29.92
+ARE,United Arab Emirates,High income,Eastern Mediterranean,HWF_0006,2023,61.56
+ARE,United Arab Emirates,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,84.0
+ARG,Argentina,Upper middle income,Americas,FH_PCT_IMPOV,2017,33.467685699
+ARG,Argentina,Upper middle income,Americas,FH_PCT_LARGE,2017,2.393161774
+ARG,Argentina,Upper middle income,Americas,FH_PCT_TOTAL,2017,35.860847473
+ARG,Argentina,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,22.22606849
+ARG,Argentina,Upper middle income,Americas,HWF_0001,2023,50.88
+ARG,Argentina,Upper middle income,Americas,HWF_0006,2023,64.87
+ARG,Argentina,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,80.0
+ARM,Armenia,Upper middle income,Europe,FH_PCT_IMPOV,2020,11.040817261
+ARM,Armenia,Upper middle income,Europe,FH_PCT_LARGE,2020,12.474658966
+ARM,Armenia,Upper middle income,Europe,FH_PCT_TOTAL,2020,23.515476227
+ARM,Armenia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,78.93868027
+ARM,Armenia,Upper middle income,Europe,HWF_0001,2022,33.6
+ARM,Armenia,Upper middle income,Europe,HWF_0006,2022,47.47
+ARM,Armenia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,69.0
+ATG,Antigua and Barbuda,High income,Americas,GHED_OOPSCHE_SHA2011,2024,18.77807582
+ATG,Antigua and Barbuda,High income,Americas,HWF_0001,2024,43.18
+ATG,Antigua and Barbuda,High income,Americas,HWF_0006,2024,50.75
+ATG,Antigua and Barbuda,High income,Americas,UHC_INDEX_REPORTED,2023,81.0
+AUS,Australia,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,15.47329188
+AUS,Australia,High income,Western Pacific,HWF_0001,2023,42.28
+AUS,Australia,High income,Western Pacific,HWF_0006,2024,144.31
+AUS,Australia,High income,Western Pacific,UHC_INDEX_REPORTED,2023,89.0
+AUT,Austria,High income,Europe,FH_PCT_IMPOV,1999,6.342608929
+AUT,Austria,High income,Europe,FH_PCT_LARGE,1999,2.284886599
+AUT,Austria,High income,Europe,FH_PCT_TOTAL,1999,8.627495766
+AUT,Austria,High income,Europe,GHED_OOPSCHE_SHA2011,2024,16.72275877
+AUT,Austria,High income,Europe,HWF_0001,2024,56.7
+AUT,Austria,High income,Europe,HWF_0006,2023,109.37
+AUT,Austria,High income,Europe,UHC_INDEX_REPORTED,2023,84.0
+AZE,Azerbaijan,Upper middle income,Europe,FH_PCT_IMPOV,2005,4.328249454
+AZE,Azerbaijan,Upper middle income,Europe,FH_PCT_LARGE,2005,4.729569912
+AZE,Azerbaijan,Upper middle income,Europe,FH_PCT_TOTAL,2005,9.057819366
+AZE,Azerbaijan,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,51.81052921
+AZE,Azerbaijan,Upper middle income,Europe,HWF_0001,2022,31.85
+AZE,Azerbaijan,Upper middle income,Europe,HWF_0006,2022,55.78
+AZE,Azerbaijan,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,67.0
+BDI,Burundi,Low income,Africa,FH_PCT_IMPOV,2013,55.291137695
+BDI,Burundi,Low income,Africa,FH_PCT_LARGE,2013,1.343946576
+BDI,Burundi,Low income,Africa,FH_PCT_TOTAL,2013,56.63508606
+BDI,Burundi,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,32.46049522
+BDI,Burundi,Low income,Africa,HWF_0001,2024,0.83
+BDI,Burundi,Low income,Africa,HWF_0006,2023,7.94
+BDI,Burundi,Low income,Africa,UHC_INDEX_REPORTED,2023,48.0
+BEL,Belgium,High income,Europe,FH_PCT_IMPOV,2009,7.851107597
+BEL,Belgium,High income,Europe,FH_PCT_LARGE,2009,4.429645061
+BEL,Belgium,High income,Europe,FH_PCT_TOTAL,2009,12.280752182
+BEL,Belgium,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.78064528
+BEL,Belgium,High income,Europe,HWF_0001,2023,33.91
+BEL,Belgium,High income,Europe,HWF_0006,2022,122.92
+BEL,Belgium,High income,Europe,UHC_INDEX_REPORTED,2023,86.0
+BEN,Benin,Lower middle income,Africa,FH_PCT_IMPOV,2021,28.927621841
+BEN,Benin,Lower middle income,Africa,FH_PCT_LARGE,2021,6.717680931
+BEN,Benin,Lower middle income,Africa,FH_PCT_TOTAL,2021,35.645301819
+BEN,Benin,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,43.74640776
+BEN,Benin,Lower middle income,Africa,HWF_0001,2024,2.14
+BEN,Benin,Lower middle income,Africa,HWF_0006,2024,6.12
+BEN,Benin,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,38.0
+BFA,Burkina Faso,Low income,Africa,FH_PCT_IMPOV,2021,33.586727142
+BFA,Burkina Faso,Low income,Africa,FH_PCT_LARGE,2021,5.038036346
+BFA,Burkina Faso,Low income,Africa,FH_PCT_TOTAL,2021,38.624763489
+BFA,Burkina Faso,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,44.09758554
+BFA,Burkina Faso,Low income,Africa,HWF_0001,2024,1.07
+BFA,Burkina Faso,Low income,Africa,HWF_0006,2024,8.24
+BFA,Burkina Faso,Low income,Africa,UHC_INDEX_REPORTED,2023,47.0
+BGD,Bangladesh,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,27.57
+BGD,Bangladesh,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,14.13
+BGD,Bangladesh,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,41.7
+BGD,Bangladesh,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,80.49439868
+BGD,Bangladesh,Lower middle income,South-East Asia,HWF_0001,2023,7.22
+BGD,Bangladesh,Lower middle income,South-East Asia,HWF_0006,2023,6.64
+BGD,Bangladesh,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,54.0
+BGR,Bulgaria,High income,Europe,FH_PCT_IMPOV,2023,8.7087183
+BGR,Bulgaria,High income,Europe,FH_PCT_LARGE,2023,10.037151337
+BGR,Bulgaria,High income,Europe,FH_PCT_TOTAL,2023,18.745868683
+BGR,Bulgaria,High income,Europe,GHED_OOPSCHE_SHA2011,2024,34.11066179
+BGR,Bulgaria,High income,Europe,HWF_0001,2023,43.92
+BGR,Bulgaria,High income,Europe,HWF_0006,2023,46.83
+BGR,Bulgaria,High income,Europe,UHC_INDEX_REPORTED,2023,73.0
+BHR,Bahrain,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,27.95505047
+BHR,Bahrain,High income,Eastern Mediterranean,HWF_0001,2020,7.41
+BHR,Bahrain,High income,Eastern Mediterranean,HWF_0006,2020,26.48
+BHR,Bahrain,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,78.0
+BHS,Bahamas,High income,Americas,GHED_OOPSCHE_SHA2011,2024,26.54398316
+BHS,Bahamas,High income,Americas,HWF_0001,2017,18.95
+BHS,Bahamas,High income,Americas,HWF_0006,2023,42.24
+BHS,Bahamas,High income,Americas,UHC_INDEX_REPORTED,2023,80.0
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,FH_PCT_IMPOV,2022,6.178526878
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,FH_PCT_LARGE,2022,2.40221405
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,FH_PCT_TOTAL,2022,8.580740929
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,31.25478412
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,HWF_0001,2019,25.84
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,HWF_0006,2022,67.27
+BIH,Bosnia and Herzegovina,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,64.0
+BLR,Belarus,Upper middle income,Europe,FH_PCT_IMPOV,2020,7.809066772
+BLR,Belarus,Upper middle income,Europe,FH_PCT_LARGE,2020,4.372318745
+BLR,Belarus,Upper middle income,Europe,FH_PCT_TOTAL,2020,12.181385994
+BLR,Belarus,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,30.66787826
+BLR,Belarus,Upper middle income,Europe,HWF_0001,2024,47.96
+BLR,Belarus,Upper middle income,Europe,HWF_0006,2024,107.55
+BLR,Belarus,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,80.0
+BLZ,Belize,Upper middle income,Americas,FH_PCT_IMPOV,2018,15.117157936
+BLZ,Belize,Upper middle income,Americas,FH_PCT_LARGE,2018,1.963693976
+BLZ,Belize,Upper middle income,Americas,FH_PCT_TOTAL,2018,17.080852509
+BLZ,Belize,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,21.56465369
+BLZ,Belize,Upper middle income,Americas,HWF_0001,2021,13.36
 BLZ,Belize,Upper middle income,Americas,HWF_0006,2023,20.6
-KEN,Kenya,Lower middle income,Africa,HWF_0006,2024,12.12
-GEO,Georgia,Upper middle income,Europe,HWF_0006,2024,56.87
-TCD,Chad,Low income,Africa,HWF_0006,2024,3.62
-GIN,Guinea,Lower middle income,Africa,HWF_0006,2024,1.99
+BLZ,Belize,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,70.0
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,FH_PCT_IMPOV,2021,11.03151989
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,FH_PCT_LARGE,2021,2.37508893
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,FH_PCT_TOTAL,2021,13.406608582
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,29.17139462
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,HWF_0001,2021,12.84
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,HWF_0006,2021,16.24
+BOL,Bolivia (Plurinational State of),Lower middle income,Americas,UHC_INDEX_REPORTED,2023,67.0
+BRA,Brazil,Upper middle income,Americas,FH_PCT_IMPOV,2017,20.045906067
+BRA,Brazil,Upper middle income,Americas,FH_PCT_LARGE,2017,3.990654707
+BRA,Brazil,Upper middle income,Americas,FH_PCT_TOTAL,2017,24.036560059
+BRA,Brazil,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,27.18338774
+BRA,Brazil,Upper middle income,Americas,HWF_0001,2024,24.99
+BRA,Brazil,Upper middle income,Americas,HWF_0006,2024,58.32
+BRA,Brazil,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,84.0
+BRB,Barbados,High income,Americas,FH_PCT_IMPOV,2016,9.622534752
+BRB,Barbados,High income,Americas,FH_PCT_LARGE,2016,6.247376442
+BRB,Barbados,High income,Americas,FH_PCT_TOTAL,2016,15.869911194
+BRB,Barbados,High income,Americas,GHED_OOPSCHE_SHA2011,2024,46.43327458
+BRB,Barbados,High income,Americas,HWF_0001,2023,23.98
+BRB,Barbados,High income,Americas,HWF_0006,2023,41.37
+BRB,Barbados,High income,Americas,UHC_INDEX_REPORTED,2023,82.0
+BRN,Brunei Darussalam,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,3.8291392
+BRN,Brunei Darussalam,High income,Western Pacific,HWF_0001,2024,21.79
+BRN,Brunei Darussalam,High income,Western Pacific,HWF_0006,2024,64.95
+BRN,Brunei Darussalam,High income,Western Pacific,UHC_INDEX_REPORTED,2023,84.0
+BTN,Bhutan,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,8.590970993
+BTN,Bhutan,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,0.387927622
+BTN,Bhutan,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,8.978899002
+BTN,Bhutan,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,9.1171969
+BTN,Bhutan,Lower middle income,South-East Asia,HWF_0001,2022,5.53
+BTN,Bhutan,Lower middle income,South-East Asia,HWF_0006,2022,20.52
+BTN,Bhutan,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,69.0
+BWA,Botswana,Upper middle income,Africa,FH_PCT_IMPOV,2015,10.809547424
+BWA,Botswana,Upper middle income,Africa,FH_PCT_LARGE,2015,1.006904125
+BWA,Botswana,Upper middle income,Africa,FH_PCT_TOTAL,2015,11.816451073
+BWA,Botswana,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,4.28855241
+BWA,Botswana,Upper middle income,Africa,HWF_0001,2024,4.28
+BWA,Botswana,Upper middle income,Africa,HWF_0006,2024,30.23
+BWA,Botswana,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,60.0
+CAF,Central African Republic,Low income,Africa,FH_PCT_IMPOV,2021,50.642345428
+CAF,Central African Republic,Low income,Africa,FH_PCT_LARGE,2021,2.323359251
+CAF,Central African Republic,Low income,Africa,FH_PCT_TOTAL,2021,52.965702057
+CAF,Central African Republic,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,41.01794704
+CAF,Central African Republic,Low income,Africa,HWF_0001,2024,1.0
+CAF,Central African Republic,Low income,Africa,HWF_0006,2024,4.37
+CAF,Central African Republic,Low income,Africa,UHC_INDEX_REPORTED,2023,39.0
+CAN,Canada,High income,Americas,GHED_OOPSCHE_SHA2011,2024,15.02958551
+CAN,Canada,High income,Americas,HWF_0001,2024,28.54
+CAN,Canada,High income,Americas,HWF_0006,2024,116.18
+CAN,Canada,High income,Americas,UHC_INDEX_REPORTED,2023,92.0
+CHE,Switzerland,High income,Europe,FH_PCT_IMPOV,2017,7.282202244
+CHE,Switzerland,High income,Europe,FH_PCT_LARGE,2017,3.028436184
+CHE,Switzerland,High income,Europe,FH_PCT_TOTAL,2017,10.310638428
+CHE,Switzerland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.50917386
+CHE,Switzerland,High income,Europe,HWF_0001,2023,45.59
+CHE,Switzerland,High income,Europe,HWF_0006,2023,191.96
+CHE,Switzerland,High income,Europe,UHC_INDEX_REPORTED,2023,87.0
+CHL,Chile,High income,Americas,FH_PCT_IMPOV,2021,11.364894867
+CHL,Chile,High income,Americas,FH_PCT_LARGE,2021,6.016324997
+CHL,Chile,High income,Americas,FH_PCT_TOTAL,2021,17.381219864
+CHL,Chile,High income,Americas,GHED_OOPSCHE_SHA2011,2024,37.91671676
+CHL,Chile,High income,Americas,HWF_0001,2024,34.9
+CHL,Chile,High income,Americas,HWF_0006,2024,47.16
+CHL,Chile,High income,Americas,UHC_INDEX_REPORTED,2023,84.0
+CHN,China,Upper middle income,Western Pacific,FH_PCT_IMPOV,2018,24.550168991
+CHN,China,Upper middle income,Western Pacific,FH_PCT_LARGE,2018,9.004148483
+CHN,China,Upper middle income,Western Pacific,FH_PCT_TOTAL,2018,33.554317474
+CHN,China,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,33.87603536
+CHN,China,Upper middle income,Western Pacific,HWF_0001,2023,28.19
+CHN,China,Upper middle income,Western Pacific,HWF_0006,2023,39.63
+CHN,China,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,85.0
+CIV,Cote d'Ivoire,Lower middle income,Africa,FH_PCT_IMPOV,2021,24.157224655
+CIV,Cote d'Ivoire,Lower middle income,Africa,FH_PCT_LARGE,2021,4.693911552
+CIV,Cote d'Ivoire,Lower middle income,Africa,FH_PCT_TOTAL,2021,28.851137161
+CIV,Cote d'Ivoire,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,30.8598124
+CIV,Cote d'Ivoire,Lower middle income,Africa,HWF_0001,2024,2.55
+CIV,Cote d'Ivoire,Lower middle income,Africa,HWF_0006,2024,9.93
+CIV,Cote d'Ivoire,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,46.0
+CMR,Cameroon,Lower middle income,Africa,FH_PCT_IMPOV,2022,32.49728775
+CMR,Cameroon,Lower middle income,Africa,FH_PCT_LARGE,2022,6.343626976
+CMR,Cameroon,Lower middle income,Africa,FH_PCT_TOTAL,2022,38.840911865
+CMR,Cameroon,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,68.49853064
+CMR,Cameroon,Lower middle income,Africa,HWF_0001,2024,0.88
+CMR,Cameroon,Lower middle income,Africa,HWF_0006,2022,6.59
+CMR,Cameroon,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,48.0
+COD,Democratic Republic of the Congo,Low income,Africa,FH_PCT_IMPOV,2012,58.598861694
+COD,Democratic Republic of the Congo,Low income,Africa,FH_PCT_LARGE,2012,1.434859633
+COD,Democratic Republic of the Congo,Low income,Africa,FH_PCT_TOTAL,2012,60.033721924
+COD,Democratic Republic of the Congo,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,47.92105861
+COD,Democratic Republic of the Congo,Low income,Africa,HWF_0001,2022,2.08
+COD,Democratic Republic of the Congo,Low income,Africa,HWF_0006,2022,11.68
+COD,Democratic Republic of the Congo,Low income,Africa,UHC_INDEX_REPORTED,2023,41.0
+COG,Congo,Lower middle income,Africa,FH_PCT_IMPOV,2011,33.719314575
+COG,Congo,Lower middle income,Africa,FH_PCT_LARGE,2011,2.410471201
+COG,Congo,Lower middle income,Africa,FH_PCT_TOTAL,2011,36.12978363
+COG,Congo,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,34.04359428
+COG,Congo,Lower middle income,Africa,HWF_0001,2024,4.98
+COG,Congo,Lower middle income,Africa,HWF_0006,2024,13.35
+COG,Congo,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,45.0
+COK,Cook Islands,Not classified,Western Pacific,FH_PCT_IMPOV,2015,5.303515911
+COK,Cook Islands,Not classified,Western Pacific,FH_PCT_LARGE,2015,0.076455183
+COK,Cook Islands,Not classified,Western Pacific,FH_PCT_TOTAL,2015,5.379971027
+COK,Cook Islands,Not classified,Western Pacific,GHED_OOPSCHE_SHA2011,2024,4.46146254
+COK,Cook Islands,Not classified,Western Pacific,HWF_0001,2024,19.71
+COK,Cook Islands,Not classified,Western Pacific,HWF_0006,2024,97.81
+COK,Cook Islands,Not classified,Western Pacific,UHC_INDEX_REPORTED,2023,75.0
+COL,Colombia,Upper middle income,Americas,FH_PCT_IMPOV,2021,6.255211353
+COL,Colombia,Upper middle income,Americas,FH_PCT_LARGE,2021,6.28010416
+COL,Colombia,Upper middle income,Americas,FH_PCT_TOTAL,2021,12.535315514
+COL,Colombia,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,14.73790537
+COL,Colombia,Upper middle income,Americas,HWF_0001,2023,25.37
+COL,Colombia,Upper middle income,Americas,HWF_0006,2024,15.73
+COL,Colombia,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,82.0
+COM,Comoros,Lower middle income,Africa,FH_PCT_IMPOV,2014,28.701602936
+COM,Comoros,Lower middle income,Africa,FH_PCT_LARGE,2014,3.73697567
+COM,Comoros,Lower middle income,Africa,FH_PCT_TOTAL,2014,32.438579559
+COM,Comoros,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,59.08040962
+COM,Comoros,Lower middle income,Africa,HWF_0001,2022,4.24
+COM,Comoros,Lower middle income,Africa,HWF_0006,2022,16.44
+COM,Comoros,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,52.0
+CPV,Cabo Verde,Upper middle income,Africa,FH_PCT_IMPOV,2015,21.240882874
+CPV,Cabo Verde,Upper middle income,Africa,FH_PCT_LARGE,2015,2.030747652
+CPV,Cabo Verde,Upper middle income,Africa,FH_PCT_TOTAL,2015,23.271631241
+CPV,Cabo Verde,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,26.8330368
+CPV,Cabo Verde,Upper middle income,Africa,HWF_0001,2023,7.3
+CPV,Cabo Verde,Upper middle income,Africa,HWF_0006,2023,17.98
+CPV,Cabo Verde,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,71.0
+CRI,Costa Rica,High income,Americas,FH_PCT_IMPOV,2018,11.018811226
+CRI,Costa Rica,High income,Americas,FH_PCT_LARGE,2018,2.403032064
+CRI,Costa Rica,High income,Americas,FH_PCT_TOTAL,2018,13.421842575
+CRI,Costa Rica,High income,Americas,GHED_OOPSCHE_SHA2011,2024,24.93331804
+CRI,Costa Rica,High income,Americas,HWF_0001,2022,26.87
+CRI,Costa Rica,High income,Americas,HWF_0006,2022,30.71
+CRI,Costa Rica,High income,Americas,UHC_INDEX_REPORTED,2023,84.0
+CUB,Cuba,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,19.93389177
+CUB,Cuba,Upper middle income,Americas,HWF_0001,2022,85.05
+CUB,Cuba,Upper middle income,Americas,HWF_0006,2022,71.94
+CUB,Cuba,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,86.0
+CYP,Cyprus,High income,Europe,FH_PCT_IMPOV,2023,8.683292389
+CYP,Cyprus,High income,Europe,FH_PCT_LARGE,2023,3.048032761
+CYP,Cyprus,High income,Europe,FH_PCT_TOTAL,2023,11.73132515
+CYP,Cyprus,High income,Europe,GHED_OOPSCHE_SHA2011,2024,16.94559195
+CYP,Cyprus,High income,Europe,HWF_0001,2023,38.06
+CYP,Cyprus,High income,Europe,HWF_0006,2023,39.84
+CYP,Cyprus,High income,Europe,UHC_INDEX_REPORTED,2023,76.0
+CZE,Czechia,High income,Europe,FH_PCT_IMPOV,2023,7.243688107
+CZE,Czechia,High income,Europe,FH_PCT_LARGE,2023,2.758079052
+CZE,Czechia,High income,Europe,FH_PCT_TOTAL,2023,10.001767159
+CZE,Czechia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,13.56208671
+CZE,Czechia,High income,Europe,HWF_0001,2023,42.39
+CZE,Czechia,High income,Europe,HWF_0006,2023,94.24
+CZE,Czechia,High income,Europe,UHC_INDEX_REPORTED,2023,83.0
+DEU,Germany,High income,Europe,FH_PCT_IMPOV,2010,3.613975763
+DEU,Germany,High income,Europe,FH_PCT_LARGE,2010,1.189874887
+DEU,Germany,High income,Europe,FH_PCT_TOTAL,2010,4.803850651
+DEU,Germany,High income,Europe,GHED_OOPSCHE_SHA2011,2024,11.10350034
+DEU,Germany,High income,Europe,HWF_0001,2023,45.93
+DEU,Germany,High income,Europe,HWF_0006,2023,123.95
+DEU,Germany,High income,Europe,UHC_INDEX_REPORTED,2023,87.0
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2017,5.739276886
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2017,0.778577805
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2017,6.517854691
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,29.99753281
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,HWF_0001,2022,2.11
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,HWF_0006,2022,1.94
+DJI,Djibouti,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,47.0
+DMA,Dominica,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,35.12120541
+DMA,Dominica,Upper middle income,Americas,HWF_0001,2018,11.58
+DMA,Dominica,Upper middle income,Americas,HWF_0006,2018,67.6
+DMA,Dominica,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,75.0
+DNK,Denmark,High income,Europe,FH_PCT_IMPOV,2010,5.976412773
+DNK,Denmark,High income,Europe,FH_PCT_LARGE,2010,1.398113608
+DNK,Denmark,High income,Europe,FH_PCT_TOTAL,2010,7.374526024
+DNK,Denmark,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.60984635
+DNK,Denmark,High income,Europe,HWF_0001,2023,45.3
+DNK,Denmark,High income,Europe,HWF_0006,2023,109.3
+DNK,Denmark,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
+DOM,Dominican Republic,Upper middle income,Americas,FH_PCT_IMPOV,2018,12.272553444
+DOM,Dominican Republic,Upper middle income,Americas,FH_PCT_LARGE,2018,3.276519537
+DOM,Dominican Republic,Upper middle income,Americas,FH_PCT_TOTAL,2018,15.549073219
+DOM,Dominican Republic,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,23.58740573
+DOM,Dominican Republic,Upper middle income,Americas,HWF_0001,2024,21.22
+DOM,Dominican Republic,Upper middle income,Americas,HWF_0006,2024,17.58
+DOM,Dominican Republic,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,73.0
+DZA,Algeria,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,38.93807639
+DZA,Algeria,Upper middle income,Africa,HWF_0001,2022,16.6
 DZA,Algeria,Upper middle income,Africa,HWF_0006,2022,25.08
+DZA,Algeria,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,70.0
+ECU,Ecuador,Upper middle income,Americas,FH_PCT_IMPOV,2013,18.404062271
+ECU,Ecuador,Upper middle income,Americas,FH_PCT_LARGE,2013,4.168523312
+ECU,Ecuador,Upper middle income,Americas,FH_PCT_TOTAL,2013,22.57258606
+ECU,Ecuador,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,31.32947925
+ECU,Ecuador,Upper middle income,Americas,HWF_0001,2020,23.13
+ECU,Ecuador,Upper middle income,Americas,HWF_0006,2020,26.3
+ECU,Ecuador,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,78.0
+EGY,Egypt,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2019,21.057403564
+EGY,Egypt,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2019,15.851159096
+EGY,Egypt,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2019,36.908561707
+EGY,Egypt,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,58.37189854
+EGY,Egypt,Lower middle income,Eastern Mediterranean,HWF_0001,2021,11.8
+EGY,Egypt,Lower middle income,Eastern Mediterranean,HWF_0006,2021,19.5
+EGY,Egypt,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,71.0
+ERI,Eritrea,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,49.45900817
+ERI,Eritrea,Low income,Africa,HWF_0001,2023,0.89
+ERI,Eritrea,Low income,Africa,HWF_0006,2023,15.16
+ERI,Eritrea,Low income,Africa,UHC_INDEX_REPORTED,2023,40.0
+ESP,Spain,High income,Europe,FH_PCT_IMPOV,2023,9.188176155
+ESP,Spain,High income,Europe,FH_PCT_LARGE,2023,3.517486811
+ESP,Spain,High income,Europe,FH_PCT_TOTAL,2023,12.705662727
+ESP,Spain,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.46746199
+ESP,Spain,High income,Europe,HWF_0001,2023,44.29
+ESP,Spain,High income,Europe,HWF_0006,2023,62.21
+ESP,Spain,High income,Europe,UHC_INDEX_REPORTED,2023,84.0
+EST,Estonia,High income,Europe,FH_PCT_IMPOV,2011,5.80576992
+EST,Estonia,High income,Europe,FH_PCT_LARGE,2011,3.111474037
+EST,Estonia,High income,Europe,FH_PCT_TOTAL,2011,8.917243958
+EST,Estonia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.10253004
+EST,Estonia,High income,Europe,HWF_0001,2023,34.9
+EST,Estonia,High income,Europe,HWF_0006,2023,70.41
+EST,Estonia,High income,Europe,UHC_INDEX_REPORTED,2023,79.0
+ETH,Ethiopia,Low income,Africa,FH_PCT_IMPOV,2021,23.171709061
+ETH,Ethiopia,Low income,Africa,FH_PCT_LARGE,2021,1.007053852
+ETH,Ethiopia,Low income,Africa,FH_PCT_TOTAL,2021,24.178762436
+ETH,Ethiopia,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,46.02212914
+ETH,Ethiopia,Low income,Africa,HWF_0001,2024,1.56
+ETH,Ethiopia,Low income,Africa,HWF_0006,2024,10.85
+ETH,Ethiopia,Low income,Africa,UHC_INDEX_REPORTED,2023,33.0
+FIN,Finland,High income,Europe,FH_PCT_IMPOV,2016,7.151902676
+FIN,Finland,High income,Europe,FH_PCT_LARGE,2016,2.99762845
+FIN,Finland,High income,Europe,FH_PCT_TOTAL,2016,10.149531364
+FIN,Finland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.54079772
+FIN,Finland,High income,Europe,HWF_0001,2023,28.75
+FIN,Finland,High income,Europe,HWF_0006,2023,130.2
+FIN,Finland,High income,Europe,UHC_INDEX_REPORTED,2023,86.0
+FJI,Fiji,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,16.63837036
+FJI,Fiji,Upper middle income,Western Pacific,HWF_0001,2023,7.54
+FJI,Fiji,Upper middle income,Western Pacific,HWF_0006,2023,21.3
+FJI,Fiji,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,69.0
+FRA,France,High income,Europe,GHED_OOPSCHE_SHA2011,2024,10.17350255
+FRA,France,High income,Europe,HWF_0001,2023,40.09
+FRA,France,High income,Europe,HWF_0006,2021,94.22
+FRA,France,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,FH_PCT_IMPOV,2013,4.607096672
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,FH_PCT_LARGE,2013,0.202206209
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,FH_PCT_TOTAL,2013,4.809302807
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,2.35025484
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,HWF_0001,2020,9.74
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,HWF_0006,2019,22.21
+FSM,Micronesia (Federated States of),Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,65.0
+GAB,Gabon,Upper middle income,Africa,FH_PCT_IMPOV,2017,18.576465607
+GAB,Gabon,Upper middle income,Africa,FH_PCT_LARGE,2017,1.987432361
+GAB,Gabon,Upper middle income,Africa,FH_PCT_TOTAL,2017,20.563898087
+GAB,Gabon,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,15.94324148
+GAB,Gabon,Upper middle income,Africa,HWF_0001,2022,5.21
+GAB,Gabon,Upper middle income,Africa,HWF_0006,2022,23.7
+GAB,Gabon,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,48.0
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,FH_PCT_IMPOV,2021,6.225396633
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,FH_PCT_LARGE,2021,1.244358182
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,FH_PCT_TOTAL,2021,7.469755173
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.22050633
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,HWF_0001,2023,33.54
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,HWF_0006,2023,95.59
+GBR,United Kingdom of Great Britain and Northern Ireland,High income,Europe,UHC_INDEX_REPORTED,2023,88.0
+GEO,Georgia,Upper middle income,Europe,FH_PCT_IMPOV,2024,18.00992012
+GEO,Georgia,Upper middle income,Europe,FH_PCT_LARGE,2024,9.86166954
+GEO,Georgia,Upper middle income,Europe,FH_PCT_TOTAL,2024,27.871589661
+GEO,Georgia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,46.08273783
+GEO,Georgia,Upper middle income,Europe,HWF_0001,2023,56.42
+GEO,Georgia,Upper middle income,Europe,HWF_0006,2024,56.87
+GEO,Georgia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,71.0
+GHA,Ghana,Lower middle income,Africa,FH_PCT_IMPOV,2016,20.459133148
+GHA,Ghana,Lower middle income,Africa,FH_PCT_LARGE,2016,0.676968813
+GHA,Ghana,Lower middle income,Africa,FH_PCT_TOTAL,2016,21.136102676
+GHA,Ghana,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,21.59596344
+GHA,Ghana,Lower middle income,Africa,HWF_0001,2024,2.89
+GHA,Ghana,Lower middle income,Africa,HWF_0006,2024,41.72
+GHA,Ghana,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,56.0
+GIN,Guinea,Lower middle income,Africa,FH_PCT_IMPOV,2018,33.079223633
+GIN,Guinea,Lower middle income,Africa,FH_PCT_LARGE,2018,3.952255726
+GIN,Guinea,Lower middle income,Africa,FH_PCT_TOTAL,2018,37.031478882
+GIN,Guinea,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,52.83861913
+GIN,Guinea,Lower middle income,Africa,HWF_0001,2024,1.15
+GIN,Guinea,Lower middle income,Africa,HWF_0006,2024,1.99
+GIN,Guinea,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,43.0
+GMB,Gambia,Low income,Africa,FH_PCT_IMPOV,2015,25.122684479
+GMB,Gambia,Low income,Africa,FH_PCT_LARGE,2015,0.49692589
+GMB,Gambia,Low income,Africa,FH_PCT_TOTAL,2015,25.61961174
+GMB,Gambia,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,32.53947017
+GMB,Gambia,Low income,Africa,HWF_0001,2023,0.9
+GMB,Gambia,Low income,Africa,HWF_0006,2023,6.58
+GMB,Gambia,Low income,Africa,UHC_INDEX_REPORTED,2023,53.0
+GNB,Guinea-Bissau,Low income,Africa,FH_PCT_IMPOV,2021,34.117870331
+GNB,Guinea-Bissau,Low income,Africa,FH_PCT_LARGE,2021,4.060781002
+GNB,Guinea-Bissau,Low income,Africa,FH_PCT_TOTAL,2021,38.178649902
+GNB,Guinea-Bissau,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,56.28849931
+GNB,Guinea-Bissau,Low income,Africa,HWF_0001,2024,2.49
+GNB,Guinea-Bissau,Low income,Africa,HWF_0006,2024,9.26
+GNB,Guinea-Bissau,Low income,Africa,UHC_INDEX_REPORTED,2023,43.0
+GNQ,Equatorial Guinea,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,68.4350872
+GNQ,Equatorial Guinea,Upper middle income,Africa,HWF_0001,2022,1.53
+GNQ,Equatorial Guinea,Upper middle income,Africa,HWF_0006,2022,13.75
+GNQ,Equatorial Guinea,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,49.0
+GRC,Greece,High income,Europe,FH_PCT_IMPOV,2023,13.329979897
+GRC,Greece,High income,Europe,FH_PCT_LARGE,2023,5.518773079
+GRC,Greece,High income,Europe,FH_PCT_TOTAL,2023,18.848752975
+GRC,Greece,High income,Europe,GHED_OOPSCHE_SHA2011,2024,34.24254613
+GRC,Greece,High income,Europe,HWF_0001,2023,67.12
+GRC,Greece,High income,Europe,HWF_0006,2023,41.28
+GRC,Greece,High income,Europe,UHC_INDEX_REPORTED,2023,77.0
+GRD,Grenada,Upper middle income,Americas,FH_PCT_IMPOV,2008,2.331308365
+GRD,Grenada,Upper middle income,Americas,FH_PCT_LARGE,2008,1.075554371
+GRD,Grenada,Upper middle income,Americas,FH_PCT_TOTAL,2008,3.406862736
+GRD,Grenada,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,45.74557722
+GRD,Grenada,Upper middle income,Americas,HWF_0001,2018,13.83
+GRD,Grenada,Upper middle income,Americas,HWF_0006,2023,45.77
+GRD,Grenada,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,78.0
+GTM,Guatemala,Upper middle income,Americas,FH_PCT_IMPOV,2023,18.475431442
+GTM,Guatemala,Upper middle income,Americas,FH_PCT_LARGE,2023,2.112900019
+GTM,Guatemala,Upper middle income,Americas,FH_PCT_TOTAL,2023,20.588331223
+GTM,Guatemala,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,56.76668169
+GTM,Guatemala,Upper middle income,Americas,HWF_0001,2024,16.27
+GTM,Guatemala,Upper middle income,Americas,HWF_0006,2023,22.73
+GTM,Guatemala,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,58.0
+GUY,Guyana,High income,Americas,GHED_OOPSCHE_SHA2011,2024,26.75882398
+GUY,Guyana,High income,Americas,HWF_0001,2023,12.49
+GUY,Guyana,High income,Americas,HWF_0006,2024,48.43
+GUY,Guyana,High income,Americas,UHC_INDEX_REPORTED,2023,73.0
+HND,Honduras,Lower middle income,Americas,FH_PCT_IMPOV,2004,25.353078842
+HND,Honduras,Lower middle income,Americas,FH_PCT_LARGE,2004,0.665984154
+HND,Honduras,Lower middle income,Americas,FH_PCT_TOTAL,2004,26.01906395
+HND,Honduras,Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,50.06799796
+HND,Honduras,Lower middle income,Americas,HWF_0001,2023,19.02
+HND,Honduras,Lower middle income,Americas,HWF_0006,2023,7.35
+HND,Honduras,Lower middle income,Americas,UHC_INDEX_REPORTED,2023,64.0
+HRV,Croatia,High income,Europe,FH_PCT_IMPOV,2010,6.870467186
+HRV,Croatia,High income,Europe,FH_PCT_LARGE,2010,1.570612311
+HRV,Croatia,High income,Europe,FH_PCT_TOTAL,2010,8.44107914
+HRV,Croatia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,8.59863993
+HRV,Croatia,High income,Europe,HWF_0001,2023,39.73
+HRV,Croatia,High income,Europe,HWF_0006,2023,80.45
+HRV,Croatia,High income,Europe,UHC_INDEX_REPORTED,2023,76.0
+HTI,Haiti,Lower middle income,Americas,FH_PCT_IMPOV,2013,21.14204216
+HTI,Haiti,Lower middle income,Americas,FH_PCT_LARGE,2013,3.355620146
+HTI,Haiti,Lower middle income,Americas,FH_PCT_TOTAL,2013,24.497661591
+HTI,Haiti,Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,55.43347017
+HTI,Haiti,Lower middle income,Americas,HWF_0001,2022,2.92
+HTI,Haiti,Lower middle income,Americas,HWF_0006,2022,7.32
+HTI,Haiti,Lower middle income,Americas,UHC_INDEX_REPORTED,2023,44.0
+HUN,Hungary,High income,Europe,FH_PCT_IMPOV,2007,12.258065224
+HUN,Hungary,High income,Europe,FH_PCT_LARGE,2007,4.834778309
+HUN,Hungary,High income,Europe,FH_PCT_TOTAL,2007,17.092844009
+HUN,Hungary,High income,Europe,GHED_OOPSCHE_SHA2011,2024,22.79960899
+HUN,Hungary,High income,Europe,HWF_0001,2023,35.87
+HUN,Hungary,High income,Europe,HWF_0006,2023,57.22
+HUN,Hungary,High income,Europe,UHC_INDEX_REPORTED,2023,80.0
+IDN,Indonesia,Upper middle income,Western Pacific,FH_PCT_IMPOV,2023,25.238651276
+IDN,Indonesia,Upper middle income,Western Pacific,FH_PCT_LARGE,2023,1.327589273
+IDN,Indonesia,Upper middle income,Western Pacific,FH_PCT_TOTAL,2023,26.566240311
+IDN,Indonesia,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,30.58628483
+IDN,Indonesia,Upper middle income,Western Pacific,HWF_0001,2024,5.59
+IDN,Indonesia,Upper middle income,Western Pacific,HWF_0006,2024,33.0
+IDN,Indonesia,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,67.0
+IND,India,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,22.270359039
+IND,India,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,8.670255661
+IND,India,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,30.9406147
+IND,India,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,50.13791743
+IND,India,Lower middle income,South-East Asia,HWF_0001,2024,9.55
+IND,India,Lower middle income,South-East Asia,HWF_0006,2024,27.15
+IND,India,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,69.0
+IRL,Ireland,High income,Europe,FH_PCT_IMPOV,2009,6.14692688
+IRL,Ireland,High income,Europe,FH_PCT_LARGE,2009,1.694203734
+IRL,Ireland,High income,Europe,FH_PCT_TOTAL,2009,7.841130257
+IRL,Ireland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,10.59610327
+IRL,Ireland,High income,Europe,HWF_0001,2024,39.89
+IRL,Ireland,High income,Europe,HWF_0006,2024,154.04
+IRL,Ireland,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,FH_PCT_IMPOV,2022,11.272654533
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,FH_PCT_LARGE,2022,4.374465942
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,FH_PCT_TOTAL,2022,15.647120476
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,33.87759976
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,HWF_0001,2023,18.11
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,HWF_0006,2023,28.76
+IRN,Iran (Islamic Republic of),Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,81.0
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,FH_PCT_IMPOV,2017,24.632444382
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,FH_PCT_LARGE,2017,8.547308922
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,FH_PCT_TOTAL,2017,33.17975235
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,53.06036027
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,HWF_0001,2023,10.64
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,HWF_0006,2023,25.71
+IRQ,Iraq,Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,64.0
+ISL,Iceland,High income,Europe,FH_PCT_IMPOV,1995,7.002083778
+ISL,Iceland,High income,Europe,FH_PCT_LARGE,1995,3.374245167
+ISL,Iceland,High income,Europe,FH_PCT_TOTAL,1995,10.376328468
+ISL,Iceland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,14.6881781
+ISL,Iceland,High income,Europe,HWF_0001,2024,45.78
+ISL,Iceland,High income,Europe,HWF_0006,2024,160.83
+ISL,Iceland,High income,Europe,UHC_INDEX_REPORTED,2023,90.0
+ISR,Israel,High income,Europe,FH_PCT_IMPOV,2021,11.742088318
+ISR,Israel,High income,Europe,FH_PCT_LARGE,2021,4.83163023
+ISR,Israel,High income,Europe,FH_PCT_TOTAL,2021,16.573719025
+ISR,Israel,High income,Europe,GHED_OOPSCHE_SHA2011,2024,19.52309683
+ISR,Israel,High income,Europe,HWF_0001,2024,39.22
+ISR,Israel,High income,Europe,HWF_0006,2024,62.14
+ISR,Israel,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
+ITA,Italy,High income,Europe,FH_PCT_IMPOV,2010,6.618844509
+ITA,Italy,High income,Europe,FH_PCT_LARGE,2010,3.068204403
+ITA,Italy,High income,Europe,FH_PCT_TOTAL,2010,9.687048912
+ITA,Italy,High income,Europe,GHED_OOPSCHE_SHA2011,2024,22.97774771
+ITA,Italy,High income,Europe,HWF_0001,2023,53.06
+ITA,Italy,High income,Europe,HWF_0006,2023,70.95
+ITA,Italy,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
+JAM,Jamaica,Upper middle income,Americas,FH_PCT_IMPOV,2021,19.336717606
+JAM,Jamaica,Upper middle income,Americas,FH_PCT_LARGE,2021,2.141372681
+JAM,Jamaica,Upper middle income,Americas,FH_PCT_TOTAL,2021,21.478090286
+JAM,Jamaica,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,19.29112768
+JAM,Jamaica,Upper middle income,Americas,HWF_0001,2024,10.23
+JAM,Jamaica,Upper middle income,Americas,HWF_0006,2024,20.95
+JAM,Jamaica,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,74.0
+JOR,Jordan,Upper middle income,Eastern Mediterranean,FH_PCT_IMPOV,2010,13.433925629
+JOR,Jordan,Upper middle income,Eastern Mediterranean,FH_PCT_LARGE,2010,1.263213634
+JOR,Jordan,Upper middle income,Eastern Mediterranean,FH_PCT_TOTAL,2010,14.697138786
+JOR,Jordan,Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,37.63392783
+JOR,Jordan,Upper middle income,Eastern Mediterranean,HWF_0001,2024,32.62
+JOR,Jordan,Upper middle income,Eastern Mediterranean,HWF_0006,2024,33.42
+JOR,Jordan,Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,74.0
+JPN,Japan,High income,Western Pacific,FH_PCT_TOTAL,2024,10.9
+JPN,Japan,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,11.96648043
+JPN,Japan,High income,Western Pacific,HWF_0001,2022,26.49
+JPN,Japan,High income,Western Pacific,HWF_0006,2022,124.44
+JPN,Japan,High income,Western Pacific,UHC_INDEX_REPORTED,2023,86.0
+KAZ,Kazakhstan,Upper middle income,Europe,FH_PCT_IMPOV,2018,7.053471565
+KAZ,Kazakhstan,Upper middle income,Europe,FH_PCT_LARGE,2018,2.716407537
+KAZ,Kazakhstan,Upper middle income,Europe,FH_PCT_TOTAL,2018,9.769879341
+KAZ,Kazakhstan,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,31.93559734
+KAZ,Kazakhstan,Upper middle income,Europe,HWF_0001,2024,30.59
+KAZ,Kazakhstan,Upper middle income,Europe,HWF_0006,2024,66.05
+KAZ,Kazakhstan,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,83.0
+KEN,Kenya,Lower middle income,Africa,FH_PCT_IMPOV,2015,24.58130455
+KEN,Kenya,Lower middle income,Africa,FH_PCT_LARGE,2015,1.802151561
+KEN,Kenya,Lower middle income,Africa,FH_PCT_TOTAL,2015,26.383457184
+KEN,Kenya,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,25.18894359
+KEN,Kenya,Lower middle income,Africa,HWF_0001,2024,2.6
+KEN,Kenya,Lower middle income,Africa,HWF_0006,2024,12.12
+KEN,Kenya,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,57.0
+KGZ,Kyrgyzstan,Lower middle income,Europe,FH_PCT_IMPOV,2022,7.338024616
+KGZ,Kyrgyzstan,Lower middle income,Europe,FH_PCT_LARGE,2022,2.299390078
+KGZ,Kyrgyzstan,Lower middle income,Europe,FH_PCT_TOTAL,2022,9.637414932
+KGZ,Kyrgyzstan,Lower middle income,Europe,GHED_OOPSCHE_SHA2011,2024,43.39705563
+KGZ,Kyrgyzstan,Lower middle income,Europe,HWF_0001,2024,15.45
+KGZ,Kyrgyzstan,Lower middle income,Europe,HWF_0006,2024,40.26
+KGZ,Kyrgyzstan,Lower middle income,Europe,UHC_INDEX_REPORTED,2023,74.0
+KHM,Cambodia,Lower middle income,Western Pacific,FH_PCT_IMPOV,2023,14.061130524
+KHM,Cambodia,Lower middle income,Western Pacific,FH_PCT_LARGE,2023,7.990337849
+KHM,Cambodia,Lower middle income,Western Pacific,FH_PCT_TOTAL,2023,22.051467896
+KHM,Cambodia,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,58.26696751
+KHM,Cambodia,Lower middle income,Western Pacific,HWF_0001,2019,2.11
+KHM,Cambodia,Lower middle income,Western Pacific,HWF_0006,2019,10.08
+KHM,Cambodia,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,62.0
+KIR,Kiribati,Lower middle income,Western Pacific,FH_PCT_IMPOV,2019,2.088829517
+KIR,Kiribati,Lower middle income,Western Pacific,FH_PCT_LARGE,2019,0.0
+KIR,Kiribati,Lower middle income,Western Pacific,FH_PCT_TOTAL,2019,2.088829517
+KIR,Kiribati,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.54563853
+KIR,Kiribati,Lower middle income,Western Pacific,HWF_0001,2023,4.68
+KIR,Kiribati,Lower middle income,Western Pacific,HWF_0006,2023,39.02
+KIR,Kiribati,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,51.0
+KNA,Saint Kitts and Nevis,High income,Americas,FH_PCT_IMPOV,2007,10.16088295
+KNA,Saint Kitts and Nevis,High income,Americas,FH_PCT_LARGE,2007,0.466697842
+KNA,Saint Kitts and Nevis,High income,Americas,FH_PCT_TOTAL,2007,10.627580643
+KNA,Saint Kitts and Nevis,High income,Americas,GHED_OOPSCHE_SHA2011,2024,42.90176554
+KNA,Saint Kitts and Nevis,High income,Americas,HWF_0001,2018,30.85
+KNA,Saint Kitts and Nevis,High income,Americas,HWF_0006,2023,65.81
+KNA,Saint Kitts and Nevis,High income,Americas,UHC_INDEX_REPORTED,2023,80.0
+KOR,Republic of Korea,High income,Western Pacific,FH_PCT_IMPOV,2021,4.45
+KOR,Republic of Korea,High income,Western Pacific,FH_PCT_LARGE,2021,5.2
+KOR,Republic of Korea,High income,Western Pacific,FH_PCT_TOTAL,2021,9.65
+KOR,Republic of Korea,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,31.03114135
+KOR,Republic of Korea,High income,Western Pacific,HWF_0001,2023,26.63
+KOR,Republic of Korea,High income,Western Pacific,HWF_0006,2024,98.03
+KOR,Republic of Korea,High income,Western Pacific,UHC_INDEX_REPORTED,2023,88.0
+KWT,Kuwait,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,10.60334588
+KWT,Kuwait,High income,Eastern Mediterranean,HWF_0001,2022,29.69
 KWT,Kuwait,High income,Eastern Mediterranean,HWF_0006,2022,67.1
+KWT,Kuwait,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,84.0
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,FH_PCT_IMPOV,2018,9.874927521
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,FH_PCT_LARGE,2018,3.283245564
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,FH_PCT_TOTAL,2018,13.158172607
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,45.80094079
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,HWF_0001,2024,3.77
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,HWF_0006,2024,13.64
+LAO,Lao People's Democratic Republic,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,64.0
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,1999,18.685129166
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,1999,14.578530312
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,1999,33.263660431
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,36.46285162
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,HWF_0001,2020,26.8
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,HWF_0006,2018,19.18
+LBN,Lebanon,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,67.0
+LBR,Liberia,Low income,Africa,FH_PCT_IMPOV,2016,37.160419464
+LBR,Liberia,Low income,Africa,FH_PCT_LARGE,2016,6.128558159
+LBR,Liberia,Low income,Africa,FH_PCT_TOTAL,2016,43.288974762
+LBR,Liberia,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,60.61704378
+LBR,Liberia,Low income,Africa,HWF_0001,2022,1.78
+LBR,Liberia,Low income,Africa,HWF_0006,2024,8.35
+LBR,Liberia,Low income,Africa,UHC_INDEX_REPORTED,2023,49.0
+LBY,Libya,Upper middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,28.67615777
+LBY,Libya,Upper middle income,Eastern Mediterranean,HWF_0001,2017,20.42
+LBY,Libya,Upper middle income,Eastern Mediterranean,HWF_0006,2017,63.77
+LBY,Libya,Upper middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,71.0
+LCA,Saint Lucia,Upper middle income,Americas,FH_PCT_IMPOV,2016,11.511317253
+LCA,Saint Lucia,Upper middle income,Americas,FH_PCT_LARGE,2016,2.801992655
+LCA,Saint Lucia,Upper middle income,Americas,FH_PCT_TOTAL,2016,14.313309669
+LCA,Saint Lucia,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,38.10353783
+LCA,Saint Lucia,Upper middle income,Americas,HWF_0001,2020,42.34
+LCA,Saint Lucia,Upper middle income,Americas,HWF_0006,2023,53.43
+LCA,Saint Lucia,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,75.0
+LIE,Liechtenstein,High income,Europe,GHED_OOPSCHE_SHA2011,2024,19.68406728
+LKA,Sri Lanka,Upper middle income,South-East Asia,FH_PCT_IMPOV,2019,9.48
+LKA,Sri Lanka,Upper middle income,South-East Asia,FH_PCT_LARGE,2019,1.86
+LKA,Sri Lanka,Upper middle income,South-East Asia,FH_PCT_TOTAL,2019,11.34
+LKA,Sri Lanka,Upper middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,50.00200671
+LKA,Sri Lanka,Upper middle income,South-East Asia,HWF_0001,2023,11.36
+LKA,Sri Lanka,Upper middle income,South-East Asia,HWF_0006,2023,22.58
+LKA,Sri Lanka,Upper middle income,South-East Asia,UHC_INDEX_REPORTED,2023,72.0
+LSO,Lesotho,Lower middle income,Africa,FH_PCT_IMPOV,2017,28.556661606
+LSO,Lesotho,Lower middle income,Africa,FH_PCT_LARGE,2017,0.59483695
+LSO,Lesotho,Lower middle income,Africa,FH_PCT_TOTAL,2017,29.151498795
+LSO,Lesotho,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,12.87339571
+LSO,Lesotho,Lower middle income,Africa,HWF_0001,2024,1.84
+LSO,Lesotho,Lower middle income,Africa,HWF_0006,2024,33.99
+LSO,Lesotho,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,55.0
+LTU,Lithuania,High income,Europe,FH_PCT_IMPOV,2021,4.120538235
+LTU,Lithuania,High income,Europe,FH_PCT_LARGE,2021,6.495377064
+LTU,Lithuania,High income,Europe,FH_PCT_TOTAL,2021,10.615915298
+LTU,Lithuania,High income,Europe,GHED_OOPSCHE_SHA2011,2024,29.66851186
+LTU,Lithuania,High income,Europe,HWF_0001,2023,46.45
+LTU,Lithuania,High income,Europe,HWF_0006,2023,77.9
+LTU,Lithuania,High income,Europe,UHC_INDEX_REPORTED,2023,78.0
+LUX,Luxembourg,High income,Europe,FH_PCT_IMPOV,2023,12.578625679
+LUX,Luxembourg,High income,Europe,FH_PCT_LARGE,2023,1.550043941
+LUX,Luxembourg,High income,Europe,FH_PCT_TOTAL,2023,14.128668785
+LUX,Luxembourg,High income,Europe,GHED_OOPSCHE_SHA2011,2024,8.75794429
+LUX,Luxembourg,High income,Europe,HWF_0001,2017,29.84
+LUX,Luxembourg,High income,Europe,HWF_0006,2023,137.21
+LUX,Luxembourg,High income,Europe,UHC_INDEX_REPORTED,2023,83.0
+LVA,Latvia,High income,Europe,FH_PCT_IMPOV,2019,10.229310989
+LVA,Latvia,High income,Europe,FH_PCT_LARGE,2019,8.360835075
+LVA,Latvia,High income,Europe,FH_PCT_TOTAL,2019,18.590147018
+LVA,Latvia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,31.94635157
+LVA,Latvia,High income,Europe,HWF_0001,2023,33.52
+LVA,Latvia,High income,Europe,HWF_0006,2023,43.62
+LVA,Latvia,High income,Europe,UHC_INDEX_REPORTED,2023,77.0
+MAR,Morocco,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2013,20.53537178
+MAR,Morocco,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2013,6.594268799
+MAR,Morocco,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2013,27.129640579
+MAR,Morocco,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,35.29075891
+MAR,Morocco,Lower middle income,Eastern Mediterranean,HWF_0001,2023,7.93
+MAR,Morocco,Lower middle income,Eastern Mediterranean,HWF_0006,2024,7.2
+MAR,Morocco,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,65.0
+MCO,Monaco,High income,Europe,GHED_OOPSCHE_SHA2011,2024,9.22217534
+MCO,Monaco,High income,Europe,HWF_0001,2020,86.09
+MCO,Monaco,High income,Europe,HWF_0006,2014,208.31
+MCO,Monaco,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
+MDA,Republic of Moldova,Upper middle income,Europe,FH_PCT_IMPOV,2023,5.302069187
+MDA,Republic of Moldova,Upper middle income,Europe,FH_PCT_LARGE,2023,4.510258198
+MDA,Republic of Moldova,Upper middle income,Europe,FH_PCT_TOTAL,2023,9.812327385
+MDA,Republic of Moldova,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,25.79835517
+MDA,Republic of Moldova,Upper middle income,Europe,HWF_0001,2023,39.25
+MDA,Republic of Moldova,Upper middle income,Europe,HWF_0006,2023,63.17
+MDA,Republic of Moldova,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,71.0
+MDG,Madagascar,Low income,Africa,FH_PCT_IMPOV,2021,8.080265999
+MDG,Madagascar,Low income,Africa,FH_PCT_LARGE,2021,0.320456982
+MDG,Madagascar,Low income,Africa,FH_PCT_TOTAL,2021,8.400723457
+MDG,Madagascar,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,30.79933335
+MDG,Madagascar,Low income,Africa,HWF_0001,2024,1.03
+MDG,Madagascar,Low income,Africa,HWF_0006,2024,2.68
+MDG,Madagascar,Low income,Africa,UHC_INDEX_REPORTED,2023,33.0
+MDV,Maldives,Upper middle income,South-East Asia,FH_PCT_IMPOV,2019,10.701359749
+MDV,Maldives,Upper middle income,South-East Asia,FH_PCT_LARGE,2019,3.487257004
+MDV,Maldives,Upper middle income,South-East Asia,FH_PCT_TOTAL,2019,14.188616753
+MDV,Maldives,Upper middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,16.5931045
+MDV,Maldives,Upper middle income,South-East Asia,HWF_0001,2021,23.0
+MDV,Maldives,Upper middle income,South-East Asia,HWF_0006,2021,59.63
+MDV,Maldives,Upper middle income,South-East Asia,UHC_INDEX_REPORTED,2023,71.0
+MEX,Mexico,Upper middle income,Americas,FH_PCT_IMPOV,2022,13.640861511
+MEX,Mexico,Upper middle income,Americas,FH_PCT_LARGE,2022,2.266979694
+MEX,Mexico,Upper middle income,Americas,FH_PCT_TOTAL,2022,15.907841682
+MEX,Mexico,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,37.76491622
+MEX,Mexico,Upper middle income,Americas,HWF_0001,2023,27.52
+MEX,Mexico,Upper middle income,Americas,HWF_0006,2023,30.48
+MEX,Mexico,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,79.0
+MHL,Marshall Islands,Upper middle income,Western Pacific,FH_PCT_IMPOV,2019,12.571157455
+MHL,Marshall Islands,Upper middle income,Western Pacific,FH_PCT_LARGE,2019,0.467167646
+MHL,Marshall Islands,Upper middle income,Western Pacific,FH_PCT_TOTAL,2019,13.03832531
+MHL,Marshall Islands,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.9225089
+MHL,Marshall Islands,Upper middle income,Western Pacific,HWF_0001,2021,11.35
+MHL,Marshall Islands,Upper middle income,Western Pacific,HWF_0006,2021,48.07
+MHL,Marshall Islands,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,66.0
+MKD,North Macedonia,Upper middle income,Europe,FH_PCT_IMPOV,2024,7.116455555
+MKD,North Macedonia,Upper middle income,Europe,FH_PCT_LARGE,2024,2.875636578
+MKD,North Macedonia,Upper middle income,Europe,FH_PCT_TOTAL,2024,9.992092133
+MKD,North Macedonia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,33.92890644
+MKD,North Macedonia,Upper middle income,Europe,HWF_0001,2022,29.44
+MKD,North Macedonia,Upper middle income,Europe,HWF_0006,2022,55.15
+MKD,North Macedonia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,69.0
+MLI,Mali,Low income,Africa,FH_PCT_IMPOV,2022,36.937538147
+MLI,Mali,Low income,Africa,FH_PCT_LARGE,2022,3.135401011
+MLI,Mali,Low income,Africa,FH_PCT_TOTAL,2022,40.072937012
+MLI,Mali,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,47.62359012
+MLI,Mali,Low income,Africa,HWF_0001,2024,3.17
+MLI,Mali,Low income,Africa,HWF_0006,2024,3.45
+MLI,Mali,Low income,Africa,UHC_INDEX_REPORTED,2023,41.0
+MLT,Malta,High income,Europe,FH_PCT_IMPOV,2015,10.718547821
+MLT,Malta,High income,Europe,FH_PCT_LARGE,2015,6.356250286
+MLT,Malta,High income,Europe,FH_PCT_TOTAL,2015,17.074798584
+MLT,Malta,High income,Europe,GHED_OOPSCHE_SHA2011,2024,29.62195454
+MLT,Malta,High income,Europe,HWF_0001,2023,47.19
+MLT,Malta,High income,Europe,HWF_0006,2023,82.57
+MLT,Malta,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
+MMR,Myanmar,Lower middle income,South-East Asia,FH_PCT_IMPOV,2017,20.629339218
+MMR,Myanmar,Lower middle income,South-East Asia,FH_PCT_LARGE,2017,6.035015106
+MMR,Myanmar,Lower middle income,South-East Asia,FH_PCT_TOTAL,2017,26.664354324
+MMR,Myanmar,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,67.30407459
+MMR,Myanmar,Lower middle income,South-East Asia,HWF_0001,2019,7.57
+MMR,Myanmar,Lower middle income,South-East Asia,HWF_0006,2022,2.05
+MMR,Myanmar,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,52.0
+MNE,Montenegro,Upper middle income,Europe,FH_PCT_IMPOV,2015,8.008572578
+MNE,Montenegro,Upper middle income,Europe,FH_PCT_LARGE,2015,4.084605217
+MNE,Montenegro,Upper middle income,Europe,FH_PCT_TOTAL,2015,12.093176842
+MNE,Montenegro,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,28.34608008
+MNE,Montenegro,Upper middle income,Europe,HWF_0001,2024,27.85
+MNE,Montenegro,Upper middle income,Europe,HWF_0006,2024,59.67
+MNE,Montenegro,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,70.0
+MNG,Mongolia,Upper middle income,Western Pacific,FH_PCT_IMPOV,2023,21.851606369
+MNG,Mongolia,Upper middle income,Western Pacific,FH_PCT_LARGE,2023,7.115912437
+MNG,Mongolia,Upper middle income,Western Pacific,FH_PCT_TOTAL,2023,28.96751976
+MNG,Mongolia,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,37.81768171
+MNG,Mongolia,Upper middle income,Western Pacific,HWF_0001,2024,45.96
+MNG,Mongolia,Upper middle income,Western Pacific,HWF_0006,2024,46.96
+MNG,Mongolia,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,70.0
+MOZ,Mozambique,Low income,Africa,FH_PCT_IMPOV,2019,29.359560013
+MOZ,Mozambique,Low income,Africa,FH_PCT_LARGE,2019,0.582956612
+MOZ,Mozambique,Low income,Africa,FH_PCT_TOTAL,2019,29.942516327
+MOZ,Mozambique,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,11.46615329
+MOZ,Mozambique,Low income,Africa,HWF_0001,2024,0.91
+MOZ,Mozambique,Low income,Africa,HWF_0006,2024,7.62
+MOZ,Mozambique,Low income,Africa,UHC_INDEX_REPORTED,2023,50.0
+MRT,Mauritania,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,39.63339341
+MRT,Mauritania,Lower middle income,Africa,HWF_0001,2022,2.61
+MRT,Mauritania,Lower middle income,Africa,HWF_0006,2022,16.09
+MRT,Mauritania,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,40.0
+MUS,Mauritius,Upper middle income,Africa,FH_PCT_IMPOV,2023,7.871697426
+MUS,Mauritius,Upper middle income,Africa,FH_PCT_LARGE,2023,4.745692253
+MUS,Mauritius,Upper middle income,Africa,FH_PCT_TOTAL,2023,12.617389679
+MUS,Mauritius,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,46.6451739
+MUS,Mauritius,Upper middle income,Africa,HWF_0001,2023,30.15
+MUS,Mauritius,Upper middle income,Africa,HWF_0006,2023,35.01
+MUS,Mauritius,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,75.0
+MWI,Malawi,Low income,Africa,FH_PCT_IMPOV,2019,41.974308014
+MWI,Malawi,Low income,Africa,FH_PCT_LARGE,2019,1.045786977
+MWI,Malawi,Low income,Africa,FH_PCT_TOTAL,2019,43.02009201
+MWI,Malawi,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,12.4241908
+MWI,Malawi,Low income,Africa,HWF_0001,2024,0.84
+MWI,Malawi,Low income,Africa,HWF_0006,2024,5.78
+MWI,Malawi,Low income,Africa,UHC_INDEX_REPORTED,2023,52.0
+MYS,Malaysia,Upper middle income,Western Pacific,FH_PCT_IMPOV,2022,15.82390213
+MYS,Malaysia,Upper middle income,Western Pacific,FH_PCT_LARGE,2022,1.997444987
+MYS,Malaysia,Upper middle income,Western Pacific,FH_PCT_TOTAL,2022,17.82134819
+MYS,Malaysia,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,39.2767006
+MYS,Malaysia,Upper middle income,Western Pacific,HWF_0001,2024,22.72
+MYS,Malaysia,Upper middle income,Western Pacific,HWF_0006,2024,40.3
+MYS,Malaysia,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,80.0
+NAM,Namibia,Lower middle income,Africa,FH_PCT_IMPOV,2015,26.689889908
+NAM,Namibia,Lower middle income,Africa,FH_PCT_LARGE,2015,0.269856781
+NAM,Namibia,Lower middle income,Africa,FH_PCT_TOTAL,2015,26.959747314
+NAM,Namibia,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,7.96844965
+NAM,Namibia,Lower middle income,Africa,HWF_0001,2024,5.58
+NAM,Namibia,Lower middle income,Africa,HWF_0006,2024,37.99
+NAM,Namibia,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,66.0
+NER,Niger,Low income,Africa,FH_PCT_IMPOV,2021,35.719173431
+NER,Niger,Low income,Africa,FH_PCT_LARGE,2021,2.884560108
+NER,Niger,Low income,Africa,FH_PCT_TOTAL,2021,38.603733063
+NER,Niger,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,39.25784321
+NER,Niger,Low income,Africa,HWF_0001,2023,0.38
+NER,Niger,Low income,Africa,HWF_0006,2023,4.21
+NER,Niger,Low income,Africa,UHC_INDEX_REPORTED,2023,39.0
+NGA,Nigeria,Lower middle income,Africa,FH_PCT_IMPOV,2022,42.200473785
+NGA,Nigeria,Lower middle income,Africa,FH_PCT_LARGE,2022,5.150880337
+NGA,Nigeria,Lower middle income,Africa,FH_PCT_TOTAL,2022,47.351352692
+NGA,Nigeria,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,59.06616341
+NGA,Nigeria,Lower middle income,Africa,HWF_0001,2024,4.14
+NGA,Nigeria,Lower middle income,Africa,HWF_0006,2024,11.52
+NGA,Nigeria,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,47.0
+NIC,Nicaragua,Lower middle income,Americas,FH_PCT_IMPOV,2014,24.185483932
+NIC,Nicaragua,Lower middle income,Americas,FH_PCT_LARGE,2014,10.495258331
+NIC,Nicaragua,Lower middle income,Americas,FH_PCT_TOTAL,2014,34.680740356
+NIC,Nicaragua,Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,38.68328405
+NIC,Nicaragua,Lower middle income,Americas,HWF_0001,2022,9.08
+NIC,Nicaragua,Lower middle income,Americas,HWF_0006,2022,16.97
+NIC,Nicaragua,Lower middle income,Americas,UHC_INDEX_REPORTED,2023,70.0
+NIU,Niue,Not classified,Western Pacific,FH_PCT_IMPOV,2015,0.0
+NIU,Niue,Not classified,Western Pacific,FH_PCT_LARGE,2015,0.0
+NIU,Niue,Not classified,Western Pacific,FH_PCT_TOTAL,2015,0.0
+NIU,Niue,Not classified,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.80142785
+NIU,Niue,Not classified,Western Pacific,HWF_0001,2024,22.22
+NIU,Niue,Not classified,Western Pacific,HWF_0006,2024,83.33
+NIU,Niue,Not classified,Western Pacific,UHC_INDEX_REPORTED,2023,67.0
+NLD,Netherlands (Kingdom of the),High income,Europe,FH_PCT_IMPOV,2015,2.276743174
+NLD,Netherlands (Kingdom of the),High income,Europe,FH_PCT_LARGE,2015,0.889389098
+NLD,Netherlands (Kingdom of the),High income,Europe,FH_PCT_TOTAL,2015,3.166132212
+NLD,Netherlands (Kingdom of the),High income,Europe,GHED_OOPSCHE_SHA2011,2024,11.85282616
+NLD,Netherlands (Kingdom of the),High income,Europe,HWF_0001,2023,38.68
+NLD,Netherlands (Kingdom of the),High income,Europe,HWF_0006,2023,112.31
+NLD,Netherlands (Kingdom of the),High income,Europe,UHC_INDEX_REPORTED,2023,85.0
+NOR,Norway,High income,Europe,FH_PCT_IMPOV,1998,6.868077755
+NOR,Norway,High income,Europe,FH_PCT_LARGE,1998,2.140038013
+NOR,Norway,High income,Europe,FH_PCT_TOTAL,1998,9.008115768
+NOR,Norway,High income,Europe,GHED_OOPSCHE_SHA2011,2024,13.76186265
+NOR,Norway,High income,Europe,HWF_0001,2023,49.75
+NOR,Norway,High income,Europe,HWF_0006,2023,160.4
+NOR,Norway,High income,Europe,UHC_INDEX_REPORTED,2023,89.0
+NPL,Nepal,Lower middle income,South-East Asia,FH_PCT_IMPOV,2022,18.503808975
+NPL,Nepal,Lower middle income,South-East Asia,FH_PCT_LARGE,2022,6.43151474
+NPL,Nepal,Lower middle income,South-East Asia,FH_PCT_TOTAL,2022,24.935323715
+NPL,Nepal,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,60.6912606
+NPL,Nepal,Lower middle income,South-East Asia,HWF_0001,2024,10.88
+NPL,Nepal,Lower middle income,South-East Asia,HWF_0006,2024,41.62
+NPL,Nepal,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,58.0
+NRU,Naoero,High income,Western Pacific,FH_PCT_IMPOV,2012,0.98669529
+NRU,Naoero,High income,Western Pacific,FH_PCT_LARGE,2012,0.0
+NRU,Naoero,High income,Western Pacific,FH_PCT_TOTAL,2012,0.98669529
+NRU,Naoero,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.6166125
+NRU,Naoero,High income,Western Pacific,HWF_0001,2015,12.73
+NRU,Naoero,High income,Western Pacific,HWF_0006,2018,73.04
+NRU,Naoero,High income,Western Pacific,UHC_INDEX_REPORTED,2023,62.0
+NZL,New Zealand,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,12.68764004
+NZL,New Zealand,High income,Western Pacific,HWF_0001,2024,37.72
+NZL,New Zealand,High income,Western Pacific,HWF_0006,2024,131.24
+NZL,New Zealand,High income,Western Pacific,UHC_INDEX_REPORTED,2023,89.0
+OMN,Oman,High income,Eastern Mediterranean,FH_PCT_IMPOV,1999,7.786687374
+OMN,Oman,High income,Eastern Mediterranean,FH_PCT_LARGE,1999,0.675034285
+OMN,Oman,High income,Eastern Mediterranean,FH_PCT_TOTAL,1999,8.46172142
+OMN,Oman,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,8.41389406
+OMN,Oman,High income,Eastern Mediterranean,HWF_0001,2024,21.37
+OMN,Oman,High income,Eastern Mediterranean,HWF_0006,2024,45.88
+OMN,Oman,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,73.0
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2018,28.467470169
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2018,5.407919407
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2018,33.875389099
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,55.17615683
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,HWF_0001,2024,12.84
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,HWF_0006,2024,5.23
+PAK,Pakistan,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,56.0
+PAN,Panama,High income,Americas,FH_PCT_IMPOV,2017,14.875125885
+PAN,Panama,High income,Americas,FH_PCT_LARGE,2017,3.138389111
+PAN,Panama,High income,Americas,FH_PCT_TOTAL,2017,18.013515472
+PAN,Panama,High income,Americas,GHED_OOPSCHE_SHA2011,2024,41.46638836
+PAN,Panama,High income,Americas,HWF_0001,2022,16.25
+PAN,Panama,High income,Americas,HWF_0006,2022,33.45
+PAN,Panama,High income,Americas,UHC_INDEX_REPORTED,2023,82.0
+PER,Peru,Upper middle income,Americas,FH_PCT_IMPOV,2022,23.442060471
+PER,Peru,Upper middle income,Americas,FH_PCT_LARGE,2022,5.064573765
+PER,Peru,Upper middle income,Americas,FH_PCT_TOTAL,2022,28.506635666
+PER,Peru,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,24.19856593
+PER,Peru,Upper middle income,Americas,HWF_0001,2023,16.88
+PER,Peru,Upper middle income,Americas,HWF_0006,2023,27.38
+PER,Peru,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,68.0
+PHL,Philippines,Upper middle income,Western Pacific,FH_PCT_IMPOV,2023,28.57
+PHL,Philippines,Upper middle income,Western Pacific,FH_PCT_LARGE,2023,2.42
+PHL,Philippines,Upper middle income,Western Pacific,FH_PCT_TOTAL,2023,30.99
+PHL,Philippines,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,44.18635377
+PHL,Philippines,Upper middle income,Western Pacific,HWF_0001,2024,8.69
+PHL,Philippines,Upper middle income,Western Pacific,HWF_0006,2024,52.87
+PHL,Philippines,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,69.0
+PLW,Palau,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,3.38985966
+PLW,Palau,High income,Western Pacific,HWF_0001,2023,18.08
+PLW,Palau,High income,Western Pacific,HWF_0006,2023,66.1
+PLW,Palau,High income,Western Pacific,UHC_INDEX_REPORTED,2023,75.0
+PNG,Papua New Guinea,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,10.44009106
+PNG,Papua New Guinea,Lower middle income,Western Pacific,HWF_0001,2024,0.46
+PNG,Papua New Guinea,Lower middle income,Western Pacific,HWF_0006,2024,8.12
+PNG,Papua New Guinea,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,32.0
+POL,Poland,High income,Europe,FH_PCT_IMPOV,2019,8.611168861
+POL,Poland,High income,Europe,FH_PCT_LARGE,2019,5.468976498
+POL,Poland,High income,Europe,FH_PCT_TOTAL,2019,14.080144882
+POL,Poland,High income,Europe,GHED_OOPSCHE_SHA2011,2024,16.56683213
+POL,Poland,High income,Europe,HWF_0001,2023,36.49
+POL,Poland,High income,Europe,HWF_0006,2023,63.11
+POL,Poland,High income,Europe,UHC_INDEX_REPORTED,2023,82.0
+PRK,Democratic People's Republic of Korea,Low income,South-East Asia,HWF_0001,2024,30.99
+PRK,Democratic People's Republic of Korea,Low income,South-East Asia,HWF_0006,2024,44.46
+PRK,Democratic People's Republic of Korea,Low income,South-East Asia,UHC_INDEX_REPORTED,2023,77.0
+PRT,Portugal,High income,Europe,FH_PCT_IMPOV,2022,11.501170158
+PRT,Portugal,High income,Europe,FH_PCT_LARGE,2022,3.077525854
+PRT,Portugal,High income,Europe,FH_PCT_TOTAL,2022,14.578696251
+PRT,Portugal,High income,Europe,GHED_OOPSCHE_SHA2011,2024,28.66812211
+PRT,Portugal,High income,Europe,HWF_0001,2023,60.22
+PRT,Portugal,High income,Europe,HWF_0006,2023,80.09
+PRT,Portugal,High income,Europe,UHC_INDEX_REPORTED,2023,83.0
+PRY,Paraguay,Upper middle income,Americas,FH_PCT_IMPOV,2023,20.149999619
+PRY,Paraguay,Upper middle income,Americas,FH_PCT_LARGE,2023,0.939999998
+PRY,Paraguay,Upper middle income,Americas,FH_PCT_TOTAL,2023,21.079999924
+PRY,Paraguay,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,36.46640135
+PRY,Paraguay,Upper middle income,Americas,HWF_0001,2022,38.93
+PRY,Paraguay,Upper middle income,Americas,HWF_0006,2022,94.09
+PRY,Paraguay,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,79.0
+PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2023,18.75
+PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2023,3.52
+PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2023,22.27
+PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,44.8684989
+PSE,"occupied Palestinian territory, including east Jerusalem",Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,65.0
+QAT,Qatar,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,8.13219711
+QAT,Qatar,High income,Eastern Mediterranean,HWF_0001,2024,31.36
+QAT,Qatar,High income,Eastern Mediterranean,HWF_0006,2024,86.07
+QAT,Qatar,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,84.0
+ROU,Romania,High income,Europe,FH_PCT_IMPOV,2016,9.754321098
+ROU,Romania,High income,Europe,FH_PCT_LARGE,2016,5.859559536
+ROU,Romania,High income,Europe,FH_PCT_TOTAL,2016,15.613881111
+ROU,Romania,High income,Europe,GHED_OOPSCHE_SHA2011,2024,21.97868867
+ROU,Romania,High income,Europe,HWF_0001,2023,37.12
+ROU,Romania,High income,Europe,HWF_0006,2023,83.34
+ROU,Romania,High income,Europe,UHC_INDEX_REPORTED,2023,77.0
+RUS,Russian Federation,High income,Europe,FH_PCT_IMPOV,2014,12.24187088
+RUS,Russian Federation,High income,Europe,FH_PCT_LARGE,2014,3.188481092
+RUS,Russian Federation,High income,Europe,FH_PCT_TOTAL,2014,15.430352211
+RUS,Russian Federation,High income,Europe,GHED_OOPSCHE_SHA2011,2024,29.08952032
+RUS,Russian Federation,High income,Europe,HWF_0001,2022,51.11
+RUS,Russian Federation,High income,Europe,HWF_0006,2022,70.39
+RUS,Russian Federation,High income,Europe,UHC_INDEX_REPORTED,2023,81.0
+RWA,Rwanda,Low income,Africa,FH_PCT_IMPOV,2016,32.569908142
+RWA,Rwanda,Low income,Africa,FH_PCT_LARGE,2016,0.796733201
+RWA,Rwanda,Low income,Africa,FH_PCT_TOTAL,2016,33.366641998
+RWA,Rwanda,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,2.8906037
+RWA,Rwanda,Low income,Africa,HWF_0001,2024,1.77
+RWA,Rwanda,Low income,Africa,HWF_0006,2024,12.78
+RWA,Rwanda,Low income,Africa,UHC_INDEX_REPORTED,2023,59.0
+SAU,Saudi Arabia,High income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,10.50021798
+SAU,Saudi Arabia,High income,Eastern Mediterranean,HWF_0001,2023,34.06
+SAU,Saudi Arabia,High income,Eastern Mediterranean,HWF_0006,2023,65.57
+SAU,Saudi Arabia,High income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,83.0
+SDN,Sudan,Low income,Eastern Mediterranean,FH_PCT_IMPOV,2014,31.7876091
+SDN,Sudan,Low income,Eastern Mediterranean,FH_PCT_LARGE,2014,8.131894112
+SDN,Sudan,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2014,39.919502258
+SDN,Sudan,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,59.45508449
+SDN,Sudan,Low income,Eastern Mediterranean,HWF_0001,2017,2.5
+SDN,Sudan,Low income,Eastern Mediterranean,HWF_0006,2018,10.83
+SDN,Sudan,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,48.0
+SEN,Senegal,Lower middle income,Africa,FH_PCT_IMPOV,2021,26.695594788
+SEN,Senegal,Lower middle income,Africa,FH_PCT_LARGE,2021,4.170814991
+SEN,Senegal,Lower middle income,Africa,FH_PCT_TOTAL,2021,30.866411209
+SEN,Senegal,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,42.50212746
+SEN,Senegal,Lower middle income,Africa,HWF_0001,2024,1.24
+SEN,Senegal,Lower middle income,Africa,HWF_0006,2024,4.32
+SEN,Senegal,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,48.0
+SGP,Singapore,High income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,22.82310858
+SGP,Singapore,High income,Western Pacific,HWF_0001,2023,26.7
+SGP,Singapore,High income,Western Pacific,HWF_0006,2023,70.9
+SGP,Singapore,High income,Western Pacific,UHC_INDEX_REPORTED,2023,88.0
+SLB,Solomon Islands,Lower middle income,Western Pacific,FH_PCT_IMPOV,2012,6.831106663
+SLB,Solomon Islands,Lower middle income,Western Pacific,FH_PCT_LARGE,2012,0.201345831
+SLB,Solomon Islands,Lower middle income,Western Pacific,FH_PCT_TOTAL,2012,7.032452106
+SLB,Solomon Islands,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,3.73669335
+SLB,Solomon Islands,Lower middle income,Western Pacific,HWF_0001,2024,2.87
+SLB,Solomon Islands,Lower middle income,Western Pacific,HWF_0006,2024,21.3
+SLB,Solomon Islands,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,47.0
+SLE,Sierra Leone,Low income,Africa,FH_PCT_IMPOV,2018,40.907154083
+SLE,Sierra Leone,Low income,Africa,FH_PCT_LARGE,2018,6.986790657
+SLE,Sierra Leone,Low income,Africa,FH_PCT_TOTAL,2018,47.893943787
+SLE,Sierra Leone,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,36.54224019
+SLE,Sierra Leone,Low income,Africa,HWF_0001,2022,1.34
+SLE,Sierra Leone,Low income,Africa,HWF_0006,2022,11.63
+SLE,Sierra Leone,Low income,Africa,UHC_INDEX_REPORTED,2023,48.0
+SLV,El Salvador,Upper middle income,Americas,FH_PCT_IMPOV,2019,8.824199677
+SLV,El Salvador,Upper middle income,Americas,FH_PCT_LARGE,2019,1.639742017
+SLV,El Salvador,Upper middle income,Americas,FH_PCT_TOTAL,2019,10.463941574
+SLV,El Salvador,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,34.2556989
+SLV,El Salvador,Upper middle income,Americas,HWF_0001,2023,16.16
+SLV,El Salvador,Upper middle income,Americas,HWF_0006,2022,21.79
+SLV,El Salvador,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,79.0
+SMR,San Marino,High income,Europe,GHED_OOPSCHE_SHA2011,2024,13.73691185
+SMR,San Marino,High income,Europe,HWF_0001,2024,44.05
+SMR,San Marino,High income,Europe,HWF_0006,2024,97.02
+SMR,San Marino,High income,Europe,UHC_INDEX_REPORTED,2023,74.0
+SOM,Somalia,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2017,35.891517639
+SOM,Somalia,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,41.82257988
+SOM,Somalia,Low income,Eastern Mediterranean,HWF_0001,2024,0.65
+SOM,Somalia,Low income,Eastern Mediterranean,HWF_0006,2024,3.16
+SOM,Somalia,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,30.0
+SRB,Serbia,Upper middle income,Europe,FH_PCT_IMPOV,2022,8.489244461
+SRB,Serbia,Upper middle income,Europe,FH_PCT_LARGE,2022,2.534481049
+SRB,Serbia,Upper middle income,Europe,FH_PCT_TOTAL,2022,11.02372551
+SRB,Serbia,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,31.03425097
+SRB,Serbia,Upper middle income,Europe,HWF_0001,2023,32.15
+SRB,Serbia,Upper middle income,Europe,HWF_0006,2023,70.15
+SRB,Serbia,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,73.0
+SSD,South Sudan,Low income,Africa,FH_PCT_IMPOV,2016,32.717380524
+SSD,South Sudan,Low income,Africa,FH_PCT_LARGE,2016,1.57395494
+SSD,South Sudan,Low income,Africa,FH_PCT_TOTAL,2016,34.29133606
+SSD,South Sudan,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,24.02254601
+SSD,South Sudan,Low income,Africa,HWF_0001,2024,1.49
+SSD,South Sudan,Low income,Africa,HWF_0006,2024,7.06
+SSD,South Sudan,Low income,Africa,UHC_INDEX_REPORTED,2023,41.0
+STP,Sao Tome and Principe,Lower middle income,Africa,FH_PCT_IMPOV,2017,16.674882889
+STP,Sao Tome and Principe,Lower middle income,Africa,FH_PCT_LARGE,2017,1.408293009
+STP,Sao Tome and Principe,Lower middle income,Africa,FH_PCT_TOTAL,2017,18.083175659
+STP,Sao Tome and Principe,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,21.24457161
+STP,Sao Tome and Principe,Lower middle income,Africa,HWF_0001,2022,4.64
+STP,Sao Tome and Principe,Lower middle income,Africa,HWF_0006,2022,21.65
+STP,Sao Tome and Principe,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,60.0
+SUR,Suriname,Upper middle income,Americas,FH_PCT_IMPOV,2022,9.883790016
+SUR,Suriname,Upper middle income,Americas,FH_PCT_LARGE,2022,0.788747907
+SUR,Suriname,Upper middle income,Americas,FH_PCT_TOTAL,2022,10.672537804
+SUR,Suriname,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,19.11743658
+SUR,Suriname,Upper middle income,Americas,HWF_0001,2024,13.07
+SUR,Suriname,Upper middle income,Americas,HWF_0006,2024,18.4
+SUR,Suriname,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,74.0
+SVK,Slovakia,High income,Europe,FH_PCT_IMPOV,2022,8.10564518
+SVK,Slovakia,High income,Europe,FH_PCT_LARGE,2022,1.883434772
+SVK,Slovakia,High income,Europe,FH_PCT_TOTAL,2022,9.989079475
+SVK,Slovakia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,20.22492001
+SVK,Slovakia,High income,Europe,HWF_0001,2023,37.61
+SVK,Slovakia,High income,Europe,HWF_0006,2023,59.72
+SVK,Slovakia,High income,Europe,UHC_INDEX_REPORTED,2023,78.0
+SVN,Slovenia,High income,Europe,FH_PCT_IMPOV,2022,4.340196133
+SVN,Slovenia,High income,Europe,FH_PCT_LARGE,2022,1.70637393
+SVN,Slovenia,High income,Europe,FH_PCT_TOTAL,2022,6.046569824
+SVN,Slovenia,High income,Europe,GHED_OOPSCHE_SHA2011,2024,12.87833644
+SVN,Slovenia,High income,Europe,HWF_0001,2023,35.07
+SVN,Slovenia,High income,Europe,HWF_0006,2023,106.82
+SVN,Slovenia,High income,Europe,UHC_INDEX_REPORTED,2023,84.0
+SWE,Sweden,High income,Europe,FH_PCT_IMPOV,1996,5.014490128
+SWE,Sweden,High income,Europe,FH_PCT_LARGE,1996,3.579614639
+SWE,Sweden,High income,Europe,FH_PCT_TOTAL,1996,8.594104767
+SWE,Sweden,High income,Europe,GHED_OOPSCHE_SHA2011,2024,12.82864447
+SWE,Sweden,High income,Europe,HWF_0001,2022,44.74
+SWE,Sweden,High income,Europe,HWF_0006,2022,117.41
+SWE,Sweden,High income,Europe,UHC_INDEX_REPORTED,2023,85.0
+SWZ,Eswatini,Lower middle income,Africa,FH_PCT_IMPOV,2016,23.734258652
+SWZ,Eswatini,Lower middle income,Africa,FH_PCT_LARGE,2016,1.731134772
+SWZ,Eswatini,Lower middle income,Africa,FH_PCT_TOTAL,2016,25.465393066
+SWZ,Eswatini,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,10.29503743
+SWZ,Eswatini,Lower middle income,Africa,HWF_0001,2023,5.57
+SWZ,Eswatini,Lower middle income,Africa,HWF_0006,2023,42.6
+SWZ,Eswatini,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,72.0
+SYC,Seychelles,High income,Africa,FH_PCT_IMPOV,2013,10.078990936
+SYC,Seychelles,High income,Africa,FH_PCT_LARGE,2013,1.308930397
+SYC,Seychelles,High income,Africa,FH_PCT_TOTAL,2013,11.387922287
+SYC,Seychelles,High income,Africa,GHED_OOPSCHE_SHA2011,2024,30.26740067
+SYC,Seychelles,High income,Africa,HWF_0001,2024,16.33
+SYC,Seychelles,High income,Africa,HWF_0006,2024,61.96
+SYC,Seychelles,High income,Africa,UHC_INDEX_REPORTED,2023,80.0
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,FH_PCT_IMPOV,2007,12.037847519
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,FH_PCT_LARGE,2007,3.982971907
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2007,16.02081871
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,55.1607386
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,HWF_0001,2022,16.27
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,HWF_0006,2022,14.35
+SYR,Syrian Arab Republic,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,70.0
+TCD,Chad,Low income,Africa,FH_PCT_IMPOV,2018,29.037370682
+TCD,Chad,Low income,Africa,FH_PCT_LARGE,2018,4.599402905
+TCD,Chad,Low income,Africa,FH_PCT_TOTAL,2018,33.636772156
+TCD,Chad,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,43.89866804
+TCD,Chad,Low income,Africa,HWF_0001,2024,0.8
+TCD,Chad,Low income,Africa,HWF_0006,2024,3.62
+TCD,Chad,Low income,Africa,UHC_INDEX_REPORTED,2023,26.0
+TGO,Togo,Lower middle income,Africa,FH_PCT_IMPOV,2021,26.162363052
+TGO,Togo,Lower middle income,Africa,FH_PCT_LARGE,2021,5.104135513
+TGO,Togo,Lower middle income,Africa,FH_PCT_TOTAL,2021,31.266498566
+TGO,Togo,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,50.34782751
+TGO,Togo,Lower middle income,Africa,HWF_0001,2024,0.59
+TGO,Togo,Lower middle income,Africa,HWF_0006,2024,4.08
+TGO,Togo,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,42.0
+THA,Thailand,Upper middle income,South-East Asia,FH_PCT_IMPOV,2017,10.67
+THA,Thailand,Upper middle income,South-East Asia,FH_PCT_LARGE,2017,1.25
+THA,Thailand,Upper middle income,South-East Asia,FH_PCT_TOTAL,2017,11.92
+THA,Thailand,Upper middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,8.51811105
+THA,Thailand,Upper middle income,South-East Asia,HWF_0001,2023,5.91
+THA,Thailand,Upper middle income,South-East Asia,HWF_0006,2023,35.72
+THA,Thailand,Upper middle income,South-East Asia,UHC_INDEX_REPORTED,2023,82.0
+TJK,Tajikistan,Lower middle income,Europe,FH_PCT_IMPOV,2019,25.631290436
+TJK,Tajikistan,Lower middle income,Europe,FH_PCT_LARGE,2019,5.207015038
+TJK,Tajikistan,Lower middle income,Europe,FH_PCT_TOTAL,2019,30.83830452
+TJK,Tajikistan,Lower middle income,Europe,GHED_OOPSCHE_SHA2011,2024,62.74104761
+TJK,Tajikistan,Lower middle income,Europe,HWF_0001,2023,18.7
+TJK,Tajikistan,Lower middle income,Europe,HWF_0006,2023,64.53
+TJK,Tajikistan,Lower middle income,Europe,UHC_INDEX_REPORTED,2023,72.0
+TKL,Tokelau,Not classified,Western Pacific,FH_PCT_IMPOV,2015,1.276962876
+TKL,Tokelau,Not classified,Western Pacific,FH_PCT_LARGE,2015,0.0
+TKL,Tokelau,Not classified,Western Pacific,FH_PCT_TOTAL,2015,1.276962876
+TKM,Turkmenistan,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,75.84076512
+TKM,Turkmenistan,Upper middle income,Europe,HWF_0001,2024,18.98
+TKM,Turkmenistan,Upper middle income,Europe,HWF_0006,2024,34.72
+TKM,Turkmenistan,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,81.0
+TLS,Timor-Leste,Lower middle income,South-East Asia,FH_PCT_IMPOV,2014,10.450228691
+TLS,Timor-Leste,Lower middle income,South-East Asia,FH_PCT_LARGE,2014,1.182390809
+TLS,Timor-Leste,Lower middle income,South-East Asia,FH_PCT_TOTAL,2014,11.632618904
+TLS,Timor-Leste,Lower middle income,South-East Asia,GHED_OOPSCHE_SHA2011,2024,15.44996905
+TLS,Timor-Leste,Lower middle income,South-East Asia,HWF_0001,2023,7.68
+TLS,Timor-Leste,Lower middle income,South-East Asia,HWF_0006,2023,15.17
+TLS,Timor-Leste,Lower middle income,South-East Asia,UHC_INDEX_REPORTED,2023,48.0
+TON,Tonga,Upper middle income,Western Pacific,FH_PCT_IMPOV,2021,6.651749134
+TON,Tonga,Upper middle income,Western Pacific,FH_PCT_LARGE,2021,0.091286004
+TON,Tonga,Upper middle income,Western Pacific,FH_PCT_TOTAL,2021,6.743035316
+TON,Tonga,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,6.40222569
+TON,Tonga,Upper middle income,Western Pacific,HWF_0001,2021,10.14
+TON,Tonga,Upper middle income,Western Pacific,HWF_0006,2021,41.99
+TON,Tonga,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,71.0
+TTO,Trinidad and Tobago,High income,Americas,FH_PCT_IMPOV,2014,3.430205107
+TTO,Trinidad and Tobago,High income,Americas,FH_PCT_LARGE,2014,1.08052206
+TTO,Trinidad and Tobago,High income,Americas,FH_PCT_TOTAL,2014,4.510726929
+TTO,Trinidad and Tobago,High income,Americas,GHED_OOPSCHE_SHA2011,2024,45.73087459
+TTO,Trinidad and Tobago,High income,Americas,HWF_0001,2021,41.57
+TTO,Trinidad and Tobago,High income,Americas,HWF_0006,2023,41.08
+TTO,Trinidad and Tobago,High income,Americas,UHC_INDEX_REPORTED,2023,75.0
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,FH_PCT_IMPOV,2021,18.338201523
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,FH_PCT_LARGE,2021,12.841900826
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,FH_PCT_TOTAL,2021,31.180103302
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,38.75412969
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,HWF_0001,2023,12.38
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,HWF_0006,2023,19.16
+TUN,Tunisia,Lower middle income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,76.0
+TUR,Türkiye,Upper middle income,Europe,FH_PCT_IMPOV,2016,11.334295273
+TUR,Türkiye,Upper middle income,Europe,FH_PCT_LARGE,2016,1.404265165
+TUR,Türkiye,Upper middle income,Europe,FH_PCT_TOTAL,2016,12.738559723
+TUR,Türkiye,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2024,19.96243016
+TUR,Türkiye,Upper middle income,Europe,HWF_0001,2023,23.4
+TUR,Türkiye,Upper middle income,Europe,HWF_0006,2023,35.3
+TUR,Türkiye,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,77.0
+TUV,Tuvalu,Upper middle income,Western Pacific,FH_PCT_IMPOV,2015,0.463114202
+TUV,Tuvalu,Upper middle income,Western Pacific,FH_PCT_LARGE,2015,0.0
+TUV,Tuvalu,Upper middle income,Western Pacific,FH_PCT_TOTAL,2015,0.463114202
+TUV,Tuvalu,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,0.06627569
+TUV,Tuvalu,Upper middle income,Western Pacific,HWF_0001,2024,17.71
+TUV,Tuvalu,Upper middle income,Western Pacific,HWF_0006,2024,41.67
+TUV,Tuvalu,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,65.0
+TZA,United Republic of Tanzania,Lower middle income,Africa,FH_PCT_IMPOV,2020,33.892993927
+TZA,United Republic of Tanzania,Lower middle income,Africa,FH_PCT_LARGE,2020,3.623258591
+TZA,United Republic of Tanzania,Lower middle income,Africa,FH_PCT_TOTAL,2020,37.51625061
+TZA,United Republic of Tanzania,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,24.41346016
+TZA,United Republic of Tanzania,Lower middle income,Africa,HWF_0001,2024,1.75
+TZA,United Republic of Tanzania,Lower middle income,Africa,HWF_0006,2024,2.6
+TZA,United Republic of Tanzania,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,49.0
+UGA,Uganda,Low income,Africa,FH_PCT_IMPOV,2019,31.365398407
+UGA,Uganda,Low income,Africa,FH_PCT_LARGE,2019,4.780967712
+UGA,Uganda,Low income,Africa,FH_PCT_TOTAL,2019,36.146366119
+UGA,Uganda,Low income,Africa,GHED_OOPSCHE_SHA2011,2024,31.76503905
+UGA,Uganda,Low income,Africa,HWF_0001,2024,2.06
+UGA,Uganda,Low income,Africa,HWF_0006,2024,23.27
+UGA,Uganda,Low income,Africa,UHC_INDEX_REPORTED,2023,54.0
+UKR,Ukraine,Upper middle income,Europe,FH_PCT_IMPOV,2019,10.162851334
+UKR,Ukraine,Upper middle income,Europe,FH_PCT_LARGE,2019,4.481385708
+UKR,Ukraine,Upper middle income,Europe,FH_PCT_TOTAL,2019,14.644236565
+UKR,Ukraine,Upper middle income,Europe,GHED_OOPSCHE_SHA2011,2021,45.29367323
+UKR,Ukraine,Upper middle income,Europe,HWF_0001,2023,35.31
+UKR,Ukraine,Upper middle income,Europe,HWF_0006,2023,60.79
+UKR,Ukraine,Upper middle income,Europe,UHC_INDEX_REPORTED,2023,80.0
+URY,Uruguay,High income,Americas,FH_PCT_IMPOV,2016,11.762560844
+URY,Uruguay,High income,Americas,FH_PCT_LARGE,2016,1.651383996
+URY,Uruguay,High income,Americas,FH_PCT_TOTAL,2016,13.413945198
+URY,Uruguay,High income,Americas,GHED_OOPSCHE_SHA2011,2024,16.24854183
+URY,Uruguay,High income,Americas,HWF_0001,2023,45.51
+URY,Uruguay,High income,Americas,HWF_0006,2023,76.25
+URY,Uruguay,High income,Americas,UHC_INDEX_REPORTED,2023,85.0
+USA,United States of America,High income,Americas,FH_PCT_IMPOV,2023,5.318991184
+USA,United States of America,High income,Americas,FH_PCT_LARGE,2023,1.487573028
+USA,United States of America,High income,Americas,FH_PCT_TOTAL,2023,6.806564331
+USA,United States of America,High income,Americas,GHED_OOPSCHE_SHA2011,2024,11.04290187
+USA,United States of America,High income,Americas,HWF_0001,2022,26.54
+USA,United States of America,High income,Americas,HWF_0006,2024,123.92
+USA,United States of America,High income,Americas,UHC_INDEX_REPORTED,2023,88.0
+UZB,Uzbekistan,Lower middle income,Europe,FH_PCT_IMPOV,2003,21.319768906
+UZB,Uzbekistan,Lower middle income,Europe,FH_PCT_LARGE,2003,1.363227606
+UZB,Uzbekistan,Lower middle income,Europe,FH_PCT_TOTAL,2003,22.68299675
+UZB,Uzbekistan,Lower middle income,Europe,GHED_OOPSCHE_SHA2011,2024,62.84887235
+UZB,Uzbekistan,Lower middle income,Europe,HWF_0001,2023,23.23
+UZB,Uzbekistan,Lower middle income,Europe,HWF_0006,2023,107.02
+UZB,Uzbekistan,Lower middle income,Europe,UHC_INDEX_REPORTED,2023,79.0
+VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,GHED_OOPSCHE_SHA2011,2024,27.37407663
+VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,HWF_0001,2024,18.99
+VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,HWF_0006,2023,80.16
+VCT,Saint Vincent and the Grenadines,Upper middle income,Americas,UHC_INDEX_REPORTED,2023,80.0
+VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,GHED_OOPSCHE_SHA2011,2024,28.95906608
+VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,HWF_0001,2017,16.64
+VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,HWF_0006,2018,20.03
+VEN,Venezuela (Bolivarian Republic of),Lower middle income,Americas,UHC_INDEX_REPORTED,2023,75.0
+VNM,Viet Nam,Upper middle income,Western Pacific,FH_PCT_IMPOV,2020,19.468635559
+VNM,Viet Nam,Upper middle income,Western Pacific,FH_PCT_LARGE,2020,4.146341324
+VNM,Viet Nam,Upper middle income,Western Pacific,FH_PCT_TOTAL,2020,23.614976883
+VNM,Viet Nam,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,34.00656003
+VNM,Viet Nam,Upper middle income,Western Pacific,HWF_0001,2021,11.07
+VNM,Viet Nam,Upper middle income,Western Pacific,HWF_0006,2017,14.38
+VNM,Viet Nam,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,71.0
+VUT,Vanuatu,Lower middle income,Western Pacific,FH_PCT_IMPOV,2019,12.919111252
+VUT,Vanuatu,Lower middle income,Western Pacific,FH_PCT_LARGE,2019,0.373897642
+VUT,Vanuatu,Lower middle income,Western Pacific,FH_PCT_TOTAL,2019,13.293008804
+VUT,Vanuatu,Lower middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,7.30265003
+VUT,Vanuatu,Lower middle income,Western Pacific,HWF_0001,2019,1.64
+VUT,Vanuatu,Lower middle income,Western Pacific,HWF_0006,2019,14.59
+VUT,Vanuatu,Lower middle income,Western Pacific,UHC_INDEX_REPORTED,2023,52.0
+WLF,Wallis and Futuna Islands,Not classified,Western Pacific,FH_PCT_IMPOV,2005,0.11606095
+WLF,Wallis and Futuna Islands,Not classified,Western Pacific,FH_PCT_LARGE,2005,0.0
+WLF,Wallis and Futuna Islands,Not classified,Western Pacific,FH_PCT_TOTAL,2005,0.11606095
+WSM,Samoa,Upper middle income,Western Pacific,FH_PCT_IMPOV,2018,11.737660408
+WSM,Samoa,Upper middle income,Western Pacific,FH_PCT_LARGE,2018,0.0
+WSM,Samoa,Upper middle income,Western Pacific,FH_PCT_TOTAL,2018,11.737660408
+WSM,Samoa,Upper middle income,Western Pacific,GHED_OOPSCHE_SHA2011,2024,7.56324676
+WSM,Samoa,Upper middle income,Western Pacific,HWF_0001,2021,5.61
 WSM,Samoa,Upper middle income,Western Pacific,HWF_0006,2020,30.58
+WSM,Samoa,Upper middle income,Western Pacific,UHC_INDEX_REPORTED,2023,62.0
+XKX,Kosovo (in accordance with UN Security Council resolution 1244 (1999)),Upper middle income,,FH_PCT_IMPOV,2016,9.93292141
+XKX,Kosovo (in accordance with UN Security Council resolution 1244 (1999)),Upper middle income,,FH_PCT_LARGE,2016,3.990004539
+XKX,Kosovo (in accordance with UN Security Council resolution 1244 (1999)),Upper middle income,,FH_PCT_TOTAL,2016,13.922926903
+YEM,Yemen,Low income,Eastern Mediterranean,FH_PCT_IMPOV,2014,24.867179871
+YEM,Yemen,Low income,Eastern Mediterranean,FH_PCT_LARGE,2014,5.279457092
+YEM,Yemen,Low income,Eastern Mediterranean,FH_PCT_TOTAL,2014,30.146635056
+YEM,Yemen,Low income,Eastern Mediterranean,GHED_OOPSCHE_SHA2011,2024,57.38869524
+YEM,Yemen,Low income,Eastern Mediterranean,HWF_0001,2022,1.65
 YEM,Yemen,Low income,Eastern Mediterranean,HWF_0006,2023,5.41
+YEM,Yemen,Low income,Eastern Mediterranean,UHC_INDEX_REPORTED,2023,43.0
+ZAF,South Africa,Upper middle income,Africa,FH_PCT_IMPOV,2014,20.56479454
+ZAF,South Africa,Upper middle income,Africa,FH_PCT_LARGE,2014,0.570725679
+ZAF,South Africa,Upper middle income,Africa,FH_PCT_TOTAL,2014,21.135520935
+ZAF,South Africa,Upper middle income,Africa,GHED_OOPSCHE_SHA2011,2024,6.6636294
+ZAF,South Africa,Upper middle income,Africa,HWF_0001,2024,7.66
+ZAF,South Africa,Upper middle income,Africa,HWF_0006,2024,41.54
+ZAF,South Africa,Upper middle income,Africa,UHC_INDEX_REPORTED,2023,74.0
+ZMB,Zambia,Lower middle income,Africa,FH_PCT_IMPOV,2015,13.971698761
+ZMB,Zambia,Lower middle income,Africa,FH_PCT_LARGE,2015,0.085312679
+ZMB,Zambia,Lower middle income,Africa,FH_PCT_TOTAL,2015,14.057010651
+ZMB,Zambia,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,6.35861005
+ZMB,Zambia,Lower middle income,Africa,HWF_0001,2024,1.63
+ZMB,Zambia,Lower middle income,Africa,HWF_0006,2024,16.72
+ZMB,Zambia,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,62.0
+ZWE,Zimbabwe,Lower middle income,Africa,FH_PCT_IMPOV,2017,9.694439888
+ZWE,Zimbabwe,Lower middle income,Africa,FH_PCT_LARGE,2017,3.677082777
+ZWE,Zimbabwe,Lower middle income,Africa,FH_PCT_TOTAL,2017,13.371522903
+ZWE,Zimbabwe,Lower middle income,Africa,GHED_OOPSCHE_SHA2011,2024,20.66960203
+ZWE,Zimbabwe,Lower middle income,Africa,HWF_0001,2024,1.86
+ZWE,Zimbabwe,Lower middle income,Africa,HWF_0006,2024,14.65
+ZWE,Zimbabwe,Lower middle income,Africa,UHC_INDEX_REPORTED,2023,59.0

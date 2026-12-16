@@ -10,7 +10,7 @@ import duckdb
 
 ROOT = Path(__file__).resolve().parent
 DB = ROOT / "data" / "warehouse.duckdb"
-OUT = ROOT / "web" / "data" / "access-gap.json"
+OUT = ROOT / "web" / "data" / "universal-health.json"
 CSV_DIR = ROOT / "data" / "gold_csv"
 CSV_TABLES = ["gold.gold_fact_indicator", "gold.gold_dim_country", "gold.gold_country_latest",
               "gold.gold_trend", "gold.gold_hardship_by_wealth", "gold.gold_headline",
@@ -22,7 +22,7 @@ def export_csv(con):
     CSV_DIR.mkdir(parents=True, exist_ok=True)
     for t in CSV_TABLES:
         path = CSV_DIR / (t.split(".")[1] + ".csv")
-        con.execute(f"copy (select * from {t}) to '{path.as_posix()}' (header, delimiter ',')")
+        con.execute(f"copy (select * from {t} order by all) to '{path.as_posix()}' (header, delimiter ',')")
     print(f"wrote {len(CSV_TABLES)} CSV files to {CSV_DIR}")
 
 

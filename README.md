@@ -1,4 +1,4 @@
-# The Access Gap: world health access in numbers
+# Universal Health: world health access in numbers
 
 An end-to-end data project showing how many people worldwide **can't get** health care, **can't afford** it, or **can't understand** it. Open data from the WHO Global Health Observatory and the World Bank goes through a tested pipeline into two front ends: a Power BI report and a public web dashboard.
 
@@ -71,7 +71,7 @@ Every figure on the page shows its source and year, and each chart has a "Show t
 ```
 ingest/            Python: fetch_who.py, fetch_worldbank.py, common.py
 dbt/               dbt project (DuckDB): models, seeds, tests, macros
-export_json.py     gold -> web/data/access-gap.json and data/gold_csv/*.csv
+export_json.py     gold -> web/data/universal-health.json and data/gold_csv/*.csv
 run_pipeline.py    ingest -> dbt build -> export, stops on any failure
 web/               the dashboard (index.html, styles.css, app.js, serve.js)
 powerbi/           Power BI build guide

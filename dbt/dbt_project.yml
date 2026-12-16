@@ -1,7 +1,7 @@
-name: access_gap
+name: universal_health
 version: "1.0.0"
 config-version: 2
-profile: access_gap
+profile: universal_health
 
 model-paths: ["models"]
 seed-paths: ["seeds"]
@@ -14,7 +14,7 @@ vars:
   bronze_path: "../data/bronze"
 
 models:
-  access_gap:
+  universal_health:
     staging:
       +schema: bronze_stg
       +materialized: view
@@ -26,5 +26,5 @@ models:
       +materialized: table
 
 seeds:
-  access_gap:
+  universal_health:
     +schema: reference

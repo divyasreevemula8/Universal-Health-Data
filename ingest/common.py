@@ -10,7 +10,7 @@ BRONZE = Path(__file__).resolve().parents[1] / "data" / "bronze"
 BRONZE.mkdir(parents=True, exist_ok=True)
 
 SESSION = requests.Session()
-SESSION.headers["User-Agent"] = "access-gap-dashboard/1.0 (open data pipeline)"
+SESSION.headers["User-Agent"] = "universal-health-dashboard/1.0 (open data pipeline)"
 
 
 def get_json(url, params=None, tries=5, timeout=120):
