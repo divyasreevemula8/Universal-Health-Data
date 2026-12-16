@@ -10,7 +10,11 @@ const FFMPEG = process.argv[2];
 const EDGE = process.env.BROWSER || "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe";
 const URL = "http://localhost:5179/#ind";
 const OUT = path.join(__dirname, "universal-health-walkthrough.mp4");
-const FPS = 30, W = 1280, H = 720, SCALE = 1.5, STRIP = 76;
+// Stage: the site plays inside a framed window on a dark stage; captions sit on the stage below the
+// window (plain text, no box, no shadow), so they can never be mistaken for part of the website.
+const FPS = 30, W = 1280, H = 720;                 // the website's own viewport
+const VW = 1920, VH = 1080, S = 1.25, OX = 160, OY = 34;  // video size, window scale and position
+const STAGE = "#1f2a37", CAP = "#f5efe6";
 
 const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
@@ -29,24 +33,31 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   }
   if (!browser) throw new Error("browser did not start");
   const page = await browser.newPage();
-  await page.setViewport({ width: W, height: H, deviceScaleFactor: SCALE });
-  await page.goto(URL, { waitUntil: "networkidle0" });
+  await page.setViewport({ width: VW, height: VH, deviceScaleFactor: 1 });
+  await page.setContent(`<!DOCTYPE html><html><head>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@600&display=swap" rel="stylesheet">
+    <style>
+      html,body{margin:0;width:${VW}px;height:${VH}px;background:${STAGE};overflow:hidden}
+      #win{position:absolute;left:${OX}px;top:${OY}px;width:${W}px;height:${H}px;transform:scale(${S});transform-origin:0 0;
+           border-radius:6px;overflow:hidden;outline:1px solid rgba(255,255,255,.14)}
+      #win iframe{width:${W}px;height:${H}px;border:0;display:block;background:#faf7f2}
+      #cap{position:absolute;left:${OX}px;right:${OX}px;top:${OY + H * S}px;bottom:0;display:flex;align-items:center;
+           font:600 34px/1.2 "Source Sans 3",system-ui,sans-serif;color:${CAP}}
+      #vcur{position:absolute;left:0;top:0;width:${16 * S}px;height:${22 * S}px;pointer-events:none;z-index:5}
+    </style></head><body>
+    <div id="win"><iframe src="${URL}"></iframe></div>
+    <div id="cap"><span></span></div>
+    <svg id="vcur" viewBox="0 0 16 22"><path d="M1 1 L1 17.5 L5.2 13.6 L8.1 20.4 L10.9 19.2 L8.1 12.6 L13.8 12.6 Z" fill="#1f2a37" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/></svg>
+    </body></html>`, { waitUntil: "networkidle0" });
+  const site = page.frames().find((f) => f.url().startsWith("http://localhost:5179"));
+  if (!site) throw new Error("site frame not found");
+  await site.waitForFunction(() => document.querySelectorAll(".kpi").length > 0 && document.querySelector('[data-chart="compare"] svg'));
+  await site.evaluate(() => document.fonts.ready);
   await page.evaluate(() => document.fonts.ready);
 
-  // Caption: plain text on the page's own colour, no box, no shadow. Cursor: a small arrow so hovers are visible.
-  await page.evaluate((STRIP) => {
-    const st = document.createElement("style");
-    st.textContent = `
-      html{scroll-behavior:auto!important} body{padding-bottom:${STRIP}px}
-      #vcap{position:fixed;left:0;right:0;bottom:0;height:${STRIP}px;background:var(--page);z-index:50;display:flex;align-items:center}
-      #vcap div{max-width:1120px;width:100%;margin:0 auto;padding:0 24px;font:600 24px/1.25 "Source Sans 3",system-ui,sans-serif;color:var(--ink);transition:none}
-      #vcur{position:fixed;left:0;top:0;width:16px;height:22px;z-index:60;pointer-events:none;display:none}`;
-    document.head.appendChild(st);
-    document.body.insertAdjacentHTML("beforeend",
-      `<div id="vcap"><div></div></div><svg id="vcur" viewBox="0 0 16 22"><path d="M1 1 L1 17.5 L5.2 13.6 L8.1 20.4 L10.9 19.2 L8.1 12.6 L13.8 12.6 Z" fill="#1f2a37" stroke="#ffffff" stroke-width="1.2" stroke-linejoin="round"/></svg>`);
-  }, STRIP);
-
-  await page.evaluate(() => {
+  // Hovers are page-level events inside the site, so frame capture can never fire a stray "mouse left".
+  await site.evaluate(() => {
+    const st = document.createElement("style"); st.textContent = "html{scroll-behavior:auto!important}"; document.head.appendChild(st);
     let prev = null;
     const fire = (el, type, x, y, rel, bubbles = true) => el.dispatchEvent(new MouseEvent(type, { bubbles, clientX: x, clientY: y, relatedTarget: rel }));
     window.__hoverAt = (x, y) => {
@@ -64,21 +75,21 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
     frames++;
   };
   const hold = async (sec) => { for (let i = 0; i < Math.round(sec * FPS); i++) await shot(); };
-  const setCapOpacity = (o) => page.evaluate((o) => { document.querySelector("#vcap div").style.opacity = o; }, o);
+  const setCapOpacity = (o) => page.evaluate((o) => { document.querySelector("#cap span").style.opacity = o; }, o);
   const caption = async (text) => {
     const fade = 8;
-    const had = await page.evaluate(() => document.querySelector("#vcap div").textContent);
+    const had = await page.evaluate(() => document.querySelector("#cap span").textContent);
     if (had) for (let i = fade; i >= 0; i--) { await setCapOpacity(i / fade); await shot(); }
-    await page.evaluate((t) => { document.querySelector("#vcap div").textContent = t; }, text);
+    await page.evaluate((t) => { document.querySelector("#cap span").textContent = t; }, text);
     if (text) for (let i = 0; i <= fade; i++) { await setCapOpacity(i / fade); await shot(); }
   };
   // fade the caption out before moving on, so a caption never sits over the wrong section
   const quiet = () => caption("");
-  const docTop = (sel) => page.evaluate((s) => Math.round(document.querySelector(s).getBoundingClientRect().top + scrollY), sel);
+  const docTop = (sel) => site.evaluate((s) => Math.round(document.querySelector(s).getBoundingClientRect().top + scrollY), sel);
   const scrollTo = async (y, sec = 1.4) => {
-    const from = await page.evaluate(() => scrollY);
+    const from = await site.evaluate(() => scrollY);
     const n = Math.round(sec * FPS);
-    for (let i = 1; i <= n; i++) { await page.evaluate((y) => scrollTo(0, y), from + (y - from) * ease(i / n)); await shot(); }
+    for (let i = 1; i <= n; i++) { await site.evaluate((y) => scrollTo(0, y), from + (y - from) * ease(i / n)); await shot(); }
   };
   const toSection = (id, sec) => docTop(`#${id}`).then((y) => scrollTo(Math.max(0, y - 40), sec));
   /* ---- pointer that moves like a person ----
@@ -89,9 +100,10 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
   const mj = (t) => t * t * t * (10 - 15 * t + 6 * t * t);
   const REST_X = W - 52;
   let cur = { x: REST_X, y: 430 };
-  const place = (px, py) => page.evaluate((px, py) => {
-    const c = document.getElementById("vcur"); c.style.left = px + "px"; c.style.top = py + "px"; window.__hoverAt(px, py);
-  }, px, py);
+  const place = async (px, py) => {
+    await page.evaluate((x, y) => { const c = document.getElementById("vcur"); c.style.left = x + "px"; c.style.top = y + "px"; }, OX + px * S, OY + py * S);
+    await site.evaluate((x, y) => window.__hoverAt(x, y), px, py);
+  };
   const glide = async (x, y, { sec, overshoot = true, arc = 1 } = {}) => {
     const a = { ...cur }, dx = x - a.x, dy = y - a.y, dist = Math.hypot(dx, dy);
     if (dist < 1) return;
@@ -113,12 +125,11 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
     cur = { x, y };
   };
   const rest = (y = cur.y) => glide(REST_X + rnd() * 8, Math.min(560, Math.max(180, y + (rnd() - 0.5) * 60)), { overshoot: false });
-  const rectOf = (sel, pick = 0) => page.evaluate((s, k) => {
+  const rectOf = (sel, pick = 0) => site.evaluate((s, k) => {
     const all = document.querySelectorAll(s); const r = all[k < 0 ? all.length + k : k].getBoundingClientRect();
     return { x: r.left, y: r.top, w: r.width, h: r.height };
   }, sel, pick);
-  const clickHere = async () => { await hold(0.15); await page.evaluate((x, y) => document.elementFromPoint(x, y)?.closest("button,a,[tabindex]")?.click(), cur.x, cur.y); };
-  await page.evaluate(() => { document.getElementById("vcur").style.display = "block"; });
+  const clickHere = async () => { await hold(0.15); await site.evaluate((x, y) => document.elementFromPoint(x, y)?.closest("button,a,[tabindex]")?.click(), cur.x, cur.y); };
   await place(cur.x, cur.y);
 
   /* ---------------- storyboard ---------------- */
@@ -128,6 +139,7 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
     const k = await rectOf(".kpi .v", 0);
     await glide(k.x + k.w * 0.7, k.y + k.h * 0.6);
     await caption("4.6 billion people still lack access to essential health services");
+    if (process.env.SMOKE) { await page.screenshot({ path: process.env.SMOKE }); ff.stdin.end(); await browser.close().catch(() => {}); chrome.kill(); return; }
     await hold(1.4);
     const k2 = await rectOf(".kpi .v", 1);
     await glide(k2.x + k2.w * 0.6, k2.y + k2.h * 0.6, { overshoot: false });
@@ -205,7 +217,7 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
     await hold(2.6);
     await glide(sel.x + sel.w * 0.3, sel.y + sel.h * 0.55);
     await hold(0.4);
-    await page.evaluate(() => { const s = document.getElementById("country"); s.value = "NGA"; s.dispatchEvent(new Event("change")); });
+    await site.evaluate(() => { const s = document.getElementById("country"); s.value = "NGA"; s.dispatchEvent(new Event("change")); });
     await caption("Nigeria: 59% of health spending is paid out of pocket");
     const row = await rectOf('[data-chart="compare"] svg rect[fill="transparent"]', 3);
     await glide(row.x + row.w * 0.5, row.y + row.h * 0.55);
