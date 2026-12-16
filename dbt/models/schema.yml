@@ -1,0 +1,63 @@
+version: 2
+
+models:
+  - name: stg_who_indicator
+    description: Raw WHO GHO observations for all dashboard indicators, typed and renamed.
+    columns:
+      - name: indicator_code
+        tests: [not_null]
+      - name: year
+        tests: [not_null]
+
+  - name: dim_country
+    description: WHO countries with World Bank income group, region and latest population.
+    columns:
+      - name: iso3
+        tests: [unique, not_null]
+      - name: income_group
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["Low income", "Lower middle income", "Upper middle income", "High income", "Not classified"]
+
+  - name: fct_observation
+    description: Clean observations at grain measure x area x year x breakdown.
+    columns:
+      - name: measure_code
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('measure_catalog')
+                field: measure_code
+      - name: area_type
+        tests:
+          - accepted_values:
+              arguments:
+                values: ["GLOBAL", "COUNTRY", "WORLDBANKINCOMEGROUP", "REGION"]
+      - name: value
+        tests: [not_null]
+
+  - name: gold_fact_indicator
+    description: Power BI fact table. One value per measure, area and year.
+  - name: gold_country_latest
+    description: Most recent value per country and measure.
+  - name: gold_trend
+    description: World and income-group time series.
+  - name: gold_hardship_by_wealth
+    description: Financial hardship by wealth quintile, latest complete survey year per country.
+  - name: gold_headline
+    description: Report headline figures, cross-checked against the API.
+    columns:
+      - name: source_url
+        tests: [not_null]
+
+seeds:
+  - name: measure_catalog
+    columns:
+      - name: measure_code
+        tests: [unique, not_null]
+  - name: headline_stats
+    columns:
+      - name: stat_key
+        tests: [unique, not_null]

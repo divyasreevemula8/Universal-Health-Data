@@ -1,0 +1,11 @@
+measure_code,measure_name,short_name,unit,theme,higher_is_worse,decimals,source_name,source_url
+UHC_INDEX_REPORTED,Essential health service coverage index (SDG 3.8.1),Service coverage,index 0-100,Can't get care,false,0,WHO Global Health Observatory,https://www.who.int/data/gho/data/indicators/indicator-details/GHO/uhc-index-of-service-coverage
+HWF_0001,Medical doctors per 10 000 people,Doctors,per 10 000,Too few health workers,false,1,WHO National Health Workforce Accounts,https://www.who.int/data/gho/data/themes/topics/health-workforce
+HWF_0006,Nurses and midwives per 10 000 people,Nurses & midwives,per 10 000,Too few health workers,false,1,WHO National Health Workforce Accounts,https://www.who.int/data/gho/data/themes/topics/health-workforce
+GHED_OOPSCHE_SHA2011,Out-of-pocket spending as share of current health spending,Paid out of pocket,%,Paying hurts,true,1,WHO Global Health Expenditure Database,https://apps.who.int/nha/database
+FH_PCT_TOTAL,Population facing financial hardship from health costs (SDG 3.8.2),Financial hardship,%,Paying hurts,true,1,WHO / World Bank SDG 3.8.2,https://www.who.int/data/gho/data/themes/topics/financial-protection
+FH_PCT_IMPOV,Population pushed into or further into poverty by health costs,Pushed into poverty,%,Paying hurts,true,1,WHO / World Bank SDG 3.8.2,https://www.who.int/data/gho/data/themes/topics/financial-protection
+FH_PCT_LARGE,Population with large health spending (not impoverished),Large health spending,%,Paying hurts,true,1,WHO / World Bank SDG 3.8.2,https://www.who.int/data/gho/data/themes/topics/financial-protection
+FH_MILLION_TOTAL,People facing financial hardship from health costs,Financial hardship,millions,Paying hurts,true,0,WHO / World Bank SDG 3.8.2,https://www.who.int/data/gho/data/themes/topics/financial-protection
+FH_MILLION_IMPOV,People pushed into or further into poverty by health costs,Pushed into poverty,millions,Paying hurts,true,0,WHO / World Bank SDG 3.8.2,https://www.who.int/data/gho/data/themes/topics/financial-protection
+FH_MILLION_LARGE,People with large health spending (not impoverished),Large health spending,millions,Paying hurts,true,0,WHO / World Bank SDG 3.8.2,https://www.who.int/data/gho/data/themes/topics/financial-protection

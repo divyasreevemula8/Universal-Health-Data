@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/bronze/
+data/*.duckdb
+data/*.duckdb.wal
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+logs/
+dbt/.user.yml
+docs/guide/node_modules/
+private-docs/
