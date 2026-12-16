@@ -1,4 +1,4 @@
-/* The Access Gap: renders the gold-layer JSON as SVG charts. No libraries. */
+/* Universal Health: renders the gold-layer JSON as SVG charts. No libraries. */
 (() => {
   "use strict";
 
@@ -454,7 +454,7 @@
     for (const [k, v] of Object.entries({ ink: "--ink", ink2: "--ink-2", grid: "--grid", axis: "--axis", accent: "--accent", surface: "--surface", ref: "--ref", s1: "--s1", s2: "--s2", s3: "--s3" })) C[k] = css(v);
     INCOME.forEach((g) => { C[g.color] = css(g.color); });
     try {
-      DATA = await (await fetch("data/access-gap.json")).json();
+      DATA = await (await fetch("data/universal-health.json")).json();
     } catch (e) {
       document.getElementById("meta").textContent = "Could not load the data file. Run the pipeline (see README).";
       return;
