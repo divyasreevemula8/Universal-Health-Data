@@ -239,7 +239,7 @@ const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2);
 
   await quiet();
   await scrollTo(0, 2.0);
-  await caption("Built with Python, dbt, DuckDB and Power BI. Refreshed monthly.");
+  await caption("Explore any of 199 countries yourself: link in the comments");
   await hold(3.6);
   await quiet();
   await hold(0.6);
