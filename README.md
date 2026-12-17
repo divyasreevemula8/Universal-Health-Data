@@ -2,7 +2,9 @@
 
 An end-to-end data project showing how many people worldwide **can't get** health care, **can't afford** it, or **can't understand** it. Open data from the WHO Global Health Observatory and the World Bank goes through a tested pipeline into two front ends: a Power BI report and a public web dashboard.
 
-**Walkthrough video (79 s):** [docs/video/universal-health-walkthrough.mp4](docs/video/universal-health-walkthrough.mp4), recorded by `docs/video/record.js` (Puppeteer + ffmpeg)
+**Live dashboard:** https://health.itsdivyasree.com
+
+**Walkthrough video (77 s):** [docs/video/universal-health-walkthrough.mp4](docs/video/universal-health-walkthrough.mp4), recorded by `docs/video/record.js` (Puppeteer + ffmpeg)
 
 ## Architecture
 ```mermaid
